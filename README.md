@@ -18,11 +18,11 @@
 ## 最近更新
 
 <!-- AUTO-RECENT:START -->
+- 2026-11-30 · [AI 行业日报 · 2026-11-30](./web-surfing/reports/ai-news-daily-2026-11-30.md)
 - 2026-11-29 · [AI 行业日报 · 2026-11-29](./web-surfing/reports/ai-news-daily-2026-11-29.md)
 - 2026-11-28 · [AI 行业日报 · 2026-11-28](./web-surfing/reports/ai-news-daily-2026-11-28.md)
 - 2026-11-27 · [AI 行业日报 · 2026-11-27](./web-surfing/reports/ai-news-daily-2026-11-27.md)
 - 2026-11-26 · [蔡伟谈灵光 2.0：托管事项、服务供给与个人 Agent 的责任边界](./podcast-learning/reports/2026-11-23_latetalk_190_caiwei-personal-agent.md)
-- 2026-11-26 · [蒋冠军谈 Personal Agent：怎样让一次办成，变成下次还敢用](./podcast-learning/reports/2026-11-23_ai-lianjinshu_jiang-guanjun-personal-agent.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -68,7 +68,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
 | 🎙️ [Podcast Learning](./podcast-learning/) | 153 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
-| 🏄 [Web Surfing](./web-surfing/) | 71 篇 | 0/0/0 |
+| 🏄 [Web Surfing](./web-surfing/) | 72 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->
 
 </details>
