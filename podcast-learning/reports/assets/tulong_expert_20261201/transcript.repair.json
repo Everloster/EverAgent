@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "transcript-repair-receipt",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b079752d234c4df10075b40",
+  "original_source_ref": "sha256:f093a27301a8335a8252d807c38e32e27dc199dbdd4de3ad535c960c8109758c",
+  "corrected_source_ref": "sha256:e33cdb8d9b3bce86af90eaf511c756d5fa632fb8ace69db9e0dc33c4e926162f",
+  "method": "Replace identified repetition regions using separately transcribed official audio clips; retain the original privately.",
+  "transcription_service": "eacli transcription 远端静默 worker",
+  "replacements": [
+    {
+      "clip_offset_seconds": 3420,
+      "selected_episode_start_seconds": 3420.5,
+      "selected_episode_end_seconds": 3616.19,
+      "clip_transcript_ref": "sha256:f547161ee60568d25872c555658f2f228c8ee1aff8943bdde1c3abbcbf87b219",
+      "seam_note": "Retain the full original question ending at 3420.5; clamp the first reply start from 3420 to 3420.5."
+    }
+  ],
+  "timestamp_scope": "ASR segment timings; seam adjustments do not change text or audio.",
+  "verbatim_completeness": "unverified"
+}

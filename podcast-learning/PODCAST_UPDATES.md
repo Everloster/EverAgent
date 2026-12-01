@@ -18,7 +18,7 @@
 
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**107 条已有专题报告**，**1 条仅有相关报告**，**368 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**108 条已有专题报告**，**1 条仅有相关报告**，**367 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -28,9 +28,9 @@
 | --- | ---: | ---: |
 | [AI / 科技](#tech) | 162 条 | 87 条 |
 | [商业 / 投资 / 职场](#business) | 165 条 | 14 条 |
-| [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
+| [泛文化 / 生活 / 健康](#life) | 149 条 | 7 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 107 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 108 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -38,7 +38,7 @@
 
 ## 最近一周
 
-2026-11-25—2026-12-01，共 41 条，其中 6 条已有专题报告。
+2026-11-25—2026-12-01，共 41 条，其中 7 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -68,7 +68,7 @@
 | 2026-11-27 | 硅谷101 | [E261｜韩国美妆的品牌营销与产业链出海](https://sv101.fireside.fm/275 "E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？") | 1小时30分 | 未做 |
 | 2026-11-27 | 知行小酒馆 | [E260｜巫鸿：美术史与观看世界的方法](https://www.xiaoyuzhoufm.com/episode/6b0922a58006ecbdc5f9aaa4 "E260 对话美术史家巫鸿：我们以为熟悉的世界，还有多少没被看见？") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/ll78cotunnI-xq-G2k2K9rk9dNJI.m4a) | 1小时7分 | 未做 |
 | 2026-11-27 | 忽左忽右 | [520｜刘子超：旅行、阅读与地方经验](https://www.xiaoyuzhoufm.com/episode/6b092fcf8006ecbdc5f9bf9d "520 从「鬣狗之城」到「垮掉的一代」：与刘子超漫谈旅行与阅读") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/lrhH9ylKScwQC03nd9ASyJePKx_C.m4a) | 1小时12分 | 未做 |
-| 2026-11-27 | 屠龙大实话 | [67｜冰寒：如何评价护肤专家的 AI 分身](https://www.xiaoyuzhoufm.com/episode/6b079752d234c4df10075b40 "67. 如何蒸馏一个皮肤科的博士：人类冰寒评价AI冰寒") · [音频](https://media.xyzcdn.net/663c1227c844ff347a305223/lsKS-t46ywwbZS0-ykJHvmxZq-ik.m4a) | 1小时 | 未做 |
+| 2026-11-27 | 屠龙大实话 | [67｜冰寒：如何评价护肤专家的 AI 分身](https://www.xiaoyuzhoufm.com/episode/6b079752d234c4df10075b40 "67. 如何蒸馏一个皮肤科的博士：人类冰寒评价AI冰寒") · [音频](https://media.xyzcdn.net/663c1227c844ff347a305223/lsKS-t46ywwbZS0-ykJHvmxZq-ik.m4a) | 1小时 | [阅读报告](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md) |
 | 2026-11-27 | 声动早咖啡 | [《后会友期》热度与芒果的经营难题](https://www.xiaoyuzhoufm.com/episode/6b080b9a640854f0e60788ba "咖啡豆｜《后会友期》火了，芒果的经营难题解决了吗？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/li4yj3IeSlbrAvY542K5Rh0oFm9m.m4a) | 17分钟 | 未做 |
 | 2026-11-27 | 商业就是这样 | [特番｜张影：蛋白质设计与生物技术创业](https://www.ximalaya.com/sound/1035834278 "特番｜蛋白质的世界，比宇宙更大") | 57分钟 | 未做 |
 | 2026-11-27 | 全嘻嘻 | [老刘的故事：农村女孩的求学与人生选择](https://www.xiaoyuzhoufm.com/episode/6b07964d640854f0e606c3d7 "【视频】我妈老刘的故事：80年代的乡状元，有一个学霸妈妈是怎样的体验") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/ltffHhEarxGFAN5K_zPKBKmfWux1.m4a) | 27分钟 | 未做 |
@@ -755,13 +755,13 @@
 <a id="show-tulong-dashihua"></a>
 
 <details>
-<summary><strong>屠龙大实话 · 10 条 · 2 条有报告</strong></summary>
+<summary><strong>屠龙大实话 · 10 条 · 3 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/fp7wecdfhgyq) · [更早单集索引](./wiki/show-indexes/tulong-dashihua.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-11-27 | [67｜冰寒：如何评价护肤专家的 AI 分身](https://www.xiaoyuzhoufm.com/episode/6b079752d234c4df10075b40 "67. 如何蒸馏一个皮肤科的博士：人类冰寒评价AI冰寒") · [音频](https://media.xyzcdn.net/663c1227c844ff347a305223/lsKS-t46ywwbZS0-ykJHvmxZq-ik.m4a) | 1小时 | 未做 |
+| 2026-11-27 | [67｜冰寒：如何评价护肤专家的 AI 分身](https://www.xiaoyuzhoufm.com/episode/6b079752d234c4df10075b40 "67. 如何蒸馏一个皮肤科的博士：人类冰寒评价AI冰寒") · [音频](https://media.xyzcdn.net/663c1227c844ff347a305223/lsKS-t46ywwbZS0-ykJHvmxZq-ik.m4a) | 1小时 | [阅读报告](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md) |
 | 2026-11-22 | [短节目06｜代际成就与阶层流动的讨论](https://www.xiaoyuzhoufm.com/episode/6afbf071fe62f8f52c4c74bc "屠龙短节目06｜如何防止阶级下滑") · [音频](https://media.xyzcdn.net/663c1227c844ff347a305223/lne-RF2SkFZR8TaHLHJJtCnmo55v.m4a) | 9分钟 | 未做 |
 | 2026-11-20 | [66｜消费品牌经营：现金流、ROI 与用户价值](https://www.xiaoyuzhoufm.com/episode/6afeeddfa4a79edf137bd3e9 "66. 上财iMBA讲座：用量化思维做CEO") · [音频](https://media.xyzcdn.net/663c1227c844ff347a305223/ljCAvKwmeI8rF_7u-BVe3Xd0J89Y.m4a) | 40分钟 | 未做 |
 | 2026-11-19 | [短节目05｜科普绘本的选购误区](https://www.xiaoyuzhoufm.com/episode/6afbdc68a4a79edf137a82b3 "屠龙短节目05｜科普类绘本选购大坑") · [音频](https://dts-api.xiaoyuzhoufm.com/track/663c1227c844ff347a305223/6afbdc68a4a79edf137a82b3/media.xyzcdn.net/663c1227c844ff347a305223/loq_8DT-GhBnaO8gw8m1fXbxIJnt.m4a) | 15分钟 | 未做 |
