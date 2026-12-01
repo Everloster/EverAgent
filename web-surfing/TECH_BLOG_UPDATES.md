@@ -8,11 +8,13 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**76 篇已学习**，**10 篇有相关报告**，**545 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**77 篇已学习**，**10 篇有相关报告**，**544 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
 **本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
+
+[多 Agent 训练：共享奖励与信息聚合的评测边界](../ai-learning/reports/knowledge_reports/多Agent训练_共享奖励与信息聚合的评测边界_深度解析_20261201.md)也已完成，区分通信学习、重试预算和公平对照，并核对论文与教程的实现差异。
 
 **本次补充 32 篇**，发表于 2026-11-23—2026-11-30，检查窗口为 2026-11-23—2026-12-01。新增包括 GPU 后缀解码、多 Agent 训练、模型遗忘评测、API 迁移、Agent 代码审查、质谱与气候研究、开放小模型、文档转换和 Seed Audio 1.5。均保留原文、中文导读与学习状态；新增文章的学习进度随本轮报告逐篇回填。
 
@@ -22,7 +24,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 33 篇 |
+| [2026-11](#m202611) | 279 篇 | 34 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -670,7 +672,7 @@
 
 
 <details>
-<summary><strong>Hugging Face 与机构作者 · 40 篇 · 9 篇已学习</strong></summary>
+<summary><strong>Hugging Face 与机构作者 · 40 篇 · 10 篇已学习</strong></summary>
 
 - **11-30** [Hugging Face 开源 AI 状态报告：2026 年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 "State of Open Source on Hugging Face: Fall 2026") · 未做
 
@@ -700,7 +702,7 @@
 
   ggml-org 持续记录 Ryzen 与 Radeon 上的 prompt processing 和生成速度，可按模型、量化和构建版本比较；这些维度应保持一致后再解释性能变化。
 
-- **11-26** [多 Agent 系统：构建、训练与协作收益评测](https://huggingface.co/blog/training-swarms "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems") · 未做
+- **11-26** [多 Agent 系统：构建、训练与协作收益评测](https://huggingface.co/blog/training-swarms "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/多Agent训练_共享奖励与信息聚合的评测边界_深度解析_20261201.md)
 
   以四个 Agent 排序数字的可复现实验研究通信与团队奖励，比较训练团队和增加重试的收益；文章明确追问协作是否有用，还是只花了更多预算。
 
@@ -2550,10 +2552,12 @@
 
 ## 已有学习报告
 
-本轮清单中，76 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，77 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [多 Agent 训练：共享奖励、信息聚合与公平评测](../ai-learning/reports/knowledge_reports/多Agent训练_共享奖励与信息聚合的评测边界_深度解析_20261201.md) · 对应本页 1 篇原文。
 
 - [vLLM GPU 后缀解码：验证预算、共享语料与吞吐量口径](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md) · 对应本页 1 篇原文。
 

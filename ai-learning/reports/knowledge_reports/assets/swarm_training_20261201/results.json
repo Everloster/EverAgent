@@ -1,0 +1,36 @@
+{
+  "aggregation": {
+    "target": [
+      5,
+      5,
+      26,
+      78
+    ],
+    "owner_keyed_result": [
+      5,
+      5,
+      26,
+      78
+    ],
+    "value_deduplicated_result": [
+      5,
+      26,
+      78
+    ],
+    "message_events": 5,
+    "owners": 4
+  },
+  "team_success": true,
+  "correct_agent_fraction": 0.25,
+  "reward_half_budget": 0.875,
+  "reward_failed_short": 0.0,
+  "reward_full_budget": 0.75,
+  "heldout_wilson_26_of_32": [
+    0.6469084479862404,
+    0.9111045531043405
+  ],
+  "training_token_reduction": 0.3742837318447949,
+  "best_of_8_independent_homogeneous_p0656": 0.4188842609050625,
+  "best_of_8_heterogeneous_same_mean_p0_or01312": 0.33769626941341024,
+  "retry_token_ratio": 12.785347620234239
+}
