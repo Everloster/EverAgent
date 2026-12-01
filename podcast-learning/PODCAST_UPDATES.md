@@ -18,7 +18,7 @@
 
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**106 条已有专题报告**，**1 条仅有相关报告**，**369 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**107 条已有专题报告**，**1 条仅有相关报告**，**368 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -26,11 +26,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 162 条 | 86 条 |
+| [AI / 科技](#tech) | 162 条 | 87 条 |
 | [商业 / 投资 / 职场](#business) | 165 条 | 14 条 |
 | [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 106 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 107 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -38,7 +38,7 @@
 
 ## 最近一周
 
-2026-11-25—2026-12-01，共 41 条，其中 5 条已有专题报告。
+2026-11-25—2026-12-01，共 41 条，其中 6 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -62,7 +62,7 @@
 | 2026-11-29 | 课代表立正 | [立正说235｜公开做产品：关注度与长期使用](https://share.transistor.fm/s/b4fe7d7f "立正说 235｜满屏都是AI做的垃圾，还要不要 build in public？") | 9分钟 | 未做 |
 | 2026-11-28 | 高能量 | [246｜李智强：硬科技创业的方向与取舍](https://www.xiaoyuzhoufm.com/episode/6b085792640854f0e60801bd "Vol.246 刹车或油门：一个硬科技创业者的抉择与蜕变") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/lu7Ro9Spg16HYau72aDSBmpGa0Q4.m4a) | 1小时15分 | 未做 |
 | 2026-11-28 | 疯投圈 | [153｜新氧金星：从互联网平台到医美连锁](https://crazy.capital/153 "153 ✪ 从互联网到线下连锁：一家上市公司的二次创业——用信任破局复杂服务") | 1小时40分 | 未做 |
-| 2026-11-28 | 42章经 | [刘小排：产品需求、PMF、增长与商业化](https://www.xiaoyuzhoufm.com/episode/6b07e403d234c4df1007d91e "佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/lj98H-TyiqjqYqpmJi6M_K1yKkp7.m4a) | 1小时12分 | 未做 |
+| 2026-11-28 | 42章经 | [刘小排：产品需求、PMF、增长与商业化](https://www.xiaoyuzhoufm.com/episode/6b07e403d234c4df1007d91e "佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/lj98H-TyiqjqYqpmJi6M_K1yKkp7.m4a) | 1小时12分 | [阅读报告](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md) |
 | 2026-11-27 | 高能量 | [245｜阎焱、李智强：具身投资与业务现金流](https://www.xiaoyuzhoufm.com/episode/6b08459dd234c4df10087d02 "Vol.245 风投教父与具身黑马：如果泡沫破裂，你还能睡得着吗") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/lk5BCAmk4WiwgWWyEpdVGFecE-mF.m4a) | 2小时3分 | 未做 |
 | 2026-11-27 | 能者多唠｜商业原声 | [136｜韩旭：消费级外骨骼的需求与买单者](https://www.xiaoyuzhoufm.com/episode/6b08fa297ca7884a50f301f9 "Vol.136 20亿人看过的AI外骨骼，谁在真正买单？") · [音频](https://media.xyzcdn.net/64dc85711f9ccf7870016a0e/loyHdmqWYHs98RKCE9q74i36tHR7.m4a) | 1小时34分 | 未做 |
 | 2026-11-27 | 硅谷101 | [E261｜韩国美妆的品牌营销与产业链出海](https://sv101.fireside.fm/275 "E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？") | 1小时30分 | 未做 |
@@ -241,13 +241,13 @@
 <a id="show-42zhangjing"></a>
 
 <details>
-<summary><strong>42章经 · 7 条 · 6 条有报告</strong></summary>
+<summary><strong>42章经 · 7 条 · 7 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/evgg6xle9rdc) · [更早单集索引](./wiki/show-indexes/42zhangjing.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-11-28 | [刘小排：产品需求、PMF、增长与商业化](https://www.xiaoyuzhoufm.com/episode/6b07e403d234c4df1007d91e "佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/lj98H-TyiqjqYqpmJi6M_K1yKkp7.m4a) | 1小时12分 | 未做 |
+| 2026-11-28 | [刘小排：产品需求、PMF、增长与商业化](https://www.xiaoyuzhoufm.com/episode/6b07e403d234c4df1007d91e "佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/lj98H-TyiqjqYqpmJi6M_K1yKkp7.m4a) | 1小时12分 | [阅读报告](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md) |
 | 2026-11-14 | [贺嘉琛：2C、2B Agent 与企业持续学习](https://www.xiaoyuzhoufm.com/episode/6af6678d14d01a26f8a916f6 "复盘 2C 和 2B Agent 发展脉络｜对谈 Afk.surf 创始人嘉琛") · [音频](https://dts-api.xiaoyuzhoufm.com/track/648b0b641c48983391a63f98/6af6678d14d01a26f8a916f6/media.xyzcdn.net/648b0b641c48983391a63f98/ljFjTMoAfZYwI_agBwi1wZPgHCax.m4a) | 50分钟 | [阅读报告](./reports/2026-11-14_42zhangjing_jiachen-enterprise-agent.md) |
 | 2026-11-07 | [马骁腾：国产模型、Neo Lab 与 RLaaS](https://www.xiaoyuzhoufm.com/episode/6aec6bc06381f0f964c45068 "锐评国模与 Neo Lab，畅谈 RL 人生与 RLaaS &#124; 对谈 Mind Lab 首席科学家骁腾") · [音频](https://dts-api.xiaoyuzhoufm.com/track/648b0b641c48983391a63f98/6aec6bc06381f0f964c45068/media.xyzcdn.net/648b0b641c48983391a63f98/lglxSZWHG-HfxflKgavxCpsZm0Ep.m4a) | 1小时3分 | [阅读报告](./reports/2026-11-07_xiaoyuzhou-42zhangjing_xiaoteng-rl-rlaas.md) |
 | 2026-10-24 | [淏楠：跨过 Agent、多模态与具身的技术经验](https://www.xiaoyuzhoufm.com/episode/6ada2be4c96c8942ec10cb1e "少有的同时做过 Agent、多模态和具身的人 &#124; 对谈前混元多模态 RL Infra 负责人淏楠") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/lvbhcwVCtEq4TvFmVcbkRuBW0N82.m4a) | 54分钟 | [阅读报告](./reports/2026-10-24_xiaoyuzhou-42zhangjing_haonan-multimodal-rl-infra.md) |
