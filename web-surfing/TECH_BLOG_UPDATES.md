@@ -6,13 +6,15 @@
 
 想听播客，可以看 [小宇宙精选播客历史速看表](../podcast-learning/PODCAST_UPDATES.md)。
 
-**最近检查：2026-11-25（北京时间）** · **累计收录时段：2026-09-02—2026-11-25**
+**最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **599 篇**日期已核实的文章：**75 篇已学习**，**10 篇有相关报告**，**514 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**76 篇已学习**，**10 篇有相关报告**，**545 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
-**本次补充 25 篇**，其中 24 篇发表于 2026-11-21—2026-11-25 的检查窗口内，另补录 11 月 18 日的科学产出能耗测量文章。新增涉及生产监控、安全审查、生成式推荐、NVMe KV 缓存、机器人策略部署、蛋白质设计，以及企业采用 AI 的访谈研究。原文日期和学习状态均已核对，新增文章的学习进度随本轮报告更新。
+**本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
+
+**本次补充 32 篇**，发表于 2026-11-23—2026-11-30，检查窗口为 2026-11-23—2026-12-01。新增包括 GPU 后缀解码、多 Agent 训练、模型遗忘评测、API 迁移、Agent 代码审查、质谱与气候研究、开放小模型、文档转换和 Seed Audio 1.5。均保留原文、中文导读与学习状态；新增文章的学习进度随本轮报告逐篇回填。
 
 范围包括 AI 研究、模型与开发工具发布、Agent、评测、训练和推理工程。不同团队围绕同一技术写的独立文章分别保留，同一篇文章的镜像合并。
 
@@ -20,7 +22,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 247 篇 | 32 篇 |
+| [2026-11](#m202611) | 279 篇 | 33 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -272,7 +274,11 @@
 
 
 <details>
-<summary><strong>Google DeepMind · 11 篇</strong></summary>
+<summary><strong>Google DeepMind · 12 篇</strong></summary>
+
+- **11-25** [Mass Spec Skills：用 Agent 辅助解释串联质谱](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity") · 未做
+
+  DeepMind 将质谱分析工具与领域技能接入 Antigravity，辅助研究者从谱图寻找分子结构。正文日期为 11 月 25 日，RSS 标为 24 日；本条采用正文日期。
 
 - **11-23** [Agent 团队与 Lean 验证怎样改进量子算法](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification "Finding faster quantum algorithms with agents and formal verification") · 未做
 
@@ -322,7 +328,15 @@
 
 
 <details>
-<summary><strong>Google Research · 7 篇</strong></summary>
+<summary><strong>Google Research · 9 篇</strong></summary>
+
+- **11-30** [GenFocal：从粗粒度气候模型估计局部极端天气](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal "Bringing climate risk into focus with GenFocal") · 未做
+
+  Google Research 开源概率机器学习框架，把粗粒度全球气候模拟映射到局部天气分布，用于极端事件风险评估；这是统计风险估计，不是单次天气预报。
+
+- **11-25** [可核验的社会推理：从主观叙述判断隐藏动机](https://research.google/blog/verifiable-social-reasoning-for-llm-assistants "Verifiable Social Reasoning for LLM Assistants") · 未做
+
+  通过多 Agent 模拟预先设定隐藏动机，再评测助手如何根据用户转述判断社会情境；框架揭示叙述偏差与澄清不足，模拟得分不等于真实关系判断能力。
 
 - **11-23** [DeepCrossAttention：动态组合 Transformer 的历史层表示](https://research.google/blog/supercharging-transformer-residual-connections "Supercharging transformer residual connections") · 未做
 
@@ -356,7 +370,23 @@
 
 
 <details>
-<summary><strong>AMD ROCm · 28 篇 · 1 篇已学习</strong></summary>
+<summary><strong>AMD ROCm · 32 篇 · 1 篇已学习</strong></summary>
+
+- **11-26** [MI300 与 FlyDSL：软件解码优化 MXFP4 MoE](https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html "Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL") · 未做
+
+  拆解 MI300 上 MXFP4 MoE 的软件解码瓶颈，结合计数器、线程轨迹和 FlyDSL 源码优化查表实现，并核对位级一致性；适用范围取决于具体 GPU 与算子。
+
+- **11-26** [ROCprofiler PC Sampling：定位 GPU 指令级热点](https://rocm.blogs.amd.com/software-tools-optimization/pc-sampling-rocprofiler/README.html "Beyond Counters: Instruction-Level GPU Hotspot Profiling with PC Sampling in ROCprofiler-SDK") · 未做
+
+  介绍 ROCprofiler-SDK 的软件和硬件 PC Sampling，把耗时与停顿定位到指令或源码行，再用 GEMM 案例验证优化；采样归因与硬件计数器需要一起看。
+
+- **11-25** [xDiT 接入 ComfyUI：多 GPU 扩散模型推理](https://rocm.blogs.amd.com/artificial-intelligence/diffusion-xdit-comfyui/README.html "Introducing xDiT for ComfyUI") · 未做
+
+  介绍用 ComfyUI 节点配置 xDiT，让扩散图像或视频生成跨多张 GPU 运行，包括模型分片、预设、监控和卸载；实际并行策略取决于模型与硬件。
+
+- **11-25** [ROCm 10.1 与 Ray：调度 AMD GPU 的分布式 AI 工作流](https://rocm.blogs.amd.com/artificial-intelligence/rocm10.1-ray/README.html "ROCm 10.1.0 Support for Ray 2.59.0.amd0: Enabling Scalable AI Workflows") · 未做
+
+  介绍 Ray 2.59.0.amd0 对 ROCm 10.1 的支持、Instinct GPU 类型调度和 Ray Serve × vLLM 示例，保留原有 Ray API；部署须核对文中版本与硬件前提。
 
 - **11-23** [在 AMD GPU 上用 Genesis 训练四足机器人行走](https://rocm.blogs.amd.com/artificial-intelligence/rocm-genesis-quadrants/README.html "Train a Walking Robot with Genesis on AMD GPUs") · 未做
 
@@ -474,7 +504,15 @@
 
 
 <details>
-<summary><strong>NVIDIA 技术博客 · 38 篇 · 2 篇已学习</strong></summary>
+<summary><strong>NVIDIA 技术博客 · 40 篇 · 2 篇已学习</strong></summary>
+
+- **11-30** [Nemotron 3.5 Super VL：为浏览器任务做后训练](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents") · 未做
+
+  教程用 NeMo Gym 连接浏览器环境、工具和验证器，再以 NeMo RL 进行后训练，对比任务成功率和运行轨迹；结果来自文中规模有限的保留测试集。
+
+- **11-25** [NVFP4 注意力：通过寄存器复用优化 Blackwell](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling") · 未做
+
+  通过拆分注意力 tile 和循环使用寄存器，让 QK 计算与后续操作交叠。原文分别报告算子与世界模型端到端结果，不把局部加速等同于全部推理收益。
 
 - **11-24** [用 Megatron Core 准备市场数据并训练预测模型](https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core "Prepare Market Data for Forecasting with NVIDIA Megatron Core") · 未做
 
@@ -632,7 +670,47 @@
 
 
 <details>
-<summary><strong>Hugging Face 与机构作者 · 30 篇 · 9 篇已学习</strong></summary>
+<summary><strong>Hugging Face 与机构作者 · 40 篇 · 9 篇已学习</strong></summary>
+
+- **11-30** [Hugging Face 开源 AI 状态报告：2026 年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 "State of Open Source on Hugging Face: Fall 2026") · 未做
+
+  梳理 Hub 上的模型、数据集、许可、Agent 贡献与研究方向，也参考平台外的材料；平台活跃度及作者分析不能直接代表全部开源 AI 生态。
+
+- **11-30** [Ai2 Olmicro：五种规模的开放混合架构小模型](https://huggingface.co/blog/allenai/olmicro "Introducing Olmicro: Small, efficient hybrid models built in the open") · 未做
+
+  Ai2 发布五种规模的开放基座模型、训练配方、权重和代码，便于在较少算力下研究模型规模与后训练；混合架构的内存优势需要结合实际部署条件看。
+
+- **11-30** [Granite Docling V2：小型视觉语言模型转换完整文档](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion") · 未做
+
+  IBM 发布两款紧凑视觉语言模型，将整页内容一次转成带布局和阅读顺序的文档结构，覆盖表格、公式与代码；文中准确率和速度为团队评测。
+
+- **11-30** [NVIDIA AutoFA：从评测失败中发现可复用的问题模式](https://huggingface.co/blog/nvidia/autofa "AutoFA: Towards Targeted AI Improvement") · 未做
+
+  NVIDIA 将失败模式定义、运行轨迹和可执行检测器结合，帮助从总分下降定位具体问题并积累检测库；是否值得修复仍需任务负责人核对证据。
+
+- **11-30** [Arm 端侧 AI：手机上的语音生成与实时翻译](https://huggingface.co/blog/Arm/edge-ai-in-wonderland "Edge AI in wonderland") · 未做
+
+  Arm 用手机上的 Qwen3-TTS 和现场翻译说明离线语言能力的进展，并介绍预优化模型入口；正文是设备示例与开发导读，未独立复测延迟。
+
+- **11-27** [Trainium3 上的 LTX-2.5：音视频生成与推理优化](https://huggingface.co/blog/video-trainium3 "Taking Trainium3 to the Track: Generating Videos with LTX-2.5") · 未做
+
+  Hugging Face 分享在 Trainium3 上移植和优化 LTX-2.5 的过程，涵盖声音、视频和专业工作流；计时排除了模型加载，跨平台比较须注意测量条件。
+
+- **11-26** [llama.cpp × AMD：本地推理性能的持续评测看板](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon") · 未做
+
+  ggml-org 持续记录 Ryzen 与 Radeon 上的 prompt processing 和生成速度，可按模型、量化和构建版本比较；这些维度应保持一致后再解释性能变化。
+
+- **11-26** [多 Agent 系统：构建、训练与协作收益评测](https://huggingface.co/blog/training-swarms "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems") · 未做
+
+  以四个 Agent 排序数字的可复现实验研究通信与团队奖励，比较训练团队和增加重试的收益；文章明确追问协作是否有用，还是只花了更多预算。
+
+- **11-25** [IBM CUGA：面向印度本地语言的语音 Agent](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga "An Indic Voice Agent with CUGA") · 未做
+
+  IBM Research 以农业助手为例，把本地语言语音交互接入 CUGA，并讨论工具工作流、知识来源与安全控制；重点在可执行服务，而非只有语音界面。
+
+- **11-25** [单张 RTX PRO 6000 上的 Inkling 2 Mini 推理优化](https://huggingface.co/blog/inkling-2-mini-inference-hillclimb "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000") · 未做
+
+  记录单 GPU 上优化 Inkling 2 Mini 的过程，比较 vLLM、SGLang、量化与推测解码，保留无效尝试和评测陷阱；速度来自特定模型、硬件及运行条件。
 
 - **11-24** [Microduck 避障：Isaac Lab 与 Newton 的 Sim2Real 流程](https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton") · 未做
 
@@ -758,7 +836,11 @@
 
 
 <details>
-<summary><strong>PyTorch · 8 篇 · 3 篇已学习</strong></summary>
+<summary><strong>PyTorch · 9 篇 · 3 篇已学习</strong></summary>
+
+- **11-25** [vLLM 新加坡技术分享：Prefill、Agent 算子与新硬件](https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin "vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin") · 未做
+
+  汇总新加坡技术交流中关于流水线并行、Prefill、Agent 编写算子和新一代硬件的分享，适合寻找后续工程材料；会议展示不代表已在自己的负载上复现。
 
 - **11-24** [ExecuTorch 与 TensorRT：部署 PyTorch 机器人策略](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed "ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed") · 未做
 
@@ -779,7 +861,6 @@
 - **11-10** [ExecuTorch WebGPU：浏览器 GPU 上运行 PyTorch 模型](https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser "ExecuTorch WebGPU: PyTorch Models on the GPU, in the Browser") · **已学习**
 
   通过 torch.export 导出 .pte 文件，在浏览器 WebGPU 上推理，无需转换为其他框架格式。 [阅读报告](../ai-learning/reports/knowledge_reports/ExecuTorch_WebGPU_浏览器推理的数据路径与部署边界_深度解析_20261116.md)
-
 
 - **11-10** [TPU v7 上用 SGLang-TorchTPU 服务 Muse Spark Open](https://pytorch.org/blog/optimizing-muse-spark-open-on-tpu-v7-with-sglang-torchtpu "Optimizing Muse Spark Open on TPU v7 with SGLang-TorchTPU") · 未做
 
@@ -822,7 +903,11 @@
 </details>
 
 <details>
-<summary><strong>Cloudflare AI · 5 篇 · 1 篇已学习</strong></summary>
+<summary><strong>Cloudflare AI · 6 篇 · 1 篇已学习</strong></summary>
+
+- **11-25** [Cloudflare Search for Agents：为网站开放 Agent 搜索](https://blog.cloudflare.com/search-for-agents "Introducing Search for Agents") · 未做
+
+  Cloudflare 为站点提供自动索引、可发现的搜索 API 和 HTTP QUERY 入口，使 Agent 能查询内容；文章介绍产品接入方式，没有验证所有 Agent 的检索效果。
 
 - **11-18** [Clairic 与 Clairic-flash：开放权重的结构化提取](https://blog.cloudflare.com/open-clairic "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team") · 未做
 
@@ -847,7 +932,11 @@
 </details>
 
 <details>
-<summary><strong>Microsoft Research · 2 篇</strong></summary>
+<summary><strong>Microsoft Research · 3 篇</strong></summary>
+
+- **11-30** [模型真的遗忘了吗：换一种提问重新测试](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn "Forgotten, or just hidden? Stress testing how AI models unlearn") · 未做
+
+  Microsoft Research 用统一框架比较六种遗忘方法，再以改写、角色设定和多语言等对抗提问测试信息泄露。原文 reader 可读、HTTP 回源返回 403，发布日期取官方 RSS。
 
 - **11-10** [Lazarus：重编程休眠神经元给 AI Agent 植入后门](https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents") · 未做
 
@@ -860,7 +949,11 @@
 </details>
 
 <details>
-<summary><strong>vLLM · 14 篇 · 5 篇已学习</strong></summary>
+<summary><strong>vLLM · 15 篇 · 6 篇已学习</strong></summary>
+
+- **11-30** [vLLM GPU 后缀解码：无需草稿模型的推测生成](https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2 "Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM&#x27;s Model Runner V2") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)
+
+  vLLM v0.34.0 在 Model Runner V2 中将后缀匹配、候选投票和自适应验证放到 GPU，兼容异步调度；性能比较来自团队在特定并发与后端下的实验。
 
 - **11-24** [vLLM-GR：生成式推荐模型的在线推理](https://vllm.ai/blog/2026-11-24-vllm-gr-announcement "Announcing vLLM-GR: Efficient Inference for Generative Recommendation") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/vLLM_GR_语义ID生成与Beam搜索服务_深度解析_20261125.md)
 
@@ -969,7 +1062,15 @@
 </details>
 
 <details>
-<summary><strong>GitHub AI &amp; ML · 2 篇</strong></summary>
+<summary><strong>GitHub AI &amp; ML · 4 篇</strong></summary>
+
+- **11-30** [GitHub Copilot 代码审查：多个独立 Agent 怎样合并发现](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review "More agents, fewer blind spots: Inside GitHub Copilot code review") · 未做
+
+  GitHub 说明怎样组合互补模型的独立审查、合并候选发现并控制误报、成本和延迟；文中的检出概率推导依赖独立性，实际收益须看真实审查数据。
+
+- **11-25** [应用现代化：先建立行为证据，再选择下一步](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization "How to choose the next safe step in application modernization") · 未做
+
+  用四个公开应用说明如何盘点运行时、测试和外部接口，再选择范围明确的改造，并把方法写成 Copilot Agent Skill；架构判断仍由维护者承担。
 
 - **11-12** [Agent Skills 实践指南：一次构建、任意 Agent 运行](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills "Build once, run on any agent: A practical guide to agent skills") · 未做
 
@@ -982,7 +1083,11 @@
 </details>
 
 <details>
-<summary><strong>Amazon Science · 5 篇</strong></summary>
+<summary><strong>Amazon Science · 6 篇</strong></summary>
+
+- **11-30** [Agent 后训练：怎样提高每轮训练的样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training "Toward sample-efficient agentic post-training") · 未做
+
+  Amazon Science 总结 Agent 后训练中的五项经验，讨论怎样让每次训练运行产生更多有效学习；本条作为方法导读，不把样本效率直接换算为业务收益。
 
 - **11-24** [把上千台仓储机器人的路径规划写成最优运输问题](https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots "Lazy gas, hot gas, and a thousand robots") · 未做
 
@@ -1007,7 +1112,11 @@
 </details>
 
 <details>
-<summary><strong>Anthropic · 11 篇 · 3 篇已学习</strong></summary>
+<summary><strong>Anthropic · 12 篇 · 3 篇已学习</strong></summary>
+
+- **11-25** [Anthropic Messages API：从 Python 迁移到 Rust](https://www.anthropic.com/research/migrating-api-to-rust "Migrating our Messages API to Rust") · 未做
+
+  拆解在线 Messages API 从 Python 到 Rust 的迁移，重点是怎样验证既有行为、边缘情况和兼容性，而不只看代码能否生成或测试能否通过。
 
 - **11-23** [企业怎样采用 AI：58 家客户公司的访谈研究](https://www.anthropic.com/research/working-with-ai "Working with AI") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Working_with_AI_企业采用与组织瓶颈_深度解析_20261125.md)
 
@@ -1065,7 +1174,19 @@
 </details>
 
 <details>
-<summary><strong>Google Developers · 4 篇 · 2 篇已学习</strong></summary>
+<summary><strong>Google Developers · 7 篇 · 2 篇已学习</strong></summary>
+
+- **11-30** [Ironwood MoE 训练：从 2K 扩展到 8K TPU 芯片](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips") · 未做
+
+  在固定模型、数据、全局 batch 和目标验证损失下研究 DeepSeek-V3 的训练扩展，并介绍 MaxText 的 FSDP 与专家并行改进；性能为 Google 内部测量。
+
+- **11-24** [Agent Retrieval：托管文档摄取与带页码的检索结果](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval") · 未做
+
+  Agent Retrieval 预览功能负责解析、分段和嵌入文档或视频，SearchDocuments 返回页码或时间戳；文章给出接入示例，检索命中仍需核对原始内容。
+
+- **11-23** [语义治理策略：按用户意图检查 Agent 的工具调用](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies") · 未做
+
+  Google 在工具执行前检查自然语言策略及动作是否符合用户请求，并以 AgentDojo 测试间接提示注入；攻击与正常任务的结果应同时看，不能视作绝对防护。
 
 - **11-11** [A2UI 1.0：让 Agent 用原生交互界面回答](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences "A2UI 1.0: Build delightful, fast, reliable, agentic experiences") · **已学习**
 
@@ -1086,7 +1207,11 @@
 </details>
 
 <details>
-<summary><strong>MiniMax · 2 篇</strong></summary>
+<summary><strong>MiniMax · 3 篇</strong></summary>
+
+- **11-26** [MiniMax H3 Family：模型扩展与开放生态](https://www.minimax.io/blog/minimax-h3-family "The H3 Family: Models, Community, and What&#x27;s Next") · 未做
+
+  介绍 H3 与 H3-Image 及扩展模型的发布和使用入口，讨论开放模型怎样形成多模态创作生态；衍生数量、下载量和采用情况来自 MiniMax 披露。
 
 - **11-20** [MiniMax 内部研究模型：自动化密码分析实验](https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model "Practical cryptanalysis with MiniMax&#x27;s latest Internal Model") · 未做
 
@@ -1132,6 +1257,15 @@
 - **11-09** [Codex × ModRetro：从游戏创意到复古掌机](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic "Building a retro handheld game with Codex and ModRetro") · 未做
 
   介绍通过 Codex 插件开发掌机游戏的流程，将代码生成、构建和实际设备体验串联起来。
+
+</details>
+
+<details>
+<summary><strong>ByteDance Seed · 1 篇</strong></summary>
+
+- **11-30** [Seed Audio 1.5：视频参考、多轨分离与长音频](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production "Introducing Seed Audio 1.5: Audio Creation for Professional Production") · 未做
+
+  Seed 的音频模型新增视频参考、多轨分离和最长六分钟生成，并说明时序控制与配音用途；正文同时列出长段一致性、串音与复杂指令仍待改善。
 
 </details>
 
@@ -2416,10 +2550,12 @@
 
 ## 已有学习报告
 
-本轮清单中，75 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，76 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [vLLM GPU 后缀解码：验证预算、共享语料与吞吐量口径](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md) · 对应本页 1 篇原文。
 
 - [企业用上 AI 之后：为什么个人提速，还没有变成整个公司的收益](../ai-learning/reports/knowledge_reports/Working_with_AI_企业采用与组织瓶颈_深度解析_20261125.md) · 对应本页 1 篇原文。
 
@@ -2590,42 +2726,44 @@
 
 ## 渠道获取情况
 
-2026-11-25 已检查注册表全部 28 个渠道，通过技术博客雷达、官方 RSS、目录与原文回读补入 25 篇文章。14 个 RSS 均取得可解析内容。日期取原文或官方订阅，较短检查窗口继续追加到历史清单。
+2026-12-01 已检查注册表全部 28 个渠道，结合技术博客雷达、官方 RSS、目录与原文补入 32 篇技术文章。搜索型渠道即使返回成功，也可能只给旧文或缺少日期；本轮另读官方目录，不把零命中解释为没有更新。
 
-Sakana 的 Namazu Small 与应用研究组原文日期分别为 11 月 25 日、24 日，RSS 的 UTC 日期各早一天，采用正文日期。Science per Joule 的 RSS 返回日期与原文不一致，按原文 11 月 18 日补档。GitHub 搜索中的多篇旧文已回读日期，近期数量按实际发布日计算。
+RSS 和页面先通过 eacli 读取。当前 eacli 将部分大结果放入 artifact，本轮取回文件后再核对内容；RSS XML 结构缺失、返回错误或超时后，降级读取同一官方订阅。Microsoft Research 的原文 reader 可读，HTTP 回源返回 403；其 11 月 30 日发布日期取官方 RSS。
 
-Google DeepMind 的量子算法文章在 eacli 超时后，从同一官方地址取得原文。Ai2 目录返回 403，Z.ai /blog 返回 404，Mistral 与 Google Developers 目录读取超时。混元目录返回动态外壳，Qwen 搜索返回的模型页面也只有外壳，近期与历史获取缺口继续保留。
+DeepMind 的 Mass Spec Skills 正文为 11 月 25 日，RSS 为 24 日，采用正文日期。NVIDIA Mission Control 搜索线索在订阅中标为 25 日，原文实际为 19 日，未作为本轮近期新增。Anthropic 的 advanced tool use 与员工使用 AI 研究分别为 2025 年 11 月、12 月旧文，也未算入本轮。
+
+Ai2 官方目录与部分原文 HTTP 回源仍返回 403，但 Ai2 在 Hugging Face 发布的 Olmicro 已取得正文。腾讯混元与 Qwen 目录仍是动态外壳，Z.ai /blog 返回 404；这些近期与历史缺口继续保留。Seed 官方目录和 Seed Audio 1.5 原文已可读取，本轮补入 11 月 30 日发布。
 
 | 渠道 | 累计已收录 | 获取情况与待补项 |
 | --- | ---: | --- |
-| [OpenAI Developers](https://developers.openai.com/blog/) | 14 | 核对官方目录和两篇原文，补录生产监控与 Codex Security 开发流程，日期分别为 11 月 24 日和 23 日。 |
-| [OpenAI 研究与技术更新](https://openai.com/news/) | 68 | 核对官方 RSS 和原文，补录蛋白质设计、系外行星候选搜索与 Shirudo 运行时防护。 |
-| [Anthropic](https://www.anthropic.com/engineering) | 31 | 回读研究目录与原文，补录 11 月 23 日 Working with AI 企业访谈，样本与结论按作者披露。 |
-| [Google Research](https://research.google/blog/) | 18 | 核对官方 RSS 和原文，补录 DeepCrossAttention 的残差连接研究。 |
-| [Google DeepMind](https://deepmind.google/discover/blog/) | 30 | RSS 与原文核对量子算法的 Agent 搜索和 Lean 验证，原页超时后同 URL 降级成功。 |
-| [Google Developers](https://developers.googleblog.com/) | 20 | 搜索未取得近期可核实新增，官方目录与 HTTP 降级均超时，保留覆盖缺口。 |
-| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | 12 | 官方 RSS 可读，检查窗口内未取得需新增的技术文章，历史覆盖缺口保留。 |
-| [Apple 机器学习研究](https://machinelearning.apple.com/) | 17 | 官方 RSS 可读，检查窗口内未取得需新增条目，保留已有正文与日期说明。 |
-| [Meta AI / FAIR](https://ai.meta.com/blog/) | 0 | 官方目录可读，最新可见条目仍为 7 月 27 日，近期搜索与目录覆盖缺口保留。 |
-| [Ai2](https://allenai.org/blog) | 1 | 官方目录返回 403，Theorizer 等日期待补线索保留，Ai2 在 Hugging Face 发布的 RoboTrack 按实际渠道收录。 |
-| [ByteDance Seed](https://seed.bytedance.com/en/) | 0 | 目录仍返回动态外壳，未取得近期日期已核实新增，保留获取缺口。 |
-| [腾讯混元](https://hy.tencent.ai/research) | 3 | 目录返回动态外壳，搜索未取得近期日期已核实新增，保留获取缺口。 |
-| [Qwen](https://qwen.ai/blog) | 0 | 搜索有模型发布线索，原页和目录均返回动态外壳，无法核实近期发布日期，保留缺口。 |
-| [Kimi](https://www.kimi.com/blog) | 1 | 官方研究目录可读，搜索的 K2 Thinking 为旧文，未取得近期需新增的日期已核实文章。 |
-| [vLLM](https://vllm.ai/blog/) | 49 | 核对 RSS 和三篇原文，补录 ERNIE 5.5 插件支持、vLLM-GR 生成式推荐与 NVMe KV 缓存。 |
-| [PyTorch](https://pytorch.org/blog/) | 34 | 核对 RSS 与原文，补录 ExecuTorch-TensorRT 的机器人策略部署。 |
-| [AMD ROCm](https://rocm.blogs.amd.com/blog.html) | 75 | 核对 RSS 与原文，补录 MI455X FP4 GEMM 汇编优化与 Genesis 机器人训练。 |
-| [NVIDIA 技术博客](https://developer.nvidia.com/blog/) | 101 | 核对 RSS 和原文，补录本地 Cosmos 3、市场数据预测、AI 动画与 DLSS 5，另按原文日期补档 Science per Joule。 |
-| [Hugging Face 与机构作者](https://huggingface.co/blog) | 54 | 核对 RSS 与三篇原文，补录 Agent 评测、NVIDIA Microduck 避障与 Ai2 RoboTrack。 |
-| [GitHub AI & ML](https://github.blog/ai-and-ml/) | 6 | 官方订阅可读，搜索新线索经原文核对为旧文，近期与历史覆盖缺口保留。 |
-| [Cloudflare AI](https://blog.cloudflare.com/) | 10 | 官方 RSS 可读，窗口内所见 DNS 工程文章超出本清单 AI 技术范围。 |
-| [Amazon Science](https://www.amazon.science/blog) | 14 | 核对官方 RSS 和原文，补录将多机器人路径规划转化为最优运输问题的研究。 |
-| [Sakana AI](https://sakana.ai/blog) | 19 | 补录 Namazu Small 和应用研究组，正文分别为 11 月 25 日、24 日，采用日本当地日历日期。 |
-| [MiniMax](https://www.minimax.io/blog) | 4 | 官方研究目录可读，最新可见密码分析文章已收录，未取得近期需新增条目。 |
-| [Mistral AI](https://mistral.ai/news) | 4 | 搜索未取得近期可核实新增，目录与 HTTP 降级均超时，保留获取缺口。 |
-| [Z.ai / 智谱](https://z.ai/blog) | 6 | 搜索未取得近期可核实新增，/blog 返回 404，保留日期与历史覆盖缺口。 |
-| [DeepSeek](https://www.deepseek.com/en/news) | 1 | 官方 sitemap 可读，未取得确切发布日期的近期新增，页面更新时间继续单独看待。 |
-| [Manus](https://manus.im/blog) | 7 | 官方目录可读，最新可见 11 月 16 日赞助消息，已有技术文章与学习记录保留。 |
+| [OpenAI Developers](https://developers.openai.com/blog/) | 14 | 官方目录可读，最近可见生产监控与安全开发流程已在清单中；未取得窗口内需新增的文章。 |
+| [OpenAI 研究与技术更新](https://openai.com/news/) | 68 | 核对官方 RSS 与目录；11 月 30 日新增为公司立场文章，未纳入本清单技术范围。 |
+| [Anthropic](https://www.anthropic.com/engineering) | 32 | 核对工程和研究目录，补入 11 月 25 日 Messages API Rust 迁移；搜索返回的部分文章经原文核实为 2025 年旧文。 |
+| [Google Research](https://research.google/blog/) | 20 | RSS 与原文补入 GenFocal 气候风险和可核验社会推理两篇，日期分别为 11 月 30 日和 25 日。 |
+| [Google DeepMind](https://deepmind.google/discover/blog/) | 31 | 补入 Mass Spec Skills；原文为 11 月 25 日，RSS 为 24 日，采用正文日期。 |
+| [Google Developers](https://developers.googleblog.com/) | 23 | 官方目录与原文可读，补入 MoE 训练扩展、Agent Retrieval 和语义治理三篇；较早线索未计入本轮。 |
+| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | 13 | 补入模型遗忘压力测试，日期取官方 RSS；原文 reader 可读，HTTP 返回 403，未独立复验研究结果。 |
+| [Apple 机器学习研究](https://machinelearning.apple.com/) | 17 | 官方 RSS 已检查，未取得窗口内需新增条目；历史缺口继续保留。 |
+| [Meta AI / FAIR](https://ai.meta.com/blog/) | 0 | 官方目录可读，最新可见仍为 7 月 27 日；未取得近期日期已核实新增，覆盖缺口保留。 |
+| [Ai2](https://allenai.org/blog) | 1 | 官方目录及部分原文 HTTP 返回 403，reader 不足以核实新的近期日期；Olmicro 按实际发布渠道收录在 Hugging Face。 |
+| [ByteDance Seed](https://seed.bytedance.com/en/) | 1 | 目录和 Seed Audio 1.5 原文已可读，补入 11 月 30 日发布；此前未补齐的历史仍有缺口。 |
+| [腾讯混元](https://hy.tencent.ai/research) | 3 | 目录仍返回动态外壳，未取得近期日期已核实新增；保留获取缺口。 |
+| [Qwen](https://qwen.ai/blog) | 0 | 目录及 Qwen3.8 页面仍返回动态外壳，搜索线索未取得可核实的近期日期；保留缺口。 |
+| [Kimi](https://www.kimi.com/blog) | 1 | 官方研究目录可读，最新可见 K3.1 Pro 为 10 月 24 日；未取得窗口内需新增条目。 |
+| [vLLM](https://vllm.ai/blog/) | 50 | RSS 和原文补入 11 月 30 日 GPU 后缀解码；窗口内其他订阅条目已在清单中。 |
+| [PyTorch](https://pytorch.org/blog/) | 35 | 补入 11 月 25 日 vLLM 新加坡技术分享；会议日程通知未纳入技术文章清单。 |
+| [AMD ROCm](https://rocm.blogs.amd.com/blog.html) | 79 | RSS 与原文补入 xDiT、Ray、MXFP4 MoE 和 PC Sampling 四篇，核对页面日期和适用版本。 |
+| [NVIDIA 技术博客](https://developer.nvidia.com/blog/) | 103 | 补入浏览器 Agent 后训练和 NVFP4 注意力优化；Mission Control 原文为 11 月 19 日，未按 RSS 的 25 日算近期新增。 |
+| [Hugging Face 与机构作者](https://huggingface.co/blog) | 64 | RSS 与原文补入 10 篇，覆盖 Ai2、IBM、NVIDIA、Arm 和官方项目作者；未使用个人媒体转载。 |
+| [GitHub AI & ML](https://github.blog/ai-and-ml/) | 8 | 官方 RSS 与原文补入多 Agent 代码审查和应用现代化两篇，日期分别为 11 月 30 日和 25 日。 |
+| [Cloudflare AI](https://blog.cloudflare.com/) | 11 | RSS 与原文补入 Search for Agents；DNS 与纯密码学更新未纳入本清单 AI 技术范围。 |
+| [Amazon Science](https://www.amazon.science/blog) | 15 | RSS 与原文补入 11 月 30 日 Agent 后训练的样本效率文章。 |
+| [Sakana AI](https://sakana.ai/blog) | 19 | 官方 RSS 已检查；未取得窗口内需新增条目，已有正文日期说明继续保留。 |
+| [MiniMax](https://www.minimax.io/blog) | 5 | 目录与原文补入 11 月 26 日 H3 Family；采用和下载数字按厂商披露看待。 |
+| [Mistral AI](https://mistral.ai/news) | 4 | reader 可读目录，HTTP 回源仍超时；最新可见目录文章为 11 月 5 日，历史覆盖缺口保留。 |
+| [Z.ai / 智谱](https://z.ai/blog) | 6 | /blog 仍返回 404，搜索未取得近期日期已核实新增；保留获取缺口。 |
+| [DeepSeek](https://www.deepseek.com/en/news) | 1 | 官方 sitemap 已检查，未取得确切发布日期的近期新增；不把 lastmod 当作发布时间。 |
+| [Manus](https://manus.im/blog) | 7 | 官方目录可读，最新可见仍为 11 月 16 日赞助消息；未取得窗口内需新增技术文章。 |
 
 ## 日期与学习记录怎么维护
 
