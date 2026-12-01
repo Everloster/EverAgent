@@ -7,6 +7,8 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | web-surfing |
+| 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | web-surfing |
 | 2026-11-29 | [AI 行业日报 · 2026-11-29](../web-surfing/reports/ai-news-daily-2026-11-29.md) | web-surfing |
 | 2026-11-28 | [AI 行业日报 · 2026-11-28](../web-surfing/reports/ai-news-daily-2026-11-28.md) | web-surfing |
 | 2026-11-27 | [AI 行业日报 · 2026-11-27](../web-surfing/reports/ai-news-daily-2026-11-27.md) | web-surfing |
@@ -30,8 +32,6 @@
 | 2026-11-26 | [《Agent 演义》15｜T3：多环境、远程与移动工作](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_15_T3_%E5%A4%9A%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%A7%BB%E5%8A%A8%E5%B7%A5%E4%BD%9C_20261126.md) | ai-learning |
 | 2026-11-26 | [《Agent 演义》14｜T3：从实现到反馈与交付](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_14_T3_%E5%AE%9E%E7%8E%B0%E5%8F%8D%E9%A6%88%E4%B8%8E%E4%BA%A4%E4%BB%98_20261126.md) | ai-learning |
 | 2026-11-26 | [《Agent 演义》13｜T3：委派、子 Agent 与并行任务](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_13_T3_%E5%AD%90Agent%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%A7%94%E6%B4%BE_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》12｜T3：什么时候换模型，什么时候换 Agent](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_12_T3_%E6%8D%A2%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%8D%A2Agent_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》11｜T3：把线程用成日常工作单元](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_11_T3_%E7%BA%BF%E7%A8%8B%E4%B8%8E%E6%97%A5%E5%B8%B8%E5%B7%A5%E4%BD%9C_20261126.md) | ai-learning |
 
 ## 🤖 AI Learning（256 篇）
 
@@ -708,10 +708,12 @@
 | 2026-03-17 | [AstrBotDevs/AstrBot](../github-trending-analyzer/reports/research_AstrBotDevs_AstrBot.md) | — |
 | 2026-03-17 | [666ghj/BettaFish 深度研究报告](../github-trending-analyzer/reports/research_666ghj_BettaFish.md) | — |
 
-## 🏄 Web Surfing（71 篇）
+## 🏄 Web Surfing（73 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | `ai_news`, `daily` |
+| 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | `ai_news`, `daily` |
 | 2026-11-29 | [AI 行业日报 · 2026-11-29](../web-surfing/reports/ai-news-daily-2026-11-29.md) | `ai_news`, `daily` |
 | 2026-11-28 | [AI 行业日报 · 2026-11-28](../web-surfing/reports/ai-news-daily-2026-11-28.md) | `ai_news`, `daily` |
 | 2026-11-27 | [AI 行业日报 · 2026-11-27](../web-surfing/reports/ai-news-daily-2026-11-27.md) | `ai_news`, `daily` |
