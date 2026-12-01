@@ -8,13 +8,15 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**77 篇已学习**，**10 篇有相关报告**，**544 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**78 篇已学习**，**10 篇有相关报告**，**543 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
 **本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
 
 [多 Agent 训练：共享奖励与信息聚合的评测边界](../ai-learning/reports/knowledge_reports/多Agent训练_共享奖励与信息聚合的评测边界_深度解析_20261201.md)也已完成，区分通信学习、重试预算和公平对照，并核对论文与教程的实现差异。
+
+[AI 生产服务迁移：Rust 行为一致性与验证闭环](../ai-learning/reports/knowledge_reports/AI生产服务迁移_Rust行为一致性与验证闭环_深度解析_20261201.md)已完成独立复核，保留测试与生产请求分母、图表范围和副作用边界。
 
 **本次补充 32 篇**，发表于 2026-11-23—2026-11-30，检查窗口为 2026-11-23—2026-12-01。新增包括 GPU 后缀解码、多 Agent 训练、模型遗忘评测、API 迁移、Agent 代码审查、质谱与气候研究、开放小模型、文档转换和 Seed Audio 1.5。均保留原文、中文导读与学习状态；新增文章的学习进度随本轮报告逐篇回填。
 
@@ -24,7 +26,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 34 篇 |
+| [2026-11](#m202611) | 279 篇 | 35 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -1114,9 +1116,9 @@
 </details>
 
 <details>
-<summary><strong>Anthropic · 12 篇 · 3 篇已学习</strong></summary>
+<summary><strong>Anthropic · 12 篇 · 4 篇已学习</strong></summary>
 
-- **11-25** [Anthropic Messages API：从 Python 迁移到 Rust](https://www.anthropic.com/research/migrating-api-to-rust "Migrating our Messages API to Rust") · 未做
+- **11-25** [Anthropic Messages API：从 Python 迁移到 Rust](https://www.anthropic.com/research/migrating-api-to-rust "Migrating our Messages API to Rust") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/AI生产服务迁移_Rust行为一致性与验证闭环_深度解析_20261201.md)
 
   拆解在线 Messages API 从 Python 到 Rust 的迁移，重点是怎样验证既有行为、边缘情况和兼容性，而不只看代码能否生成或测试能否通过。
 
@@ -2552,10 +2554,12 @@
 
 ## 已有学习报告
 
-本轮清单中，77 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，78 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [AI 生产服务迁移：Rust 行为一致性与验证闭环](../ai-learning/reports/knowledge_reports/AI生产服务迁移_Rust行为一致性与验证闭环_深度解析_20261201.md) · 对应本页 1 篇原文。
 
 - [多 Agent 训练：共享奖励、信息聚合与公平评测](../ai-learning/reports/knowledge_reports/多Agent训练_共享奖励与信息聚合的评测边界_深度解析_20261201.md) · 对应本页 1 篇原文。
 

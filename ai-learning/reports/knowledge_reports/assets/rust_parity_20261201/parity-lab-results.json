@@ -1,0 +1,49 @@
+{
+  "json": {
+    "same_parsed_object": true,
+    "same_prompt_bytes": false,
+    "fingerprint": {
+      "first_diff_byte": 10,
+      "old_bytes": 24,
+      "new_bytes": 16
+    }
+  },
+  "independent_model_samples": {
+    "old_reply": "answer-a",
+    "new_reply": "answer-b",
+    "match": false
+  },
+  "same_model_reply_replayed": {
+    "old_stream": "answer-a",
+    "new_stream": "answer-a",
+    "match": true
+  },
+  "masked_diff": {
+    "before": {
+      "first_diff_byte": 0,
+      "old_bytes": 4,
+      "new_bytes": 4
+    },
+    "after_fixing_first": {
+      "first_diff_byte": 2,
+      "old_bytes": 4,
+      "new_bytes": 4
+    }
+  },
+  "traffic_mix": {
+    "before": {
+      "affected_feature_requests": 100,
+      "diffs": 10,
+      "all_requests": 1000,
+      "feature_rate": 0.1,
+      "overall_rate": 0.01
+    },
+    "after": {
+      "affected_feature_requests": 10,
+      "diffs": 1,
+      "all_requests": 1000,
+      "feature_rate": 0.1,
+      "overall_rate": 0.001
+    }
+  }
+}
