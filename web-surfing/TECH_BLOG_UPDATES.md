@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**79 篇已学习**，**10 篇有相关报告**，**542 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**80 篇已学习**，**10 篇有相关报告**，**541 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
@@ -20,6 +20,8 @@
 
 [AutoFA 失败分析：检测关联与机制证据](../ai-learning/reports/knowledge_reports/AutoFA失败分析_检测关联与机制证据_深度解析_20261201.md)已完成，区分归一化precision、尝试与任务覆盖、轨迹机制支持和训练成因，并对照固定版本的复核政策。
 
+[浏览器 Agent 后训练：可验证奖励与留出评测](../ai-learning/reports/knowledge_reports/浏览器Agent后训练_可验证奖励与留出评测_深度解析_20261201.md)已完成，复算20题配对结果并区分validation、test与配置范围；伴随目录仍缺完整代码和数据，未声称复现训练。
+
 **本次补充 32 篇**，发表于 2026-11-23—2026-11-30，检查窗口为 2026-11-23—2026-12-01。新增包括 GPU 后缀解码、多 Agent 训练、模型遗忘评测、API 迁移、Agent 代码审查、质谱与气候研究、开放小模型、文档转换和 Seed Audio 1.5。均保留原文、中文导读与学习状态；新增文章的学习进度随本轮报告逐篇回填。
 
 范围包括 AI 研究、模型与开发工具发布、Agent、评测、训练和推理工程。不同团队围绕同一技术写的独立文章分别保留，同一篇文章的镜像合并。
@@ -28,7 +30,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 36 篇 |
+| [2026-11](#m202611) | 279 篇 | 37 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -510,9 +512,9 @@
 
 
 <details>
-<summary><strong>NVIDIA 技术博客 · 40 篇 · 2 篇已学习</strong></summary>
+<summary><strong>NVIDIA 技术博客 · 40 篇 · 3 篇已学习</strong></summary>
 
-- **11-30** [Nemotron 3.5 Super VL：为浏览器任务做后训练](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents") · 未做
+- **11-30** [Nemotron 3.5 Super VL：为浏览器任务做后训练](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/浏览器Agent后训练_可验证奖励与留出评测_深度解析_20261201.md)
 
   教程用 NeMo Gym 连接浏览器环境、工具和验证器，再以 NeMo RL 进行后训练，对比任务成功率和运行轨迹；结果来自文中规模有限的保留测试集。
 
@@ -2556,10 +2558,12 @@
 
 ## 已有学习报告
 
-本轮清单中，79 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，80 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [浏览器 Agent 后训练：可验证奖励与留出评测](../ai-learning/reports/knowledge_reports/浏览器Agent后训练_可验证奖励与留出评测_深度解析_20261201.md) · 对应本页 1 篇原文。
 
 - [AutoFA 失败分析：检测关联与机制证据](../ai-learning/reports/knowledge_reports/AutoFA失败分析_检测关联与机制证据_深度解析_20261201.md) · 对应本页 1 篇原文。
 

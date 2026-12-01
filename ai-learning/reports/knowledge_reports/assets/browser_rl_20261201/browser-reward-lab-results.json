@@ -1,0 +1,23 @@
+{
+  "synthetic_verifier": {
+    "wrong_priority": false,
+    "exact_record": true,
+    "duplicate_write": false
+  },
+  "published_counts_reconstruction": {
+    "n": 20,
+    "both_success": 10,
+    "improved": 7,
+    "regressed": 0,
+    "both_failed": 3,
+    "baseline": 0.5,
+    "tuned": 0.85,
+    "percentage_point_gain": 35.0
+  },
+  "coordinate_example": {
+    "model_view_width": 800,
+    "browser_width": 1600,
+    "model_x": 200,
+    "mapped_browser_x": 400.0
+  }
+}
