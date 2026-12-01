@@ -16,9 +16,11 @@
 
 **本轮学习（2026-11-25）：**[沈驿康谈 RSI、持续学习与预训练](./reports/2026-11-25_zhangxiaojun_158-rsi-pretraining.md)；[AI 泡沫分析：拆开流动性与融资的推断](./reports/2026-11-25_gaonengliang_244-ai-liquidity.md)；[AI 算力融资：订单、现金流与偿付日](./reports/2026-11-25_sv101_260-ai-compute-credit.md)；[曾晓东谈原生端侧模型：145B 的运行条件](./reports/2026-11-25_crossing_zeng-xiaodong-edge0.md)；[Apple 谈 AI 音乐与播客：透明、发现与收入](./reports/2026-11-25_saibo-duihua_62-apple-ai-creators.md)。
 
+**本轮学习（2026-12-01）：**[机器人产品验证](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md)、[AI产品需求与PMF](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md)、[数学证明与人类理解](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md)、[专家AI分身评测](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md)、[邓煜的数学实践与研究价值](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md)均已完成独立复核；正文保留实际证据范围与未验证项。
+
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**108 条已有专题报告**，**1 条仅有相关报告**，**367 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**109 条已有专题报告**，**1 条仅有相关报告**，**366 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -26,11 +28,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 162 条 | 87 条 |
-| [商业 / 投资 / 职场](#business) | 165 条 | 14 条 |
-| [泛文化 / 生活 / 健康](#life) | 149 条 | 7 条 |
+| [AI / 科技](#tech) | 162 条 | 88 条 |
+| [商业 / 投资 / 职场](#business) | 165 条 | 15 条 |
+| [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 108 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 109 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -38,7 +40,7 @@
 
 ## 最近一周
 
-2026-11-25—2026-12-01，共 41 条，其中 7 条已有专题报告。
+2026-11-25—2026-12-01，共 41 条，其中 8 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -54,7 +56,7 @@
 | 2026-11-30 | 菠萝健康派 | [142｜杨犇龙：结节的发现、判断与治疗讨论](https://www.xiaoyuzhoufm.com/episode/6b0b8d904f8498e1dc587b84 "杨犇龙教授：为什么越来越多人长结节？哪些需要切？vol.142") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/lhwPeHumDv-6U9ph5ZwMxOoCHB3D.m4a) | 1小时4分 | 未做 |
 | 2026-11-30 | 硅谷101 | [E262｜AI 数学、Lean 验证与人类理解](https://sv101.fireside.fm/276 "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美") | 1小时49分 | [阅读报告](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md) |
 | 2026-11-30 | 晚点聊 LateTalk | [191｜COINS、BIS 与跨境投资和算力限制](https://podcast.latepost.com/191 "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招") | 1小时43分 | 未做 |
-| 2026-11-30 | 张小珺Jùn｜商业访谈录 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | 未做 |
+| 2026-11-30 | 张小珺Jùn｜商业访谈录 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | [阅读报告](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md) |
 | 2026-11-30 | 大小马聊科技 | [V96｜特斯拉 FSD、小鹏智驾与机器人](https://www.xiaoyuzhoufm.com/episode/6b0d4cc48006ecbdc5fefe48 "V96.深度解读：特斯拉FSD和小鹏科技日，中美硬核科技正面交锋？") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/llNA6yZBcsxGePvsd-9B_x9Le4x-.m4a) | 57分钟 | 未做 |
 | 2026-11-30 | 声动早咖啡 | [中国电视剧出海：奈飞榜单与海外观众](https://www.xiaoyuzhoufm.com/episode/6b0c1c224f8498e1dc593566 "《早春晴朗》《逐玉》纷纷跻身奈飞榜单，中国电视剧为何在海外越来越受欢迎？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/lkXYGX9jXqgCWiJFCzP8zsRLbRzz.m4a) | 16分钟 | 未做 |
 | 2026-11-30 | 听懂涨声 | [生活与投资：时间安排和从容的底气](https://www.xiaoyuzhoufm.com/episode/6b0c0d858006ecbdc5fd387a "人生自在处：如果明天不用上班，你知道自己想做什么吗？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/ljnb6zoYKteZGXrJw68WQtsB9_n0.m4a) | 59分钟 | 未做 |
@@ -96,13 +98,13 @@
 <a id="show-zhangxiaojun"></a>
 
 <details>
-<summary><strong>张小珺Jùn｜商业访谈录 · 7 条 · 4 条有报告</strong></summary>
+<summary><strong>张小珺Jùn｜商业访谈录 · 7 条 · 5 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/dk4yh3pkpjp3) · [更早单集索引](./wiki/show-indexes/zhangxiaojun.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-11-30 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | 未做 |
+| 2026-11-30 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | [阅读报告](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md) |
 | 2026-11-25 | [158｜沈驿康：xAI、RSI、持续学习与硅谷创业](https://www.xiaoyuzhoufm.com/episode/6b05746801b0ab432eddab62 "158.【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/lo59f0zXlNXrDkwHxIAtSKKZ8KF0.m4a) | 3小时23分 | [阅读报告](./reports/2026-11-25_zhangxiaojun_158-rsi-pretraining.md) |
 | 2026-11-18 | [157｜蔡伟：Personal Agent 的需求、入口与产品竞争](https://www.xiaoyuzhoufm.com/episode/6afd12c6a4a79edf137afd61 "157. 复盘Personal Agent集体诞生背后：和蔡伟聊AI产品史、需求真伪、入口与未来想象") · [音频](https://dts-api.xiaoyuzhoufm.com/track/626b46ea9cbbf0451cf5a962/6afd12c6a4a79edf137afd61/media.xyzcdn.net/626b46ea9cbbf0451cf5a962/ltU-y2wl0s2fvaEJBluGHouM2hO0.m4a) | 2小时44分 | 未做 |
 | 2026-11-13 | [156｜梁其伟：影之刃零制作人的 6 小时访谈](https://www.xiaoyuzhoufm.com/episode/6af5debf14d01a26f8a900ac "156. 《侠》｜对影之刃零制作人梁其伟6小时访谈") · [音频](https://dts-api.xiaoyuzhoufm.com/track/626b46ea9cbbf0451cf5a962/6af5debf14d01a26f8a900ac/media.xyzcdn.net/626b46ea9cbbf0451cf5a962/lvnhry4gLCC3Ut_6NMJN7QRmdDaN.m4a) | 6小时27分 | 未做 |

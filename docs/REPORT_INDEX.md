@@ -7,6 +7,16 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
+| 2026-12-01 | [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](../podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md) | podcast-learning |
+| 2026-12-01 | [当AI能证明，人还要研究什么：邓煜的数学实践、验证责任与理解](../podcast-learning/reports/2026-12-01_%E5%BC%A0%E5%B0%8F%E7%8F%BA_159_AI%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E4%BB%B7%E5%80%BC.md) | podcast-learning |
+| 2026-12-01 | [四个小模型怎样学会合作：共享奖励、通信策略与公平比较的边界](../ai-learning/reports/knowledge_reports/%E5%A4%9AAgent%E8%AE%AD%E7%BB%83_%E5%85%B1%E4%BA%AB%E5%A5%96%E5%8A%B1%E4%B8%8E%E4%BF%A1%E6%81%AF%E8%81%9A%E5%90%88%E7%9A%84%E8%AF%84%E6%B5%8B%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
+| 2026-12-01 | [从抱怨到AI产品：需求连接、分发与PMF信号的边界](../podcast-learning/reports/2026-12-01_42%E7%AB%A0%E7%BB%8F_%E5%88%98%E5%B0%8F%E6%8E%92_AI%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E4%B8%8EPMF.md) | podcast-learning |
+| 2026-12-01 | [专家认可AI分身，究竟验证了什么：珑珑现场测试的评分与更新边界](../podcast-learning/reports/2026-12-01_%E5%B1%A0%E9%BE%99%E5%A4%A7%E5%AE%9E%E8%AF%9D_67_AI%E4%B8%93%E5%AE%B6%E5%88%86%E8%BA%AB%E8%AF%84%E6%B5%8B.md) | podcast-learning |
+| 2026-12-01 | [vLLM GPU 后缀解码：重复信息如何变成推理收益，验证预算又怎样吃掉收益](../ai-learning/reports/knowledge_reports/vLLM_GPU%E5%90%8E%E7%BC%80%E8%A7%A3%E7%A0%81_%E9%AA%8C%E8%AF%81%E9%A2%84%E7%AE%97%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E6%96%99_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
+| 2026-12-01 | [AI迁移生产服务时，怎样知道它做对了：Anthropic Rust迁移的验证闭环](../ai-learning/reports/knowledge_reports/AI%E7%94%9F%E4%BA%A7%E6%9C%8D%E5%8A%A1%E8%BF%81%E7%A7%BB_Rust%E8%A1%8C%E4%B8%BA%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8E%E9%AA%8C%E8%AF%81%E9%97%AD%E7%8E%AF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
+| 2026-12-01 | [AI证明了一个数学命题之后：Lean验证、概念理解与研究价值的分歧](../podcast-learning/reports/2026-12-01_%E7%A1%85%E8%B0%B7101_E262_%E6%95%B0%E5%AD%A6%E8%AF%81%E6%98%8E%E4%B8%8E%E7%90%86%E8%A7%A3.md) | podcast-learning |
+| 2026-12-01 | [AI失败分析怎样避免找错原因：AutoFA的分类、检测器与证据边界](../ai-learning/reports/knowledge_reports/AutoFA%E5%A4%B1%E8%B4%A5%E5%88%86%E6%9E%90_%E6%A3%80%E6%B5%8B%E5%85%B3%E8%81%94%E4%B8%8E%E6%9C%BA%E5%88%B6%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | web-surfing |
 | 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | web-surfing |
 | 2026-11-29 | [AI 行业日报 · 2026-11-29](../web-surfing/reports/ai-news-daily-2026-11-29.md) | web-surfing |
@@ -22,21 +32,16 @@
 | 2026-11-26 | [华尔街量化与 AI：预测、执行、有效样本和风险纪律](../podcast-learning/reports/2026-11-23_sv101_259_quant-ai-risk.md) | podcast-learning |
 | 2026-11-26 | [企业用上 AI 之后：为什么个人提速，还没有变成整个公司的收益](../ai-learning/reports/knowledge_reports/Working_with_AI_%E4%BC%81%E4%B8%9A%E9%87%87%E7%94%A8%E4%B8%8E%E7%BB%84%E7%BB%87%E7%93%B6%E9%A2%88_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261125.md) | ai-learning |
 | 2026-11-26 | [《Agent 演义》技术附录 C：协作、投递与恢复](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_%E9%99%84%E5%BD%95C_%E5%8D%8F%E4%BD%9C%E6%8A%95%E9%80%92%E4%B8%8E%E6%81%A2%E5%A4%8D_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》技术附录 B：上下文、推理与缓存](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_%E9%99%84%E5%BD%95B_%E4%B8%8A%E4%B8%8B%E6%96%87%E6%8E%A8%E7%90%86%E4%B8%8E%E7%BC%93%E5%AD%98_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》技术附录 A：对象、协议与能力边界](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_%E9%99%84%E5%BD%95A_%E5%AF%B9%E8%B1%A1%E5%8D%8F%E8%AE%AE%E4%B8%8E%E8%83%BD%E5%8A%9B%E8%BE%B9%E7%95%8C_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》总览｜高频开发者的 Orca 与 T3 Code 产品指南](../ai-learning/reports/Agent%E6%BC%94%E4%B9%89_00_Orca%E4%B8%8ET3Code_%E4%BB%BB%E5%8A%A1%E6%8E%A5%E5%8A%9B_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》19｜建立自己的长期 Agent 工作台](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_19_%E5%B7%A5%E4%BD%9C%E6%B5%81_%E5%BB%BA%E7%AB%8B%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E5%8F%B0_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》18｜同时推进多项工作：分工、监督与整合](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_18_%E5%B7%A5%E4%BD%9C%E6%B5%81_%E5%90%8C%E6%97%B6%E6%8E%A8%E8%BF%9B%E5%A4%9A%E9%A1%B9%E5%B7%A5%E4%BD%9C_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》17｜完成一项功能：两套产品怎样配合开发](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_17_%E5%B7%A5%E4%BD%9C%E6%B5%81_%E5%AE%8C%E6%88%90%E4%B8%80%E9%A1%B9%E5%8A%9F%E8%83%BD_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》16｜T3：用量、权限、自动化与日常维护](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_16_T3_%E7%94%A8%E9%87%8F%E6%9D%83%E9%99%90%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》15｜T3：多环境、远程与移动工作](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_15_T3_%E5%A4%9A%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%A7%BB%E5%8A%A8%E5%B7%A5%E4%BD%9C_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》14｜T3：从实现到反馈与交付](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_14_T3_%E5%AE%9E%E7%8E%B0%E5%8F%8D%E9%A6%88%E4%B8%8E%E4%BA%A4%E4%BB%98_20261126.md) | ai-learning |
-| 2026-11-26 | [《Agent 演义》13｜T3：委派、子 Agent 与并行任务](../ai-learning/reports/knowledge_reports/Agent%E6%BC%94%E4%B9%89_13_T3_%E5%AD%90Agent%E4%B8%8E%E4%BB%BB%E5%8A%A1%E5%A7%94%E6%B4%BE_20261126.md) | ai-learning |
 
-## 🤖 AI Learning（256 篇）
+## 🤖 AI Learning（261 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `computer-use`, `reinforcement-learning`, `grpo`, `verifiable-reward`, `evaluation` |
+| 2026-12-01 | [四个小模型怎样学会合作：共享奖励、通信策略与公平比较的边界](../ai-learning/reports/knowledge_reports/%E5%A4%9AAgent%E8%AE%AD%E7%BB%83_%E5%85%B1%E4%BA%AB%E5%A5%96%E5%8A%B1%E4%B8%8E%E4%BF%A1%E6%81%AF%E8%81%9A%E5%90%88%E7%9A%84%E8%AF%84%E6%B5%8B%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `multi-agent`, `reinforcement-learning`, `grpo`, `communication`, `evaluation` |
+| 2026-12-01 | [vLLM GPU 后缀解码：重复信息如何变成推理收益，验证预算又怎样吃掉收益](../ai-learning/reports/knowledge_reports/vLLM_GPU%E5%90%8E%E7%BC%80%E8%A7%A3%E7%A0%81_%E9%AA%8C%E8%AF%81%E9%A2%84%E7%AE%97%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E6%96%99_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `vllm`, `speculative-decoding`, `inference`, `gpu`, `agent` |
+| 2026-12-01 | [AI迁移生产服务时，怎样知道它做对了：Anthropic Rust迁移的验证闭环](../ai-learning/reports/knowledge_reports/AI%E7%94%9F%E4%BA%A7%E6%9C%8D%E5%8A%A1%E8%BF%81%E7%A7%BB_Rust%E8%A1%8C%E4%B8%BA%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8E%E9%AA%8C%E8%AF%81%E9%97%AD%E7%8E%AF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `ai-coding`, `verification`, `rust`, `shadow-testing`, `agent-memory` |
+| 2026-12-01 | [AI失败分析怎样避免找错原因：AutoFA的分类、检测器与证据边界](../ai-learning/reports/knowledge_reports/AutoFA%E5%A4%B1%E8%B4%A5%E5%88%86%E6%9E%90_%E6%A3%80%E6%B5%8B%E5%85%B3%E8%81%94%E4%B8%8E%E6%9C%BA%E5%88%B6%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `failure-analysis`, `evaluation`, `agent`, `causal-attribution`, `autofa` |
 | 2026-11-26 | [有截止时间的 Personal Agent：异步追问、时钟提醒与交付控制](../ai-learning/reports/knowledge_reports/Personal_Agent_%E6%97%B6%E9%97%B4%E6%84%9F%E4%B8%8E%E5%BC%82%E6%AD%A5%E8%BF%BD%E9%97%AE_%E6%88%AA%E6%AD%A2%E6%97%B6%E9%97%B4%E4%B8%8E%E4%BA%A4%E4%BB%98%E6%8E%A7%E5%88%B6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261123.md) | `personal-agent`, `agents-api`, `responses-api`, `async-tool-calling`, `deadline`, `steering` |
 | 2026-11-26 | [把 Agent 的 KV 缓存放到 NVMe：命中率、保留时间和写入寿命怎样一起算](../ai-learning/reports/knowledge_reports/NVMe_KV%E7%BC%93%E5%AD%98_%E5%91%BD%E4%B8%AD%E4%BF%9D%E7%95%99%E6%97%B6%E9%97%B4%E4%B8%8E%E5%86%99%E5%85%A5%E5%AF%BF%E5%91%BD_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261125.md) | `kv-cache`, `nvme`, `mori`, `umbp`, `vllm`, `agent-serving` |
 | 2026-11-26 | [企业用上 AI 之后：为什么个人提速，还没有变成整个公司的收益](../ai-learning/reports/knowledge_reports/Working_with_AI_%E4%BC%81%E4%B8%9A%E9%87%87%E7%94%A8%E4%B8%8E%E7%BB%84%E7%BB%87%E7%93%B6%E9%A2%88_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261125.md) | `ai-adoption`, `organization`, `productivity`, `employment`, `qualitative-research` |
@@ -419,10 +424,15 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（153 篇）
+## 🎙️ Podcast Learning（158 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-01 | [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](../podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md) | `robotics`, `embodied-ai`, `product-validation`, `agent`, `human-robot-interaction` |
+| 2026-12-01 | [当AI能证明，人还要研究什么：邓煜的数学实践、验证责任与理解](../podcast-learning/reports/2026-12-01_%E5%BC%A0%E5%B0%8F%E7%8F%BA_159_AI%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E4%BB%B7%E5%80%BC.md) | `ai-for-math`, `mathematical-research`, `boltzmann-equation`, `verification`, `education` |
+| 2026-12-01 | [从抱怨到AI产品：需求连接、分发与PMF信号的边界](../podcast-learning/reports/2026-12-01_42%E7%AB%A0%E7%BB%8F_%E5%88%98%E5%B0%8F%E6%8E%92_AI%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E4%B8%8EPMF.md) | `ai-product`, `pmf`, `distribution`, `customer-discovery`, `agent` |
+| 2026-12-01 | [专家认可AI分身，究竟验证了什么：珑珑现场测试的评分与更新边界](../podcast-learning/reports/2026-12-01_%E5%B1%A0%E9%BE%99%E5%A4%A7%E5%AE%9E%E8%AF%9D_67_AI%E4%B8%93%E5%AE%B6%E5%88%86%E8%BA%AB%E8%AF%84%E6%B5%8B.md) | `expert-agent`, `evaluation`, `knowledge-distillation`, `retrieval`, `medical-information` |
+| 2026-12-01 | [AI证明了一个数学命题之后：Lean验证、概念理解与研究价值的分歧](../podcast-learning/reports/2026-12-01_%E7%A1%85%E8%B0%B7101_E262_%E6%95%B0%E5%AD%A6%E8%AF%81%E6%98%8E%E4%B8%8E%E7%90%86%E8%A7%A3.md) | `ai-for-math`, `lean`, `formal-verification`, `mathematical-understanding`, `research` |
 | 2026-11-26 | [蔡伟谈灵光 2.0：托管事项、服务供给与个人 Agent 的责任边界](../podcast-learning/reports/2026-11-23_latetalk_190_caiwei-personal-agent.md) | `personal-agent`, `lingguang`, `agent-runtime`, `proactive-agent`, `authorization`, `consumer-ai` |
 | 2026-11-26 | [蒋冠军谈 Personal Agent：怎样让一次办成，变成下次还敢用](../podcast-learning/reports/2026-11-23_ai-lianjinshu_jiang-guanjun-personal-agent.md) | `personal-agent`, `qwen`, `agent-harness`, `memory`, `authorization`, `post-training` |
 | 2026-11-26 | [沈驿康谈 RSI 与持续学习：研究闭环、训练误差和个人 Agent 的不同问题](../podcast-learning/reports/2026-11-25_zhangxiaojun_158-rsi-pretraining.md) | `rsi`, `continual-learning`, `pretraining`, `personal-agent`, `rl`, `numerical-stability` |

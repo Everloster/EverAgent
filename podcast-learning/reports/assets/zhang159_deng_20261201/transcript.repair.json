@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "transcript-repair-receipt",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1",
+  "original_source_ref": "sha256:d1322f94279d32e50c59913134d600cf3bc4415baa1863f03056245ff56c5276",
+  "corrected_source_ref": "sha256:ba76f6abcfdf9eda5502c269aa01237970d32a8f4a1b9a79e523811a21a1a5c9",
+  "method": "Replace identified repetition regions using separately transcribed official audio clips; retain the original privately.",
+  "transcription_service": "eacli transcription 远端静默 worker",
+  "replacements": [
+    {
+      "clip_offset_seconds": 1485,
+      "selected_episode_start_seconds": 1486.18,
+      "selected_episode_end_seconds": 1616.08,
+      "selected_clip_start_seconds": 1.12,
+      "selected_clip_end_seconds": 131.07,
+      "clip_transcript_ref": "sha256:4d0b8ce4fc54516b70fcb4cb70937bca0b67af29da59aa79aba987708861a076",
+      "seam_note": "Select interior complete phrases; clamp boundary segment timings within the chosen interval, retaining text."
+    },
+    {
+      "clip_offset_seconds": 1905,
+      "selected_episode_start_seconds": 1907.94,
+      "selected_episode_end_seconds": 2004.41,
+      "selected_clip_start_seconds": 2.94,
+      "selected_clip_end_seconds": 99.43,
+      "clip_transcript_ref": "sha256:181c357587ca5746a37f4d1c134afd9d5e0736aa791f105bfd22b3d5ec6a1f97",
+      "seam_note": "Select interior complete phrases; clamp boundary segment timings within the chosen interval, retaining text."
+    },
+    {
+      "clip_offset_seconds": 2445,
+      "selected_episode_start_seconds": 2449.33,
+      "selected_episode_end_seconds": 2530.36,
+      "selected_clip_start_seconds": 4.33,
+      "selected_clip_end_seconds": 85.43,
+      "clip_transcript_ref": "sha256:736817b82430d14b7ea523f486cd23906142e74533a5cb40ac9d7728210e9b37",
+      "seam_note": "Select interior complete phrases; clamp boundary segment timings within the chosen interval, retaining text."
+    },
+    {
+      "clip_offset_seconds": 4605,
+      "selected_episode_start_seconds": 4606.31,
+      "selected_episode_end_seconds": 4704.85,
+      "selected_clip_start_seconds": 1.2,
+      "selected_clip_end_seconds": 100.07,
+      "clip_transcript_ref": "sha256:5e82b66537440f6fd55991d23a2555d28ebc4df875ace4dc355fb2484af378fb",
+      "seam_note": "Select interior complete phrases; clamp boundary segment timings within the chosen interval, retaining text."
+    },
+    {
+      "clip_offset_seconds": 5520,
+      "selected_episode_start_seconds": 5521.25,
+      "selected_episode_end_seconds": 5755.14,
+      "selected_clip_start_seconds": 0.72,
+      "selected_clip_end_seconds": 235.14,
+      "clip_transcript_ref": "sha256:33d844e2a3f1e69f0212eefb0d4fbfdfcaf4ae0f602c8f26175015afa7d637cf",
+      "seam_note": "Select interior complete phrases; clamp boundary segment timings within the chosen interval, retaining text."
+    },
+    {
+      "clip_offset_seconds": 8820,
+      "selected_episode_start_seconds": 8820.83,
+      "selected_episode_end_seconds": 9027.36,
+      "selected_clip_start_seconds": 1.12,
+      "selected_clip_end_seconds": 207.37,
+      "clip_transcript_ref": "sha256:e3eeaa94f5bf26fc78794c01111053c0890cf3cad8dc72bcd325cf512ebd6498",
+      "seam_note": "Select interior complete phrases; clamp boundary segment timings within the chosen interval, retaining text."
+    }
+  ],
+  "timestamp_scope": "ASR segment timings; seam adjustments do not change text or audio.",
+  "verbatim_completeness": "unverified"
+}

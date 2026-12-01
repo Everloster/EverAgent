@@ -18,11 +18,11 @@
 ## 最近更新
 
 <!-- AUTO-RECENT:START -->
-- 2026-12-01 · [AI 行业日报 · 2026-12-01](./web-surfing/reports/ai-news-daily-2026-12-01.md)
-- 2026-11-30 · [AI 行业日报 · 2026-11-30](./web-surfing/reports/ai-news-daily-2026-11-30.md)
-- 2026-11-29 · [AI 行业日报 · 2026-11-29](./web-surfing/reports/ai-news-daily-2026-11-29.md)
-- 2026-11-28 · [AI 行业日报 · 2026-11-28](./web-surfing/reports/ai-news-daily-2026-11-28.md)
-- 2026-11-27 · [AI 行业日报 · 2026-11-27](./web-surfing/reports/ai-news-daily-2026-11-27.md)
+- 2026-12-01 · [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](./ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md)
+- 2026-12-01 · [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](./podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md)
+- 2026-12-01 · [当AI能证明，人还要研究什么：邓煜的数学实践、验证责任与理解](./podcast-learning/reports/2026-12-01_%E5%BC%A0%E5%B0%8F%E7%8F%BA_159_AI%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E4%BB%B7%E5%80%BC.md)
+- 2026-12-01 · [四个小模型怎样学会合作：共享奖励、通信策略与公平比较的边界](./ai-learning/reports/knowledge_reports/%E5%A4%9AAgent%E8%AE%AD%E7%BB%83_%E5%85%B1%E4%BA%AB%E5%A5%96%E5%8A%B1%E4%B8%8E%E4%BF%A1%E6%81%AF%E8%81%9A%E5%90%88%E7%9A%84%E8%AF%84%E6%B5%8B%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md)
+- 2026-12-01 · [从抱怨到AI产品：需求连接、分发与PMF信号的边界](./podcast-learning/reports/2026-12-01_42%E7%AB%A0%E7%BB%8F_%E5%88%98%E5%B0%8F%E6%8E%92_AI%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E4%B8%8EPMF.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -60,13 +60,13 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 <!-- AUTO-OVERVIEW:START -->
 | 项目 | 报告 | Wiki(概念/实体/综合) |
 |------|------|----------------------|
-| 🤖 [AI Learning](./ai-learning/) | 256 篇 | 54/30/1 |
+| 🤖 [AI Learning](./ai-learning/) | 261 篇 | 54/30/1 |
 | 💻 [CS Learning](./cs-learning/) | 33 篇 | 24/17/1 |
 | 📚 [Philosophy Learning](./philosophy-learning/) | 22 篇 | 20/14/1 |
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
 | 🧬 [Biology Learning](./biology-learning/) | 18 篇 | 14/9/0 |
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
-| 🎙️ [Podcast Learning](./podcast-learning/) | 153 篇 | 60/61/0 |
+| 🎙️ [Podcast Learning](./podcast-learning/) | 158 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
 | 🏄 [Web Surfing](./web-surfing/) | 73 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->
