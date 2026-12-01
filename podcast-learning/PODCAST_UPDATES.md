@@ -18,7 +18,7 @@
 
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**104 条已有专题报告**，**1 条仅有相关报告**，**371 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**105 条已有专题报告**，**1 条仅有相关报告**，**370 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -26,11 +26,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 162 条 | 84 条 |
+| [AI / 科技](#tech) | 162 条 | 85 条 |
 | [商业 / 投资 / 职场](#business) | 165 条 | 14 条 |
 | [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 104 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 105 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -38,7 +38,7 @@
 
 ## 最近一周
 
-2026-11-25—2026-12-01，共 41 条，其中 3 条已有专题报告。
+2026-11-25—2026-12-01，共 41 条，其中 4 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -47,7 +47,7 @@
 | --- | --- | --- | --- | --- |
 | 2026-12-01 | 罗永浩的十字路口 | [张国伟：跳高、短视频与自费追梦](https://www.xiaoyuzhoufm.com/episode/6b0e25198006ecbdc5ffe607 "张国伟×罗永浩！用貌似最不正经的方式，坚持生命中最认真对待的事") · [音频](https://media.xyzcdn.net/68981df29e7bcd326eb91d88/lrEzVkTQiI20l4JA_UWQCuVCYOgD.m4a) | 2小时12分 | 未做 |
 | 2026-12-01 | 纵横四海 | [EP90｜Mini MBA：战略管理与资源选择](https://www.xiaoyuzhoufm.com/episode/6b0d44c64f8498e1dc5acfe1 "EP90 Mini MBA 战略管理：不要用战术性勤奋，掩盖战略性懒惰") · [音频](https://media.xyzcdn.net/62694abdb221dd5908417d1e/nt8qzkdymZ_pSujdAt3eFdpWVuCe.m4a) | 3小时59分 | 未做 |
-| 2026-12-01 | 此话当真 | [张佳昊：从 RoboMaster 到 IP 机器人创业](https://www.xiaoyuzhoufm.com/episode/6b0d3f264f8498e1dc5ac3ac "21 岁，RoboMaster 三连冠队长，创业做机器生命") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/lpe7TXUbVUR3DGJT4yWlGHwEGnSD.m4a) | 46分钟 | 未做 |
+| 2026-12-01 | 此话当真 | [张佳昊：从 RoboMaster 到 IP 机器人创业](https://www.xiaoyuzhoufm.com/episode/6b0d3f264f8498e1dc5ac3ac "21 岁，RoboMaster 三连冠队长，创业做机器生命") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/lpe7TXUbVUR3DGJT4yWlGHwEGnSD.m4a) | 46分钟 | [阅读报告](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md) |
 | 2026-12-01 | 天真不天真 | [59｜彭凯平：一致的选择与积极心理](https://www.xiaoyuzhoufm.com/episode/6b0d56f98006ecbdc5ff0d79 "vol.59 对谈彭凯平：选你能一致坚持的，积极才会发生") · [音频](https://media.xyzcdn.net/65cef9e3cace72dff8d98de3/lgFWSiiSnWugqeHutaXU4-hX4nrQ.m4a) | 1小时20分 | 未做 |
 | 2026-12-01 | 声动早咖啡 | [娃哈哈生产线停工与 LV 中国区人事消息](https://www.xiaoyuzhoufm.com/episode/6b0d6dba4f8498e1dc5b1850 "娃哈哈杭州多条生产线停工，LV 或更换中国区负责人") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/lnuB2ncaTOgeuyXcoSPvp1C9IlfF.m4a) | 11分钟 | 未做 |
 | 2026-11-30 | 面基 | [蒙克：社会学视角下的乡土与智能时代](https://www.xiaoyuzhoufm.com/episode/6b0ce1754f8498e1dc5a01cc "九位社会学家问诊当下：乡土在身后，智能在眼前") · [音频](https://media.xyzcdn.net/6388760f22567e8ea6ad070f/lmHXV5lu3s_iKTjCvpWpuliyivuv.m4a) | 2小时7分 | 未做 |
@@ -141,13 +141,13 @@
 <a id="show-cihua-dangzhen"></a>
 
 <details>
-<summary><strong>此话当真 · 3 条 · 2 条有报告</strong></summary>
+<summary><strong>此话当真 · 3 条 · 3 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/kf7lym7fc4e9) · [更早单集索引](./wiki/show-indexes/cihua-dangzhen.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-12-01 | [张佳昊：从 RoboMaster 到 IP 机器人创业](https://www.xiaoyuzhoufm.com/episode/6b0d3f264f8498e1dc5ac3ac "21 岁，RoboMaster 三连冠队长，创业做机器生命") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/lpe7TXUbVUR3DGJT4yWlGHwEGnSD.m4a) | 46分钟 | 未做 |
+| 2026-12-01 | [张佳昊：从 RoboMaster 到 IP 机器人创业](https://www.xiaoyuzhoufm.com/episode/6b0d3f264f8498e1dc5ac3ac "21 岁，RoboMaster 三连冠队长，创业做机器生命") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/lpe7TXUbVUR3DGJT4yWlGHwEGnSD.m4a) | 46分钟 | [阅读报告](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md) |
 | 2026-09-24 | [让 AI 当主播：对谈真格刘元](https://www.xiaoyuzhoufm.com/episode/6ab39422f04646b3a955f030 "AI 和真格管理合伙人刘元录了一期播客") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/lp6nt-gFDUC3ZcGuP7Dp1TmglEkF.m4a) | 47分钟 | [阅读报告](./reports/2026-09-23_xiaoyuzhou-cihua-dangzhen_liuyuan.md) |
 | 2026-09-16 | [张托肯：用 AI 三天设计一颗芯片](https://www.xiaoyuzhoufm.com/episode/6aaa86279d326477816a2744 "对话张托肯：用 AI 三天设计一颗芯片后，一位清华博士决定「开卷」") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/li6YJVnrev3oSbInYB3QsjHx6XUL.m4a) | 47分钟 | [阅读报告](./reports/2026-09-16_xiaoyuzhou-cihua-dangzhen_zhangtuoken.md) |
 
