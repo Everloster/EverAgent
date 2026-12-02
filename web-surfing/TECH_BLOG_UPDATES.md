@@ -8,11 +8,13 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**81 篇已学习**，**10 篇有相关报告**，**540 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**82 篇已学习**，**10 篇有相关报告**，**539 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
 **本轮学习（2026-12-02）：**[Olmicro：混合架构、训练预算与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_深度解析_20261202.md)已完成独立复核，区分上下文状态与总显存、规模与token预算、最佳RL运行与采样指标，以及加载权重与恢复训练的边界。
+
+[Granite Docling V2：结构输出、路由与RL](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md)也已完成，核对字符加权内容分、元素级奖励、粗细路由与MTP吞吐的条件，并保留各类结构与文字错误。
 
 **本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
 
@@ -32,7 +34,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 38 篇 |
+| [2026-11](#m202611) | 279 篇 | 39 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -680,7 +682,7 @@
 
 
 <details>
-<summary><strong>Hugging Face 与机构作者 · 40 篇 · 12 篇已学习</strong></summary>
+<summary><strong>Hugging Face 与机构作者 · 40 篇 · 13 篇已学习</strong></summary>
 
 - **11-30** [Hugging Face 开源 AI 状态报告：2026 年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 "State of Open Source on Hugging Face: Fall 2026") · 未做
 
@@ -690,7 +692,7 @@
 
   Ai2 发布五种规模的开放基座模型、训练配方、权重和代码，便于在较少算力下研究模型规模与后训练；混合架构的内存优势需要结合实际部署条件看。
 
-- **11-30** [Granite Docling V2：小型视觉语言模型转换完整文档](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion") · 未做
+- **11-30** [Granite Docling V2：小型视觉语言模型转换完整文档](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md)
 
   IBM 发布两款紧凑视觉语言模型，将整页内容一次转成带布局和阅读顺序的文档结构，覆盖表格、公式与代码；文中准确率和速度为团队评测。
 
@@ -2560,10 +2562,12 @@
 
 ## 已有学习报告
 
-本轮清单中，81 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，82 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [Granite Docling V2：结构输出、路由与RL](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md) · 对应本页 1 篇原文。
 
 - [Olmicro：混合架构、训练预算与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_深度解析_20261202.md) · 对应本页 1 篇原文。
 

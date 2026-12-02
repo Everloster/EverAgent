@@ -8,6 +8,7 @@
 | 日期 | 报告 | 领域 |
 |------|------|------|
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
+| 2026-12-02 | [Granite Docling V2：让文档结构进入生成目标，怎样读懂精度与速度](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [AI 行业日报 · 2026-12-02](../web-surfing/reports/ai-news-daily-2026-12-02.md) | web-surfing |
 | 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](../podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md) | podcast-learning |
@@ -31,13 +32,13 @@
 | 2026-11-26 | [曾晓东谈原生端侧模型：145B 怎样运行，成本与部署又怎样核对](../podcast-learning/reports/2026-11-25_crossing_zeng-xiaodong-edge0.md) | podcast-learning |
 | 2026-11-26 | [把 Agent 的 KV 缓存放到 NVMe：命中率、保留时间和写入寿命怎样一起算](../ai-learning/reports/knowledge_reports/NVMe_KV%E7%BC%93%E5%AD%98_%E5%91%BD%E4%B8%AD%E4%BF%9D%E7%95%99%E6%97%B6%E9%97%B4%E4%B8%8E%E5%86%99%E5%85%A5%E5%AF%BF%E5%91%BD_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261125.md) | ai-learning |
 | 2026-11-26 | [卫哲谈 AI 电商：收入来源、购物社区与新入口的利益关系](../podcast-learning/reports/2026-11-23_mantan_96_weizhe-agent-commerce.md) | podcast-learning |
-| 2026-11-26 | [华尔街量化与 AI：预测、执行、有效样本和风险纪律](../podcast-learning/reports/2026-11-23_sv101_259_quant-ai-risk.md) | podcast-learning |
 
-## 🤖 AI Learning（262 篇）
+## 🤖 AI Learning（263 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `small-language-model`, `hybrid-architecture`, `scaling`, `reproducibility` |
+| 2026-12-02 | [Granite Docling V2：让文档结构进入生成目标，怎样读懂精度与速度](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `document-parsing`, `vision-language-model`, `reinforcement-learning`, `structured-output` |
 | 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `computer-use`, `reinforcement-learning`, `grpo`, `verifiable-reward`, `evaluation` |
 | 2026-12-01 | [四个小模型怎样学会合作：共享奖励、通信策略与公平比较的边界](../ai-learning/reports/knowledge_reports/%E5%A4%9AAgent%E8%AE%AD%E7%BB%83_%E5%85%B1%E4%BA%AB%E5%A5%96%E5%8A%B1%E4%B8%8E%E4%BF%A1%E6%81%AF%E8%81%9A%E5%90%88%E7%9A%84%E8%AF%84%E6%B5%8B%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `multi-agent`, `reinforcement-learning`, `grpo`, `communication`, `evaluation` |
 | 2026-12-01 | [vLLM GPU 后缀解码：重复信息如何变成推理收益，验证预算又怎样吃掉收益](../ai-learning/reports/knowledge_reports/vLLM_GPU%E5%90%8E%E7%BC%80%E8%A7%A3%E7%A0%81_%E9%AA%8C%E8%AF%81%E9%A2%84%E7%AE%97%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E6%96%99_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `vllm`, `speculative-decoding`, `inference`, `gpu`, `agent` |
