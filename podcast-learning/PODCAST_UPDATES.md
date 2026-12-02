@@ -18,11 +18,13 @@
 
 **本轮学习（2026-12-02）：**[公开做AI产品：关注度、身份与长期使用](./reports/2026-11-29_课代表立正_235_build-in-public.md)已完成独立复核，区分作者的说明性例子、作品与传播结果，以及本文提出的指标和实验方向。
 
+[大小马V96：物理AI从展示到部署](./reports/2026-11-30_大小马聊科技_V96_physical-ai.md)已完成，区分界面、策略、本体和运行条件；以Lean/MIT核验补充数学结果状态，保留转写空档和未实测范围。
+
 **本轮学习（2026-12-01）：**[机器人产品验证](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md)、[AI产品需求与PMF](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md)、[数学证明与人类理解](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md)、[专家AI分身评测](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md)、[邓煜的数学实践与研究价值](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md)均已完成独立复核；正文保留实际证据范围与未验证项。
 
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**110 条已有专题报告**，**1 条仅有相关报告**，**365 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**111 条已有专题报告**，**1 条仅有相关报告**，**364 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -30,11 +32,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 162 条 | 89 条 |
+| [AI / 科技](#tech) | 162 条 | 90 条 |
 | [商业 / 投资 / 职场](#business) | 165 条 | 15 条 |
 | [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 110 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 111 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -42,7 +44,7 @@
 
 ## 最近一周
 
-2026-11-25—2026-12-01，共 41 条，其中 9 条已有专题报告。
+2026-11-25—2026-12-01，共 41 条，其中 10 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -59,7 +61,7 @@
 | 2026-11-30 | 硅谷101 | [E262｜AI 数学、Lean 验证与人类理解](https://sv101.fireside.fm/276 "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美") | 1小时49分 | [阅读报告](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md) |
 | 2026-11-30 | 晚点聊 LateTalk | [191｜COINS、BIS 与跨境投资和算力限制](https://podcast.latepost.com/191 "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招") | 1小时43分 | 未做 |
 | 2026-11-30 | 张小珺Jùn｜商业访谈录 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | [阅读报告](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md) |
-| 2026-11-30 | 大小马聊科技 | [V96｜特斯拉 FSD、小鹏智驾与机器人](https://www.xiaoyuzhoufm.com/episode/6b0d4cc48006ecbdc5fefe48 "V96.深度解读：特斯拉FSD和小鹏科技日，中美硬核科技正面交锋？") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/llNA6yZBcsxGePvsd-9B_x9Le4x-.m4a) | 57分钟 | 未做 |
+| 2026-11-30 | 大小马聊科技 | [V96｜特斯拉 FSD、小鹏智驾与机器人](https://www.xiaoyuzhoufm.com/episode/6b0d4cc48006ecbdc5fefe48 "V96.深度解读：特斯拉FSD和小鹏科技日，中美硬核科技正面交锋？") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/llNA6yZBcsxGePvsd-9B_x9Le4x-.m4a) | 57分钟 | [阅读报告](./reports/2026-11-30_大小马聊科技_V96_physical-ai.md) |
 | 2026-11-30 | 声动早咖啡 | [中国电视剧出海：奈飞榜单与海外观众](https://www.xiaoyuzhoufm.com/episode/6b0c1c224f8498e1dc593566 "《早春晴朗》《逐玉》纷纷跻身奈飞榜单，中国电视剧为何在海外越来越受欢迎？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/lkXYGX9jXqgCWiJFCzP8zsRLbRzz.m4a) | 16分钟 | 未做 |
 | 2026-11-30 | 听懂涨声 | [生活与投资：时间安排和从容的底气](https://www.xiaoyuzhoufm.com/episode/6b0c0d858006ecbdc5fd387a "人生自在处：如果明天不用上班，你知道自己想做什么吗？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/ljnb6zoYKteZGXrJw68WQtsB9_n0.m4a) | 59分钟 | 未做 |
 | 2026-11-30 | Ready Go | [EP036｜物业经济：收费、服务与商业循环](https://www.ximalaya.com/sound/1036728524 "EP036 物业经济：业主不想交，物业不想干，恶性商业螺旋有解吗？") | 1小时44分 | 未做 |
@@ -303,13 +305,13 @@
 <a id="show-daxiaoma-keji"></a>
 
 <details>
-<summary><strong>大小马聊科技 · 3 条 · 2 条有报告</strong></summary>
+<summary><strong>大小马聊科技 · 3 条 · 3 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/ura8q9jpl4xj) · [更早单集索引](./wiki/show-indexes/daxiaoma-keji.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-11-30 | [V96｜特斯拉 FSD、小鹏智驾与机器人](https://www.xiaoyuzhoufm.com/episode/6b0d4cc48006ecbdc5fefe48 "V96.深度解读：特斯拉FSD和小鹏科技日，中美硬核科技正面交锋？") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/llNA6yZBcsxGePvsd-9B_x9Le4x-.m4a) | 57分钟 | 未做 |
+| 2026-11-30 | [V96｜特斯拉 FSD、小鹏智驾与机器人](https://www.xiaoyuzhoufm.com/episode/6b0d4cc48006ecbdc5fefe48 "V96.深度解读：特斯拉FSD和小鹏科技日，中美硬核科技正面交锋？") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/llNA6yZBcsxGePvsd-9B_x9Le4x-.m4a) | 57分钟 | [阅读报告](./reports/2026-11-30_大小马聊科技_V96_physical-ai.md) |
 | 2026-10-09 | [V95｜苹果、Meta、特斯拉与英伟达的技术动向](https://www.xiaoyuzhoufm.com/episode/6ac7a5e2195d838e2aeedbc8 "V95.中美新拐点！苹果 Meta特斯拉英伟达，深度拆解各家招式") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/lsCd404pVgY3AZ7VGQKu7DSEFhv0.m4a) | 1小时54分 | [阅读报告](./reports/2026-10-08_xiaoyuzhou-daxiaoma-keji_v95-china-us.md) |
 | 2026-09-07 | [V94｜中国火箭回收与美国“孙学”](https://www.xiaoyuzhoufm.com/episode/6a9d85b2a0210c197dce6fa6 "V94.理智分析中国火箭回收与美国「孙学」") · [音频](https://media.xyzcdn.net/61dab969ab2c6dcf05d5ffdf/lq75gv2x6OoWkb5bBPFnacUvt6KB.m4a) | 1小时19分 | [阅读报告](./reports/2026-09-06_xiaoyuzhou-daxiaoma-keji_v94-rocket-recovery-sunology.md) |
 

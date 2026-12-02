@@ -19,10 +19,10 @@
 
 <!-- AUTO-RECENT:START -->
 - 2026-12-02 · [公开做 AI 产品，怎样避免把关注度误当成产品进展](./podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md)
+- 2026-12-02 · [从智驾界面到人形机器人：物理 AI 怎样跨过展示与部署之间的距离](./podcast-learning/reports/2026-11-30_%E5%A4%A7%E5%B0%8F%E9%A9%AC%E8%81%8A%E7%A7%91%E6%8A%80_V96_physical-ai.md)
 - 2026-12-02 · [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](./ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md)
 - 2026-12-02 · [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](./ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md)
 - 2026-12-02 · [Namazu Small：30B 模型超过 120B 平均分，究竟赢在哪里](./ai-learning/reports/knowledge_reports/Namazu_Small_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md)
-- 2026-12-02 · [Mass Spec Skills：科学 Agent 怎样把工具分数变成可审查的化学证据](./ai-learning/reports/knowledge_reports/Mass_Spec_Skills_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -66,7 +66,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
 | 🧬 [Biology Learning](./biology-learning/) | 18 篇 | 14/9/0 |
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
-| 🎙️ [Podcast Learning](./podcast-learning/) | 159 篇 | 60/61/0 |
+| 🎙️ [Podcast Learning](./podcast-learning/) | 160 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
 | 🏄 [Web Surfing](./web-surfing/) | 74 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->
