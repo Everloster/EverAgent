@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://share.transistor.fm/s/b4fe7d7f",
+  "source_ref": "sha256:3fd967ee6d49f270602d75a7ad2f071088274c1e9de339c6ee4e10e22880f848",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 19812,
+    "sha256": "3fd967ee6d49f270602d75a7ad2f071088274c1e9de339c6ee4e10e22880f848",
+    "lines": 373,
+    "segments": 373,
+    "duration_seconds": 564,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}
