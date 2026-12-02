@@ -20,11 +20,13 @@
 
 [大小马V96：物理AI从展示到部署](./reports/2026-11-30_大小马聊科技_V96_physical-ai.md)已完成，区分界面、策略、本体和运行条件；以Lean/MIT核验补充数学结果状态，保留转写空档和未实测范围。
 
+[王书元谈FDE：企业样板间与可持续能力](./reports/2026-11-18_硅基立场_36_fde.md)已完成，覆盖现场问答，区分模型反馈、系统修正、动态工作流及个人“自我蒸馏”，并保留实际转写与部署边界。
+
 **本轮学习（2026-12-01）：**[机器人产品验证](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md)、[AI产品需求与PMF](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md)、[数学证明与人类理解](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md)、[专家AI分身评测](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md)、[邓煜的数学实践与研究价值](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md)均已完成独立复核；正文保留实际证据范围与未验证项。
 
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**111 条已有专题报告**，**1 条仅有相关报告**，**364 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**112 条已有专题报告**，**1 条仅有相关报告**，**363 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -32,11 +34,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 162 条 | 90 条 |
+| [AI / 科技](#tech) | 162 条 | 91 条 |
 | [商业 / 投资 / 职场](#business) | 165 条 | 15 条 |
 | [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 111 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 112 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -162,13 +164,13 @@
 <a id="show-guiji-lichang"></a>
 
 <details>
-<summary><strong>硅基立场 · 5 条 · 3 条有报告</strong></summary>
+<summary><strong>硅基立场 · 5 条 · 4 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/hnetc83hllku) · [更早单集索引](./wiki/show-indexes/guiji-lichang.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-11-18 | [王书元：FDE 怎样从企业 AI「样板间」开始](https://www.xiaoyuzhoufm.com/episode/6afc1f94a4a79edf137aad74 "对话 Google Cloud FDE 负责人王书元：FDE落到企业上，第一步是造“样板间”") · [音频](https://dts-api.xiaoyuzhoufm.com/track/655b2870583732e09f301b22/6afc1f94a4a79edf137aad74/media.xyzcdn.net/655b2870583732e09f301b22/lrNllmJu8A0dZLsnRkX_saKq-TGs.m4a) | 1小时9分 | 未做 |
+| 2026-11-18 | [王书元：FDE 怎样从企业 AI「样板间」开始](https://www.xiaoyuzhoufm.com/episode/6afc1f94a4a79edf137aad74 "对话 Google Cloud FDE 负责人王书元：FDE落到企业上，第一步是造“样板间”") · [音频](https://dts-api.xiaoyuzhoufm.com/track/655b2870583732e09f301b22/6afc1f94a4a79edf137aad74/media.xyzcdn.net/655b2870583732e09f301b22/lrNllmJu8A0dZLsnRkX_saKq-TGs.m4a) | 1小时9分 | [阅读报告](./reports/2026-11-18_硅基立场_36_fde.md) |
 | 2026-11-11 | [Vol.35｜朱啸虎：Personal Agent 是个伪需求？](https://www.xiaoyuzhoufm.com/episode/6af147dfb4a4e20202f6ebed "Vol.35 对话朱啸虎：Personal Agent 是个伪需求？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/655b2870583732e09f301b22/6af147dfb4a4e20202f6ebed/media.xyzcdn.net/655b2870583732e09f301b22/lj0PfmsRytA1dI6JtnVNRDe922Bz.m4a) | 23分钟 | [阅读报告](./reports/2026-11-11_xiaoyuzhou-guiji-lichang_zhuxiaohu.md) |
 | 2026-11-03 | [Vol.34｜ZooWork 胡宁：企业如何积累自己的 AI 资产](https://www.xiaoyuzhoufm.com/episode/6ae450f197726cd4675a2ca8 "Vol.34 对话ZooWork胡宁： AI 时代里，企业不应该再帮别人数钱") · [音频](https://dts-api.xiaoyuzhoufm.com/track/655b2870583732e09f301b22/6ae450f197726cd4675a2ca8/media.xyzcdn.net/655b2870583732e09f301b22/lu1pUSC3jKtg3_TEXK1VHI7irTAp.m4a) | 1小时31分 | [阅读报告](./reports/2026-11-03_guiji-lichang_34-zoowork-ai-assets.md) |
 | 2026-10-16 | [Vol.33｜姚旭：Z 世代与 AI 情绪陪伴](https://www.xiaoyuzhoufm.com/episode/6ad0f9230e4e410a05bd8550 "Vol.33 对话Nauk Nauk姚旭：Z世代拒绝表演，AI成了情绪出口") · [音频](https://media.xyzcdn.net/655b2870583732e09f301b22/lhrM8zzT4biLpzYe8ebUiMvisTMI.m4a) | 2小时19分 | 未做 |
