@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**84 篇已学习**，**10 篇有相关报告**，**537 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**85 篇已学习**，**10 篇有相关报告**，**536 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
@@ -19,6 +19,8 @@
 [Seed Audio 1.5：可编辑音频与生产关系](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md)已完成，区分多参考时间线、分轨遗漏、混入与失真、六分钟上限及主观评测的分母；未调用模型或试听样例。
 
 [Mass Spec Skills：工具分数与可审查化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_深度解析_20261202.md)已完成，区分谱强度覆盖、候选路径与库检索基准；附峰差及14/19的可复算算术，不作为化学鉴定。
+
+[Namazu Small：专项后训练与平均分边界](../ai-learning/reports/knowledge_reports/Namazu_Small_深度解析_20261202.md)已完成，逐行复算25项表格与13胜12负，保留内部知识弱项、不同推荐推理配置及本地部署公告的边界。
 
 **本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
 
@@ -38,7 +40,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 41 篇 |
+| [2026-11](#m202611) | 279 篇 | 42 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -51,9 +53,9 @@
 ## 2026 年 11 月
 
 <details open>
-<summary><strong>Sakana AI · 5 篇</strong></summary>
+<summary><strong>Sakana AI · 5 篇 · 1 篇已学习</strong></summary>
 
-- **11-25** [Namazu Small：基于 Nemotron 的 30B 推理模型](https://sakana.ai/namazu-small/ "Sakana Namazu Small") · 未做
+- **11-25** [Namazu Small：基于 Nemotron 的 30B 推理模型](https://sakana.ai/namazu-small/ "Sakana Namazu Small") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Namazu_Small_深度解析_20261202.md)
 
   Sakana 在 Nemotron 3 Nano 基座上做持续预训练与后训练，重点改善搜索、长文理解和有依据的回答。平均评测成绩为团队自报，本地部署详情拟于 12 月公布。
 
@@ -2566,10 +2568,12 @@
 
 ## 已有学习报告
 
-本轮清单中，84 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，85 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [Namazu Small：专项后训练与平均分边界](../ai-learning/reports/knowledge_reports/Namazu_Small_深度解析_20261202.md) · 对应本页 1 篇原文。
 
 - [Mass Spec Skills：工具分数与可审查化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_深度解析_20261202.md) · 对应本页 1 篇原文。
 

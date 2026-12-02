@@ -1,0 +1,33 @@
+{
+  "source_url": "https://sakana.ai/namazu-small/",
+  "scope": "arithmetic reanalysis of published rounded scores; no model execution",
+  "equal_benchmark": {
+    "Nano": 50.244,
+    "Super": 56.228,
+    "Namazu Small": 60.064
+  },
+  "by_category": {
+    "web": {
+      "Nano": 49.3111,
+      "Super": 54.6222,
+      "Namazu Small": 59.9
+    },
+    "grounding_instruction": {
+      "Nano": 53.9125,
+      "Super": 56.425,
+      "Namazu Small": 67.0875
+    },
+    "knowledge": {
+      "Nano": 47.625,
+      "Super": 57.8375,
+      "Namazu Small": 53.225
+    }
+  },
+  "namazu_wins_over_super": 13,
+  "namazu_losses_to_super": 12,
+  "equal_category": {
+    "Nano": 50.2829,
+    "Super": 56.2949,
+    "Namazu Small": 60.0708
+  }
+}
