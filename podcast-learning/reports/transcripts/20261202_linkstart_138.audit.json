@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6afb9f76fe62f8f52c4c4399",
+  "source_ref": "sha256:e6ff5fbf4432612026a466f6ade0d61bb4e42d75a758060833f7d2863eae236f",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 136806,
+    "sha256": "e6ff5fbf4432612026a466f6ade0d61bb4e42d75a758060833f7d2863eae236f",
+    "lines": 3071,
+    "segments": 3071,
+    "duration_seconds": 3640,
+    "max_consecutive_identical": 3,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}

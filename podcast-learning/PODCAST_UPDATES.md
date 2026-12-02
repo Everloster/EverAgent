@@ -24,11 +24,13 @@
 
 [顾全全谈AI制药：scaling与实验闭环](./reports/2026-11-19_晚点聊_189_ai-drug-scaling.md)已完成，区分结构预测、候选结合率与靶点覆盖，复核采样预算和实验反馈的适用边界。
 
+[五位AI Native创业者：产品验证与组织判断](./reports/2026-11-17_开始连接_138_ai-native-opc.md)已完成，覆盖技术选型、市场试验、付费、分工和试错；保留入选样本的边界及音频首尾未获词级确认的范围。
+
 **本轮学习（2026-12-01）：**[机器人产品验证](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md)、[AI产品需求与PMF](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md)、[数学证明与人类理解](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md)、[专家AI分身评测](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md)、[邓煜的数学实践与研究价值](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md)均已完成独立复核；正文保留实际证据范围与未验证项。
 
 **本次补充 43 条发布记录**：37 条发表于 11 月 25 日—12 月 1 日，另补回《李诞》9 月 2 日—11 月 5 日的 6 条漏收记录。检查窗口为 2026-11-23—2026-12-01。新增包括邓煜谈数学与 AI、RoboMaster 队长的机器人创业、刘小排谈产品需求、AI 数学与 Lean 验证，以及智驾、外骨骼、商业和生活文化节目。导读依据官方标题与简介，未收听的单集仍标「未做」。
 
-本页收录 **476 条单集发布记录**：**113 条已有专题报告**，**1 条仅有相关报告**，**362 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **476 条单集发布记录**：**114 条已有专题报告**，**1 条仅有相关报告**，**361 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -36,11 +38,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 162 条 | 92 条 |
+| [AI / 科技](#tech) | 162 条 | 93 条 |
 | [商业 / 投资 / 职场](#business) | 165 条 | 15 条 |
 | [泛文化 / 生活 / 健康](#life) | 149 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 113 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 114 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -203,13 +205,13 @@
 <a id="show-linkstart"></a>
 
 <details>
-<summary><strong>开始连接 LinkStart · 10 条 · 5 条有报告</strong></summary>
+<summary><strong>开始连接 LinkStart · 10 条 · 6 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/q9a6lueucj6a) · [更早单集索引](./wiki/show-indexes/linkstart.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-11-17 | [Vol.138｜五位 AI Native 创业者：一人公司的实践与边界](https://www.xiaoyuzhoufm.com/episode/6afb9f76fe62f8f52c4c4399 "Vol.138｜对话 5 位 AI Native 创业者：创业复兴，一人公司能走多远？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/63ff0da51b1faf8a0b70b337/6afb9f76fe62f8f52c4c4399/media.xyzcdn.net/63ff0da51b1faf8a0b70b337/lhF-oh45cuEcFwnESn5isvCLPgLh.m4a) | 1小时1分 | 未做 |
+| 2026-11-17 | [Vol.138｜五位 AI Native 创业者：一人公司的实践与边界](https://www.xiaoyuzhoufm.com/episode/6afb9f76fe62f8f52c4c4399 "Vol.138｜对话 5 位 AI Native 创业者：创业复兴，一人公司能走多远？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/63ff0da51b1faf8a0b70b337/6afb9f76fe62f8f52c4c4399/media.xyzcdn.net/63ff0da51b1faf8a0b70b337/lhF-oh45cuEcFwnESn5isvCLPgLh.m4a) | 1小时1分 | [阅读报告](./reports/2026-11-17_开始连接_138_ai-native-opc.md) |
 | 2026-11-04 | [Vol.137｜Personal AI：记忆、主动服务与托付边界](https://www.xiaoyuzhoufm.com/episode/6ae9aa3297726cd4675c21c0 "Vol.137｜Personal AI：你愿意把生活托付给一个怎样的 AI？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/63ff0da51b1faf8a0b70b337/6ae9aa3297726cd4675c21c0/media.xyzcdn.net/63ff0da51b1faf8a0b70b337/lrrSvSpWtlt9ywxPiUDGuFzU0UL8.m4a) | 1小时24分 | [阅读报告](./reports/2026-11-04_linkstart_137-personal-ai.md) |
 | 2026-10-29 | [Vol.136｜Stripe CMO 谈中国公司出海](https://www.xiaoyuzhoufm.com/episode/6ae1c5a5c96c8942ec13abef "Vol.136｜关于中国公司出海，Stripe CMO 给出了几条准则") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/ltGT-3XUaQwwCwrDQmBDsWjws4cS.m4a) | 51分钟 | [阅读报告](./reports/2026-10-29_linkstart_v136-stripe-global-ai-commerce.md) |
 | 2026-10-21 | [Vol.135｜UDL：AI 眼镜与折叠屏的设计取舍](https://www.xiaoyuzhoufm.com/episode/6ad6fb05a09b94f787eb2cae "Vol.135｜对话 UDL：AI 眼镜、折叠屏，以及技术背后的设计取舍") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/lkbrkbdXtWZ38IpZNo4rs4q8fYeF.m4a) | 1小时5分 | [阅读报告](./reports/2026-10-21_xiaoyuzhou-linkstart_vol135-ai-hardware-design.md) |

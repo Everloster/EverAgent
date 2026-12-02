@@ -11,6 +11,7 @@
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | podcast-learning |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | podcast-learning |
 | 2026-12-02 | [从智驾界面到人形机器人：物理 AI 怎样跨过展示与部署之间的距离](../podcast-learning/reports/2026-11-30_%E5%A4%A7%E5%B0%8F%E9%A9%AC%E8%81%8A%E7%A7%91%E6%8A%80_V96_physical-ai.md) | podcast-learning |
+| 2026-12-02 | [五位 AI Native 创业者：开发成本下降后，产品为什么仍需要组织与判断](../podcast-learning/reports/2026-11-17_%E5%BC%80%E5%A7%8B%E8%BF%9E%E6%8E%A5_138_ai-native-opc.md) | podcast-learning |
 | 2026-12-02 | [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [Namazu Small：30B 模型超过 120B 平均分，究竟赢在哪里](../ai-learning/reports/knowledge_reports/Namazu_Small_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
@@ -31,7 +32,6 @@
 | 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | web-surfing |
 | 2026-11-29 | [AI 行业日报 · 2026-11-29](../web-surfing/reports/ai-news-daily-2026-11-29.md) | web-surfing |
 | 2026-11-28 | [AI 行业日报 · 2026-11-28](../web-surfing/reports/ai-news-daily-2026-11-28.md) | web-surfing |
-| 2026-11-27 | [AI 行业日报 · 2026-11-27](../web-surfing/reports/ai-news-daily-2026-11-27.md) | web-surfing |
 
 ## 🤖 AI Learning（266 篇）
 
@@ -429,7 +429,7 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（162 篇）
+## 🎙️ Podcast Learning（163 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
@@ -437,6 +437,7 @@
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | `fde`, `enterprise-agent`, `evaluation`, `context`, `deployment` |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | `ai-product`, `builder`, `incentives`, `retention` |
 | 2026-12-02 | [从智驾界面到人形机器人：物理 AI 怎样跨过展示与部署之间的距离](../podcast-learning/reports/2026-11-30_%E5%A4%A7%E5%B0%8F%E9%A9%AC%E8%81%8A%E7%A7%91%E6%8A%80_V96_physical-ai.md) | `physical-ai`, `autonomous-driving`, `humanoid-robot`, `deployment` |
+| 2026-12-02 | [五位 AI Native 创业者：开发成本下降后，产品为什么仍需要组织与判断](../podcast-learning/reports/2026-11-17_%E5%BC%80%E5%A7%8B%E8%BF%9E%E6%8E%A5_138_ai-native-opc.md) | `ai-native`, `small-model`, `post-training`, `product`, `organization` |
 | 2026-12-01 | [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](../podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md) | `robotics`, `embodied-ai`, `product-validation`, `agent`, `human-robot-interaction` |
 | 2026-12-01 | [当AI能证明，人还要研究什么：邓煜的数学实践、验证责任与理解](../podcast-learning/reports/2026-12-01_%E5%BC%A0%E5%B0%8F%E7%8F%BA_159_AI%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E4%BB%B7%E5%80%BC.md) | `ai-for-math`, `mathematical-research`, `boltzmann-equation`, `verification`, `education` |
 | 2026-12-01 | [从抱怨到AI产品：需求连接、分发与PMF信号的边界](../podcast-learning/reports/2026-12-01_42%E7%AB%A0%E7%BB%8F_%E5%88%98%E5%B0%8F%E6%8E%92_AI%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E4%B8%8EPMF.md) | `ai-product`, `pmf`, `distribution`, `customer-discovery`, `agent` |
