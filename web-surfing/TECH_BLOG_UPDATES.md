@@ -8,13 +8,15 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**82 篇已学习**，**10 篇有相关报告**，**539 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**83 篇已学习**，**10 篇有相关报告**，**538 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
 **本轮学习（2026-12-02）：**[Olmicro：混合架构、训练预算与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_深度解析_20261202.md)已完成独立复核，区分上下文状态与总显存、规模与token预算、最佳RL运行与采样指标，以及加载权重与恢复训练的边界。
 
 [Granite Docling V2：结构输出、路由与RL](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md)也已完成，核对字符加权内容分、元素级奖励、粗细路由与MTP吞吐的条件，并保留各类结构与文字错误。
+
+[Seed Audio 1.5：可编辑音频与生产关系](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md)已完成，区分多参考时间线、分轨遗漏、混入与失真、六分钟上限及主观评测的分母；未调用模型或试听样例。
 
 **本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
 
@@ -34,7 +36,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 39 篇 |
+| [2026-11](#m202611) | 279 篇 | 40 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -1273,9 +1275,9 @@
 </details>
 
 <details>
-<summary><strong>ByteDance Seed · 1 篇</strong></summary>
+<summary><strong>ByteDance Seed · 1 篇 · 1 篇已学习</strong></summary>
 
-- **11-30** [Seed Audio 1.5：视频参考、多轨分离与长音频](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production "Introducing Seed Audio 1.5: Audio Creation for Professional Production") · 未做
+- **11-30** [Seed Audio 1.5：视频参考、多轨分离与长音频](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production "Introducing Seed Audio 1.5: Audio Creation for Professional Production") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md)
 
   Seed 的音频模型新增视频参考、多轨分离和最长六分钟生成，并说明时序控制与配音用途；正文同时列出长段一致性、串音与复杂指令仍待改善。
 
@@ -2562,10 +2564,12 @@
 
 ## 已有学习报告
 
-本轮清单中，82 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，83 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [Seed Audio 1.5：可编辑音频与生产关系](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md) · 对应本页 1 篇原文。
 
 - [Granite Docling V2：结构输出、路由与RL](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md) · 对应本页 1 篇原文。
 
