@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://podcast.latepost.com/189",
+  "source_ref": "sha256:c4c1b930ffc8f23c0d2fb6307c4a50fd105c44cbf90c45ddce25e910be287f04",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 162196,
+    "sha256": "c4c1b930ffc8f23c0d2fb6307c4a50fd105c44cbf90c45ddce25e910be287f04",
+    "lines": 3068,
+    "segments": 3068,
+    "duration_seconds": 5763,
+    "max_consecutive_identical": 3,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}

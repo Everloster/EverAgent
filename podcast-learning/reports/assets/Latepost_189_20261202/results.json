@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www.chaidiscovery.com/news/introducing-chai-2",
+  "scope": "illustrate why aggregate design hit rate cannot be used as an independent constant per-target probability",
+  "hypothetical_iid_per_design_p": 0.16,
+  "hypothetical_designs_per_target": 20,
+  "hypothetical_at_least_one_hit": 0.96940956017615,
+  "announced_fraction_of_52_targets_with_a_hit": 0.5,
+  "announced_designs_per_target": "up to 20, not necessarily 20 for each target"
+}
