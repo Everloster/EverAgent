@@ -10,6 +10,7 @@
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | podcast-learning |
 | 2026-12-02 | [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
+| 2026-12-02 | [Mass Spec Skills：科学 Agent 怎样把工具分数变成可审查的化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [Granite Docling V2：让文档结构进入生成目标，怎样读懂精度与速度](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [AI 行业日报 · 2026-12-02](../web-surfing/reports/ai-news-daily-2026-12-02.md) | web-surfing |
 | 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
@@ -31,14 +32,14 @@
 | 2026-11-26 | [蒋冠军谈 Personal Agent：怎样让一次办成，变成下次还敢用](../podcast-learning/reports/2026-11-23_ai-lianjinshu_jiang-guanjun-personal-agent.md) | podcast-learning |
 | 2026-11-26 | [沈驿康谈 RSI 与持续学习：研究闭环、训练误差和个人 Agent 的不同问题](../podcast-learning/reports/2026-11-25_zhangxiaojun_158-rsi-pretraining.md) | podcast-learning |
 | 2026-11-26 | [有截止时间的 Personal Agent：异步追问、时钟提醒与交付控制](../ai-learning/reports/knowledge_reports/Personal_Agent_%E6%97%B6%E9%97%B4%E6%84%9F%E4%B8%8E%E5%BC%82%E6%AD%A5%E8%BF%BD%E9%97%AE_%E6%88%AA%E6%AD%A2%E6%97%B6%E9%97%B4%E4%B8%8E%E4%BA%A4%E4%BB%98%E6%8E%A7%E5%88%B6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261123.md) | ai-learning |
-| 2026-11-26 | [曾晓东谈原生端侧模型：145B 怎样运行，成本与部署又怎样核对](../podcast-learning/reports/2026-11-25_crossing_zeng-xiaodong-edge0.md) | podcast-learning |
 
-## 🤖 AI Learning（264 篇）
+## 🤖 AI Learning（265 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-02 | [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `audio-generation`, `multimodal`, `source-separation`, `temporal-control` |
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `small-language-model`, `hybrid-architecture`, `scaling`, `reproducibility` |
+| 2026-12-02 | [Mass Spec Skills：科学 Agent 怎样把工具分数变成可审查的化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `scientific-agent`, `mass-spectrometry`, `tool-use`, `evidence` |
 | 2026-12-02 | [Granite Docling V2：让文档结构进入生成目标，怎样读懂精度与速度](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `document-parsing`, `vision-language-model`, `reinforcement-learning`, `structured-output` |
 | 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `computer-use`, `reinforcement-learning`, `grpo`, `verifiable-reward`, `evaluation` |
 | 2026-12-01 | [四个小模型怎样学会合作：共享奖励、通信策略与公平比较的边界](../ai-learning/reports/knowledge_reports/%E5%A4%9AAgent%E8%AE%AD%E7%BB%83_%E5%85%B1%E4%BA%AB%E5%A5%96%E5%8A%B1%E4%B8%8E%E4%BF%A1%E6%81%AF%E8%81%9A%E5%90%88%E7%9A%84%E8%AF%84%E6%B5%8B%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | `multi-agent`, `reinforcement-learning`, `grpo`, `communication`, `evaluation` |

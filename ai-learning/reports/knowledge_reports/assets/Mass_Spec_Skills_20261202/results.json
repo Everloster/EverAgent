@@ -1,0 +1,14 @@
+{
+  "source_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+  "scope": "arithmetic check of published rounded peaks, not chemical validation",
+  "matched_peak_fraction": 0.7368421052631579,
+  "reported_intensity_fraction": 0.977,
+  "losses_mz": {
+    "a_to_b": 35.9772,
+    "b_to_d": 43.0058,
+    "a_to_c": 43.0045,
+    "c_to_d": 35.9785
+  },
+  "total_loss_b_path": 78.983,
+  "total_loss_c_path": 78.983
+}

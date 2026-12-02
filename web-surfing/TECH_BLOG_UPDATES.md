@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**83 篇已学习**，**10 篇有相关报告**，**538 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**84 篇已学习**，**10 篇有相关报告**，**537 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
@@ -17,6 +17,8 @@
 [Granite Docling V2：结构输出、路由与RL](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md)也已完成，核对字符加权内容分、元素级奖励、粗细路由与MTP吞吐的条件，并保留各类结构与文字错误。
 
 [Seed Audio 1.5：可编辑音频与生产关系](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md)已完成，区分多参考时间线、分轨遗漏、混入与失真、六分钟上限及主观评测的分母；未调用模型或试听样例。
+
+[Mass Spec Skills：工具分数与可审查化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_深度解析_20261202.md)已完成，区分谱强度覆盖、候选路径与库检索基准；附峰差及14/19的可复算算术，不作为化学鉴定。
 
 **本轮学习（2026-12-01）：**[vLLM GPU 后缀解码：验证预算与共享语料](../ai-learning/reports/knowledge_reports/vLLM_GPU后缀解码_验证预算与共享语料_深度解析_20261201.md)已完成深度学习与独立复核，区分跨版本和同后端吞吐量口径，并提供可复算的教学实验。
 
@@ -36,7 +38,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 40 篇 |
+| [2026-11](#m202611) | 279 篇 | 41 篇 |
 | [2026-10](#m202610) | 215 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -288,9 +290,9 @@
 
 
 <details>
-<summary><strong>Google DeepMind · 12 篇</strong></summary>
+<summary><strong>Google DeepMind · 12 篇 · 1 篇已学习</strong></summary>
 
-- **11-25** [Mass Spec Skills：用 Agent 辅助解释串联质谱](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity") · 未做
+- **11-25** [Mass Spec Skills：用 Agent 辅助解释串联质谱](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_深度解析_20261202.md)
 
   DeepMind 将质谱分析工具与领域技能接入 Antigravity，辅助研究者从谱图寻找分子结构。正文日期为 11 月 25 日，RSS 标为 24 日；本条采用正文日期。
 
@@ -2564,10 +2566,12 @@
 
 ## 已有学习报告
 
-本轮清单中，83 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本轮清单中，84 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [Mass Spec Skills：工具分数与可审查化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_深度解析_20261202.md) · 对应本页 1 篇原文。
 
 - [Seed Audio 1.5：可编辑音频与生产关系](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md) · 对应本页 1 篇原文。
 
