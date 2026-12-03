@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | web-surfing |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | podcast-learning |
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | podcast-learning |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | podcast-learning |
@@ -31,7 +32,6 @@
 | 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | web-surfing |
 | 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | web-surfing |
 | 2026-11-29 | [AI 行业日报 · 2026-11-29](../web-surfing/reports/ai-news-daily-2026-11-29.md) | web-surfing |
-| 2026-11-28 | [AI 行业日报 · 2026-11-28](../web-surfing/reports/ai-news-daily-2026-11-28.md) | web-surfing |
 
 ## 🤖 AI Learning（266 篇）
 
@@ -728,10 +728,11 @@
 | 2026-03-17 | [AstrBotDevs/AstrBot](../github-trending-analyzer/reports/research_AstrBotDevs_AstrBot.md) | — |
 | 2026-03-17 | [666ghj/BettaFish 深度研究报告](../github-trending-analyzer/reports/research_666ghj_BettaFish.md) | — |
 
-## 🏄 Web Surfing（74 篇）
+## 🏄 Web Surfing（75 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | `ai_news`, `daily` |
 | 2026-12-02 | [AI 行业日报 · 2026-12-02](../web-surfing/reports/ai-news-daily-2026-12-02.md) | `ai_news`, `daily` |
 | 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | `ai_news`, `daily` |
 | 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | `ai_news`, `daily` |
