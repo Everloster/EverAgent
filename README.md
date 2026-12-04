@@ -18,11 +18,11 @@
 ## 最近更新
 
 <!-- AUTO-RECENT:START -->
+- 2026-12-04 · [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](./ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md)
 - 2026-12-04 · [AI 行业日报 · 2026-12-04](./web-surfing/reports/ai-news-daily-2026-12-04.md)
 - 2026-12-03 · [AI 行业日报 · 2026-12-03](./web-surfing/reports/ai-news-daily-2026-12-03.md)
 - 2026-12-02 · [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](./podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md)
 - 2026-12-02 · [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](./podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md)
-- 2026-12-02 · [公开做 AI 产品，怎样避免把关注度误当成产品进展](./podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -60,7 +60,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 <!-- AUTO-OVERVIEW:START -->
 | 项目 | 报告 | Wiki(概念/实体/综合) |
 |------|------|----------------------|
-| 🤖 [AI Learning](./ai-learning/) | 266 篇 | 54/30/1 |
+| 🤖 [AI Learning](./ai-learning/) | 267 篇 | 54/30/1 |
 | 💻 [CS Learning](./cs-learning/) | 33 篇 | 24/17/1 |
 | 📚 [Philosophy Learning](./philosophy-learning/) | 22 篇 | 20/14/1 |
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |

@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | ai-learning |
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | web-surfing |
 | 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | web-surfing |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | podcast-learning |
@@ -31,12 +32,12 @@
 | 2026-12-01 | [AI证明了一个数学命题之后：Lean验证、概念理解与研究价值的分歧](../podcast-learning/reports/2026-12-01_%E7%A1%85%E8%B0%B7101_E262_%E6%95%B0%E5%AD%A6%E8%AF%81%E6%98%8E%E4%B8%8E%E7%90%86%E8%A7%A3.md) | podcast-learning |
 | 2026-12-01 | [AI失败分析怎样避免找错原因：AutoFA的分类、检测器与证据边界](../ai-learning/reports/knowledge_reports/AutoFA%E5%A4%B1%E8%B4%A5%E5%88%86%E6%9E%90_%E6%A3%80%E6%B5%8B%E5%85%B3%E8%81%94%E4%B8%8E%E6%9C%BA%E5%88%B6%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | web-surfing |
-| 2026-11-30 | [AI 行业日报 · 2026-11-30](../web-surfing/reports/ai-news-daily-2026-11-30.md) | web-surfing |
 
-## 🤖 AI Learning（266 篇）
+## 🤖 AI Learning（267 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | `minimax-m4`, `moe`, `sparse-attention`, `rl-scaling`, `inference-systems`, `compute-efficiency` |
 | 2026-12-02 | [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `audio-generation`, `multimodal`, `source-separation`, `temporal-control` |
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `small-language-model`, `hybrid-architecture`, `scaling`, `reproducibility` |
 | 2026-12-02 | [Namazu Small：30B 模型超过 120B 平均分，究竟赢在哪里](../ai-learning/reports/knowledge_reports/Namazu_Small_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `post-training`, `agentic-search`, `context-grounding`, `benchmark-analysis` |
