@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | web-surfing |
 | 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | web-surfing |
 | 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | ai-learning |
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | web-surfing |
@@ -31,7 +32,6 @@
 | 2026-12-01 | [vLLM GPU 后缀解码：重复信息如何变成推理收益，验证预算又怎样吃掉收益](../ai-learning/reports/knowledge_reports/vLLM_GPU%E5%90%8E%E7%BC%80%E8%A7%A3%E7%A0%81_%E9%AA%8C%E8%AF%81%E9%A2%84%E7%AE%97%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E6%96%99_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [AI迁移生产服务时，怎样知道它做对了：Anthropic Rust迁移的验证闭环](../ai-learning/reports/knowledge_reports/AI%E7%94%9F%E4%BA%A7%E6%9C%8D%E5%8A%A1%E8%BF%81%E7%A7%BB_Rust%E8%A1%8C%E4%B8%BA%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8E%E9%AA%8C%E8%AF%81%E9%97%AD%E7%8E%AF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [AI证明了一个数学命题之后：Lean验证、概念理解与研究价值的分歧](../podcast-learning/reports/2026-12-01_%E7%A1%85%E8%B0%B7101_E262_%E6%95%B0%E5%AD%A6%E8%AF%81%E6%98%8E%E4%B8%8E%E7%90%86%E8%A7%A3.md) | podcast-learning |
-| 2026-12-01 | [AI失败分析怎样避免找错原因：AutoFA的分类、检测器与证据边界](../ai-learning/reports/knowledge_reports/AutoFA%E5%A4%B1%E8%B4%A5%E5%88%86%E6%9E%90_%E6%A3%80%E6%B5%8B%E5%85%B3%E8%81%94%E4%B8%8E%E6%9C%BA%E5%88%B6%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 
 ## 🤖 AI Learning（267 篇）
 
@@ -729,10 +729,11 @@
 | 2026-03-17 | [AstrBotDevs/AstrBot](../github-trending-analyzer/reports/research_AstrBotDevs_AstrBot.md) | — |
 | 2026-03-17 | [666ghj/BettaFish 深度研究报告](../github-trending-analyzer/reports/research_666ghj_BettaFish.md) | — |
 
-## 🏄 Web Surfing（77 篇）
+## 🏄 Web Surfing（78 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | `ai_news`, `daily` |
 | 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | `ai_news`, `daily` |
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | `ai_news`, `daily` |
 | 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | `ai_news`, `daily` |
