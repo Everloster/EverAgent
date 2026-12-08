@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | web-surfing |
 | 2026-12-07 | [AI 行业日报 · 2026-12-07](../web-surfing/reports/ai-news-daily-2026-12-07.md) | web-surfing |
 | 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | web-surfing |
 | 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | web-surfing |
@@ -31,7 +32,6 @@
 | 2026-12-01 | [从抱怨到AI产品：需求连接、分发与PMF信号的边界](../podcast-learning/reports/2026-12-01_42%E7%AB%A0%E7%BB%8F_%E5%88%98%E5%B0%8F%E6%8E%92_AI%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E4%B8%8EPMF.md) | podcast-learning |
 | 2026-12-01 | [专家认可AI分身，究竟验证了什么：珑珑现场测试的评分与更新边界](../podcast-learning/reports/2026-12-01_%E5%B1%A0%E9%BE%99%E5%A4%A7%E5%AE%9E%E8%AF%9D_67_AI%E4%B8%93%E5%AE%B6%E5%88%86%E8%BA%AB%E8%AF%84%E6%B5%8B.md) | podcast-learning |
 | 2026-12-01 | [vLLM GPU 后缀解码：重复信息如何变成推理收益，验证预算又怎样吃掉收益](../ai-learning/reports/knowledge_reports/vLLM_GPU%E5%90%8E%E7%BC%80%E8%A7%A3%E7%A0%81_%E9%AA%8C%E8%AF%81%E9%A2%84%E7%AE%97%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E6%96%99_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
-| 2026-12-01 | [AI迁移生产服务时，怎样知道它做对了：Anthropic Rust迁移的验证闭环](../ai-learning/reports/knowledge_reports/AI%E7%94%9F%E4%BA%A7%E6%9C%8D%E5%8A%A1%E8%BF%81%E7%A7%BB_Rust%E8%A1%8C%E4%B8%BA%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8E%E9%AA%8C%E8%AF%81%E9%97%AD%E7%8E%AF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 
 ## 🤖 AI Learning（267 篇）
 
@@ -729,10 +729,11 @@
 | 2026-03-17 | [AstrBotDevs/AstrBot](../github-trending-analyzer/reports/research_AstrBotDevs_AstrBot.md) | — |
 | 2026-03-17 | [666ghj/BettaFish 深度研究报告](../github-trending-analyzer/reports/research_666ghj_BettaFish.md) | — |
 
-## 🏄 Web Surfing（79 篇）
+## 🏄 Web Surfing（80 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | `ai_news`, `daily` |
 | 2026-12-07 | [AI 行业日报 · 2026-12-07](../web-surfing/reports/ai-news-daily-2026-12-07.md) | `ai_news`, `daily` |
 | 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | `ai_news`, `daily` |
 | 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | `ai_news`, `daily` |
