@@ -74,7 +74,7 @@ SkillOS 的关键是 grouped task streams。
 - `AGENTS.md` 协议更新。
 - `skills/` 技能文件维护。
 - `wiki/` 概念页摄入。
-- `CONTEXT.md` 防重复边界更新。
+- `MAP.md` 主题覆盖与缺口更新，结合原报告查重。
 - 任务事件日志里的成功/失败反馈。
 
 ## GPT-6 Astra 带来的新增约束（2026-10-15）

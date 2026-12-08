@@ -5,7 +5,7 @@ type: concept
 domain: [philosophy-learning]
 created: 2026-04-07
 updated: 2026-04-07
-sources: [03_gettier_1963, knowledge/epistemology.md]
+sources: [03_gettier_1963, archive/legacy-context/knowledge/epistemology.md]
 status: active
 ---
 
@@ -17,7 +17,7 @@ status: active
 ## 核心原理
 认识论运气是盖提尔反例之所以"不算知识"的根源。即便 S 满足 JTB 三条件，若 S 的信念之所以为真**纯粹是巧合**——与 S 的辩护过程没有可靠的因果或逻辑联系——这种"运气真理"违反我们对**知识**的直觉。
 
-知识需要**真理与辩护之间的非偶然连接**：信念为真不能是辩护过程之外的好运。来源：knowledge/epistemology.md
+知识需要**真理与辩护之间的非偶然连接**：信念为真不能是辩护过程之外的好运。来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 
 ## 两种运气的区分
 - **良性运气（Veritic luck 之外）**：认知主体走运地获得了证据（例如恰好读到正确的书）——这不破坏知识

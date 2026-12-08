@@ -6,9 +6,11 @@
 
 想听播客，可以看 [小宇宙精选播客历史速看表](../podcast-learning/PODCAST_UPDATES.md)。
 
-**最近检查：2026-12-01（北京时间）** · **累计收录时段：2026-09-02—2026-11-30**
+**最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **631 篇**日期已核实的文章：**85 篇已学习**，**10 篇有相关报告**，**536 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**86 篇已学习**，**11 篇有相关报告**，**611 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+
+**12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
 **报告复核：2026-11-16。** 本批 9 篇技术博客报告已完成独立复核，修订了统计口径、版本条件与来源表述；阅读入口见原条目。
 
@@ -32,21 +34,368 @@
 
 [浏览器 Agent 后训练：可验证奖励与留出评测](../ai-learning/reports/knowledge_reports/浏览器Agent后训练_可验证奖励与留出评测_深度解析_20261201.md)已完成，复算20题配对结果并区分validation、test与配置范围；伴随目录仍缺完整代码和数据，未声称复现训练。
 
-**本次补充 32 篇**，发表于 2026-11-23—2026-11-30，检查窗口为 2026-11-23—2026-12-01。新增包括 GPU 后缀解码、多 Agent 训练、模型遗忘评测、API 迁移、Agent 代码审查、质谱与气候研究、开放小模型、文档转换和 Seed Audio 1.5。均保留原文、中文导读与学习状态；新增文章的学习进度随本轮报告逐篇回填。
+**本次补入 16 篇技术文章**，检查窗口为 2026-12-01—2026-12-07。其中 2 篇发表于 12 月 5 日，另补入 12 月 1—4 日上次尚未收录的 14 篇。新增包括 Finance Last Exam、CoRe、Ash、Chronos-3、AMD 长上下文推理与 Mistral 的语音、物理仿真和水印研究。
 
 范围包括 AI 研究、模型与开发工具发布、Agent、评测、训练和推理工程。不同团队围绕同一技术写的独立文章分别保留，同一篇文章的镜像合并。
 
-**跳转：** [11 月](#m202611) · [10 月](#m202610) · [9 月](#m202609) · [已有学习报告](#studied) · [只标月份的文章](#month-only) · [日期待补](#undated) · [已学习的旧文](#older) · [渠道获取情况](#coverage)
+**跳转：** [12 月](#m202612) · [11 月](#m202611) · [10 月](#m202610) · [9 月](#m202609) · [已有学习报告](#studied) · [只标月份的文章](#month-only) · [日期待补](#undated) · [已学习的旧文](#older) · [渠道获取情况](#coverage)
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-11](#m202611) | 279 篇 | 42 篇 |
-| [2026-10](#m202610) | 215 篇 | 39 篇 |
+| [2026-12](#m202612) | 65 篇 | 1 篇 |
+| [2026-11](#m202611) | 285 篇 | 42 篇 |
+| [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
 「已学习」表示有直接研究该文或该系列的已完成报告；「相关报告」只提供背景，仍可继续深读本篇。「未做」表示未找到对应专题报告，日报提及或参考文献引用不算完成学习。
 
 各月按厂商分组，点击展开。文章多的渠道可通过页面搜索查模型、工具或关键词。
+
+<a id="m202612"></a>
+
+## 2026 年 12 月
+
+<details open>
+<summary><strong>MiniMax · 3 篇 · 1 篇已学习</strong></summary>
+
+- **12-05** [Finance Last Exam：AI 的金融交付能通过最终签字审查吗](https://www.minimax.io/blog/finance-last-exam "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?") · 未做
+
+  MiniMax 将 28 项金融工作流拆成 1,346 个二元检查，含 89 项高级审查红线。文章解释固定离线资料、过程归因与多模型评审如何配合，成绩来自基准评测。
+
+- **12-04** [MiniMax M4 如何在算力约束下训练原生多模态模型](https://www.minimax.io/blog/m4 "MiniMax M4: The Intelligence Frontier Under Compute Constraints") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)
+
+  MiniMax 介绍 2.74 万亿总参数、每个 token 激活 660 亿参数的模型，解释异构芯片训练、专家蒸馏和百万 token 上下文如何配合。已有报告逐项核对训练预算、评测协议和公司披露的性能数字。
+
+- **12-04** [Forge V2.0 如何调度万卡集群上的长程 Agent 强化学习](https://www.minimax.io/blog/forge-v2 "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4") · [相关报告](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)
+
+  一条长轨迹会让同批训练等待多久？MiniMax 描述如何预测任务时长、调度采样，并在同一集群并行训练多个领域专家。M4 报告已读技术报告中的 Forge 章节。
+
+</details>
+
+<details>
+<summary><strong>vLLM · 4 篇</strong></summary>
+
+- **12-04** [vLLM 首日适配 Qwen4-35B-A3B：百万上下文怎样放进显存](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b "Qwen4-35B-A3B on vLLM: Day-0 Support") · 未做
+
+  团队拆解哪些层需要 KV 缓存、哪些层只保留固定大小的状态，以及如何把 N-gram 嵌入放到主机内存。文中的输出速度对应单张 B300、单请求和特定采样设置。
+
+- **12-02** [vLLM Semantic Router v0.5：一个决策模型如何分配请求](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release "vLLM Semantic Router v0.5 Ariadne: Routing the World&#x27;s Intelligence") · 未做
+
+  Ariadne 将多项路由判断合到一个模型，让路由器直接提供 API。文章展示编码 Agent 如何接入，以及请求如何在多个后端之间分流。
+
+- **12-01** [vLLM 首日支持 Amazon Ergo：长上下文 MoE 的推理适配](https://vllm.ai/blog/2026-12-01-amazon-ergo "Day 0 support for Amazon Ergo on vLLM") · 未做
+
+  解读万亿参数 MoE 在 vLLM 上的专家运算、选择性 FP8 KV 缓存和推测解码。作者分别列出支持的 GPU 与配置，便于对照部署条件。
+
+- **12-01** [为 Kimi K3.1 Pro 与 Muse Spark Open 配置推测解码](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open") · 未做
+
+  Inferact 和 Red Hat AI 发布两款草稿模型。文章解释草稿如何交给目标模型验证，并分别报告生成速度、接受长度和 KV 缓存改动。
+
+</details>
+
+<details>
+<summary><strong>Hugging Face 与机构作者 · 7 篇</strong></summary>
+
+- **12-04** [Hugging Face 的 Qwen4 指南：混合架构、端侧推理与微调](https://huggingface.co/blog/qwen4 "Welcome Qwen 4: Cutting-edge intelligence on-device") · 未做
+
+  从使用者角度说明 Qwen4-35B-A3B 的输入模态、按层 N-gram 嵌入和量化选择，并列出 Transformers、llama.cpp、MLX 等生态的运行入口。
+
+- **12-04** [Ash：把 π0.5 机器人模型压缩到端侧计算机](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model "Ash: a leading Physical AI model built for the edge") · 未做
+
+  Multiverse Computing 介绍 Ash-Droid 与 Ash-Libero，说明压缩后模型的参数、显存和延迟如何变化，并给出端侧硬件测试。基准与速度数据为团队自测。
+
+- **12-03** [Ai2 Molmo 3：让视觉语言模型在不同视角里找到同一点](https://huggingface.co/blog/allenai/molmo3 "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model") · 未做
+
+  模型同时估计距离、表面方向和跨视角对应关系。文章用遮挡和三维定位说明，仅能描述画面时还缺少哪些空间能力，并提供模型、训练数据与代码。
+
+- **12-03** [VisionPsy2 怎样把端侧视觉语言模型缩到 490M](https://huggingface.co/blog/qvac/visionpsy2-blog "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs") · 未做
+
+  作者比较 850M 与 490M 两个版本，交代删减网络层、压缩宽度和词表后怎样做后训练。文中各尺寸的能力对照来自项目组评测。
+
+- **12-02** [九种语言评测语音 Agent：英语分数漏掉了什么](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual "EVA-Bench Goes Multilingual: What English Scores Don&#x27;t Tell You") · 未做
+
+  ServiceNow-AI 将 213 个企业场景扩展到九种语言，用字母与数字同音、产品名拼写和语法性别等例子解释，换一种语言后哪些任务会失败。
+
+- **12-02** [Voice Code Bench：语音识别写对了多少条命令、路径和号码](https://huggingface.co/blog/voice-code-bench "Voice Code Bench joins the Open ASR Leaderboard") · 未做
+
+  300 段英文职场录音中标了 1,482 个关键值。两个系统的词错率都接近 10%，关键值匹配率却相差约 8.5 个百分点，直接影响下游能否使用转写。
+
+- **12-01** [IBM CUGA：固定同一个模型，工具配置能改变多少](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra "Harness Engineering Through Configuration: What VAKRA Taught CUGA") · 未做
+
+  IBM 在 VAKRA 评测中逐项调整工具选择、多步执行和回答格式，并和使用同一底座的 ReAct Agent 比较。文中列出哪些改动能抽成通用配置。
+
+</details>
+
+<details>
+<summary><strong>Ai2 · 2 篇</strong></summary>
+
+- **12-02** [Ai2 MolmoWeb 2：用强化学习训练视觉网页 Agent](https://allenai.org/blog/molmoweb2 "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning") · 未做
+
+  Ai2 同时评估长程浏览的完成率和有害请求的拒绝率，说明两种指标各自测什么，并提供三个尺寸的权重、训练数据及评测工具。
+
+- **12-01** [Ai2 DR Tulu 2：在多种模拟环境中训练开放深度研究 Agent](https://allenai.org/blog/dr-tulu2 "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments") · 未做
+
+  Ai2 用 DR-Anything 从文档与种子问题生成本地检索环境、训练题和评分标准，再让 4B 模型到真实网络检索。文章分别报告模拟训练与真实评测的条件。
+
+</details>
+
+<details>
+<summary><strong>OpenAI 研究与技术更新 · 3 篇</strong></summary>
+
+- **12-03** [OpenAI 如何衡量模型对齐：评测、监测与对抗审计](https://openai.com/index/how-we-measure-alignment "How we measure alignment") · 未做
+
+  静态题集测已知场景，训练与部署监测观察行为变化，对抗审计主动寻找遗漏。文章用三类证据各自看不到什么，解释为什么要结合使用。
+
+- **12-02** [企业如何使用前沿推理模型，需求集中在哪些工作](https://openai.com/index/the-demand-for-frontier-intelligence "The demand for frontier intelligence") · 未做
+
+  OpenAI 经济研究团队从企业使用记录比较岗位、任务与模型能力。文章讨论企业把更强推理用在哪里，数据反映其平台上的使用者。
+
+- **12-02** [ChatGPT 扩大 dots 开放：跨应用的主动任务如何工作](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt "Bringing dots to more people in ChatGPT") · 未做
+
+  这次产品更新把 dots 扩展到更多 Plus 用户，以日常任务说明它怎样跨应用跟进事项，以及用户可以怎样控制访问。
+
+</details>
+
+<details>
+<summary><strong>Anthropic · 3 篇</strong></summary>
+
+- **12-04** [Anthropic 公布预训练损失曲线，讨论怎样衡量前沿能力](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier "Measuring model capabilities for pacing the frontier") · 未做
+
+  Jared Kaplan 回应用预训练损失衡量模型进展的提议，分析这种指标能反映什么，以及它在后训练、可监测性和安全判断上仍缺少哪些信息。
+
+- **12-03** [美国中期选举期间，用户向 Claude 问了什么](https://www.anthropic.com/research/2026-midterms "Looking back on the 2026 midterms") · 未做
+
+  Anthropic 比较临近投票日时 Claude.ai 上的信息查询和决策求助，并区分全国性与较少受关注的选举。统计对象是平台会话，无法推断选民最终如何投票。
+
+- **12-02** [约两千名 Claude 用户的自述：使用方式与幸福感有什么关系](https://www.anthropic.com/research/wellbeing-ai-use "Wellbeing and AI use: a study of 2,000 Claude users") · 未做
+
+  Anthropic 将用户自述与 Claude 使用模式对照。调查发现，怎样使用 AI 与幸福感的关联往往比使用量更强。这项观察研究无法确定影响方向。
+
+</details>
+
+<details>
+<summary><strong>Google DeepMind · 2 篇</strong></summary>
+
+- **12-01** [让科研 Agent 整理数据，并逐条核对引用是否支持论点](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity "Accurate scientific data curation and citation verification with Google Antigravity") · 未做
+
+  DeepMind 以 Dataset Curator 和 Citation Checker 两项工具演示，一条用于整理文献中的数据，另一条把文稿中的主张与所引证据逐项对照。
+
+- **12-01** [CellGemma 用细胞反应预测辅助癌症研究](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research "CellGemma: Predicting cell responses to help accelerate cancer research") · 未做
+
+  DeepMind 介绍如何用模型估计人类细胞对候选治疗的反应，帮助研究团队安排后续验证。预测结果属于研究证据，患者疗效需要另外评估。
+
+</details>
+
+<details>
+<summary><strong>Google Research · 1 篇</strong></summary>
+
+- **12-03** [MedGemma 2 从医疗问答扩展到工具调用](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers "Introducing MedGemma 2: Our most capable open model for health AI developers") · 未做
+
+  Google Research 说明基于 Gemma 4 的开放模型如何与医疗工具配合，并介绍开发团队构建下游应用时要评估的能力和部署条件。
+
+</details>
+
+<details>
+<summary><strong>Google Developers · 3 篇</strong></summary>
+
+- **12-03** [Google 怎样区分 Agent 的正常高用量和失控循环](https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/ "Catch token misuse with Agent Anomaly Detection") · 未做
+
+  检测器先用统计方法找异常，再分析任务上下文，重点区分合理的大任务与反复摘要、循环调用。作者用模拟文档审查流量评估误报和召回。
+
+- **12-03** [在 Eclipse 中使用 Google Antigravity 编码 Agent](https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/ "Bringing Google Antigravity to Your Eclipse IDE!") · 未做
+
+  扩展接入 Eclipse 的差异对比编辑器与终端，允许开发者审查修改，同时保留工作区信任设置并保护尚未提交的改动。
+
+- **12-02** [Ironwood 上的 MoE 训练（二）：如何逼近峰值性能](https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/ "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance") · 未做
+
+  固定全局批量，从 2,048 扩到 8,192 张 TPU 后，每张芯片分到的计算变少，通信更难隐藏。Google 用分批调度重叠计算与通信，并分别报告各规模的每芯片吞吐。
+
+</details>
+
+<details>
+<summary><strong>Apple 机器学习研究 · 5 篇</strong></summary>
+
+- **12-05** [Apple CoRe：让理解与生成共同塑造图像和文本表征](https://machinelearning.apple.com/research/core-contextual-representations "CoRe: Jointly Learning Contextual Representations for Understanding and Generation") · 未做
+
+  研究团队从头训练共享的上下文表征，比较只做理解与同时学习生成时，各类读出任务获得了哪些信息。文中结果对应相同训练数据与架构下的对照。
+
+- **12-03** [FastFrames 如何缩短交互视频的逐帧生成延迟](https://machinelearning.apple.com/research/fastframes-video-generation "FastFrames: Video Generation at Interactive Latency") · 未做
+
+  Apple 实测发现，VAE 解码和 KV 缓存更新占去原流程一半以上的端到端延迟，随后分别替换这两处。适合用来理解模型主体以外的耗时。
+
+- **12-03** [HyperTransport 让图像生成的属性强度可以连续调节](https://machinelearning.apple.com/research/hypertransport-amortized-conditioning "HyperTransport: Amortized Conditioning of T2I Generative Models") · 未做
+
+  面对新概念，已有方法往往要为它单独优化。Apple 用超网络产生控制信号，研究能否省去每次优化的开销，并保留对属性强弱的控制。
+
+- **12-03** [PinPoint 用少量提示点把指代表达落实到像素](https://machinelearning.apple.com/research/informative-point-selection "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation") · 未做
+
+  同一个粗框里可能既有目标也有干扰物。研究团队融合四种视觉线索选取提示点，比较在无需任务专门训练时，选点方式怎样影响分割。
+
+- **12-03** [从多个候选分布选近似解：样本最优与近线性时间](https://machinelearning.apple.com/research/optimal-hypothesis-selection "Statistically Optimal and Near Linear Time Hypothesis Selection") · 未做
+
+  目标是用未知分布的有限样本找到总变差距离足够近的解。论文分别分析样本量、误差保证和运算时间，给出允许输出候选集之外分布的算法。
+
+</details>
+
+<details>
+<summary><strong>PyTorch · 6 篇</strong></summary>
+
+- **12-04** [PyTorch 基金会季度进展：训练、编译与推理工具怎样配合](https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects") · 未做
+
+  维护者梳理 PyTorch、vLLM、DeepSpeed、Ray、Helion 和 Safetensors 的工程更新，说明这些项目在模型训练、部署与运行链路中分别承担什么工作。
+
+- **12-03** [ExecuTorch 端侧实践：开发者在 48 小时里做出了什么](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon "From Models to Moments: What Developers Built During ExecuTorch Hackathon") · 未做
+
+  复盘列出诈骗识别和动作测量等原型，展示模型在设备上怎样接入传感器与交互流程。这些是限时活动的演示结果。
+
+- **12-03** [PyTorch 的云原生软件栈：哪些项目负责训练、调度与推理](https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026 "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026") · 未做
+
+  会议回顾用 Kubeflow、KubeRay 以及 vLLM 与 llm-d 的组合，说明 Kubernetes 上的训练作业、分布式执行和推理服务分别由哪一层承担。
+
+- **12-02** [TorchCodec 1.0 统一 PyTorch 的音频、图像与视频编解码](https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch "TorchCodec 1.0: The Media Layer of PyTorch") · 未做
+
+  从视频帧张量出发，团队解释编解码为何收敛到同一库，以及新低层 API 如何让开发者控制读取和处理媒体时的性能取舍。
+
+- **12-01** [TorchTLX 怎样让 TorchInductor 选用面向具体 GPU 的内核](https://pytorch.org/blog/torchtlx "TorchTLX") · 未做
+
+  文章拆解编译器的内核选择与算子融合，并列出 NVIDIA 与 AMD 各代 GPU 上的适配和基准条件。
+
+- **12-01** [TLX.ops：怎样验证研究内核在生产负载里仍然够快](https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance "TLX.ops: Bridging Kernel Research and Real-World Performance") · 未做
+
+  作者介绍可复用的 GPU 算子实现，解释芯片代际、张量形状与工作负载怎样改变最佳实现，以及为何需要对具体调用做基准测试。
+
+</details>
+
+<details>
+<summary><strong>AMD ROCm · 7 篇</strong></summary>
+
+- **12-04** [ATOMesh 怎样拆分预填充与解码，承载长程编码 Agent](https://rocm.blogs.amd.com/software-tools-optimization/atomesh-pd-serving/README.html "Compute Less, Hold More: Prefill/Decode Disaggregation for Coding Agents with ATOMesh on AMD Instinct MI355X GPUs") · 未做
+
+  AMD 以真实编码会话的请求轨迹做负载，分析长上下文、工具等待和子 Agent 分支怎样占用服务。文章对照预填充与解码分离前后的计算和缓存需求。
+
+- **12-04** [Octave KV：AMD GPU 上三位 KV 缓存的容量与精度](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html "Octave KV: A Native 3-bit KV Cache for AMD GPUs in vLLM") · 未做
+
+  作者解释原生 HIP 实现和 vLLM 后端如何压缩长上下文缓存，再对照不同 GPU、缓存精度与负载下的可容纳 token 数和模型表现。
+
+- **12-04** [用 Triton 优化蛋白质结构模型里的三角算子](https://rocm.blogs.amd.com/artificial-intelligence/geometric-nn-ops/README.html "geometric-nn-ops: Triton Kernels for Protein-Folding Triangle Operations on ROCm") · 未做
+
+  AMD 拆解配对表征中三角注意力与乘法更新的计算开销，介绍独立 PyTorch 库如何复用内核和兼容已有调用。重点是 GPU 运算与模型推理的工程适配。
+
+- **12-03** [在 MI355X 上扩展病理全切片图像的 DINOv2 预训练](https://rocm.blogs.amd.com/artificial-intelligence/dinov2-histopathology-wsi/README.html "Scaling DINOv2 pretraining for histopathology WSI on AMD Instinct MI355X GPUs") · 未做
+
+  AMD 拆解整张病理图像切成图块后，数据供给、注意力实现与 FSDP 分布式训练如何配合。文章讨论图像表征训练的工程开销。
+
+- **12-02** [多个编码 Agent 共用留言板，哪些接口决定仍由工程师拍板](https://rocm.blogs.amd.com/software-tools-optimization/agent-message-board/README.html "Agents Talk, People Decide: Coordinating Coding Agents on a Shared Message Board") · 未做
+
+  AMD 以 Hyperloom 开发为例，展示多个 Agent 怎样公开讨论接口并留下决定记录，以及工程师何时介入解决分歧。
+
+- **12-02** [MI300X 与 MI325X 上的四位 GLM-5.3-Flash 能多容纳多少长会话](https://rocm.blogs.amd.com/software-tools-optimization/di-glm53-mxfp4/README.html "DI Series: Serve More Long-Context Sessions on MI300X and MI325X with 4-bit GLM-5.3-Flash at FP8 Accuracy") · 未做
+
+  作者拆开预填充与解码的计算方式，解释压缩专家权重如何给 KV 缓存腾出显存，再用相同负载对照 FP8 的可并发请求数。
+
+- **12-02** [PrimusClaw 把工程助手放进团队已有的聊天工具](https://rocm.blogs.amd.com/software-tools-optimization/primusclaw-assistant/README.html "PrimusClaw Assistant: An Open-Source Personal Agent for Engineers, in the Company Chat App") · 未做
+
+  AMD 团队介绍这款开源助手怎样从聊天中接收问题、进行调查并持续跟进工作，也交代它与其他 Agent 协作的方式。
+
+</details>
+
+<details>
+<summary><strong>NVIDIA 技术博客 · 11 篇</strong></summary>
+
+- **12-04** [NVIDIA NIM 调优：缓存、批量与推测解码怎样组合](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models") · 未做
+
+  官方文章在固定权重、精度、GPU 拓扑与上下文长度下调整推理配置，分别比较不同模型和硬件。标题中的两倍是部分配置结果，各组收益不同。
+
+- **12-04** [Tensor Flop Utilization：怎样从 GPU 遥测估计训练效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization") · 未做
+
+  NVIDIA 用 Tensor Core 活动和时钟信息构造 TFU，减少逐个工作负载估算 FLOPs 的需求。文章讨论它与 MFU 的关系及混合精度、训练和推理负载的差异。
+
+- **12-03** [CUDA Tile 如何在同一内核中调用已有的 SIMT 库](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile") · 未做
+
+  NVIDIA 用示例连接以数据块为单位的计算与线程级库调用，说明开发者复用已有优化代码时怎样组织两种编程接口。
+
+- **12-03** [Alpamayo 将任务意图和环境信息用于机器人导航](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo") · 未做
+
+  文章讨论推理模型如何结合任务描述与场景信息指导移动，并说明从模型判断到导航执行之间的接口。
+
+- **12-03** [GPU 尚未到货，怎样先验证 AI 集群的软件栈](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery") · 未做
+
+  NVIDIA 先用 Mokka 模拟设备与软件接口，再在 DSX Air 上运行部署流程。团队据此提前检查配置和协同问题，真实硬件上的性能仍需另测。
+
+- **12-02** [将低延迟 AI 推理硬件用于量子纠错解码](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX") · 未做
+
+  NVIDIA 以 Groq 3 LPX 为例说明，量子纠错解码为什么关心单次响应时间，以及推理硬件的调度特性如何影响这类负载。
+
+- **12-02** [CodonFM 5B：以密码子为单位学习基因序列表征](https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b "Boost Protein Expression and Predict Variant Effects with CodonFM 5B") · 未做
+
+  NVIDIA 介绍密码子级模型如何结合序列与相关数据评估表达和变体影响。文章列出模型表征与评测用途，本条只概括研究模型的高层方法。
+
+- **12-01** [Agent 每次操作前做安全判断，延迟花在哪里](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX") · 未做
+
+  NVIDIA 把安全判断作为单独的模型调用，讨论放在工具调用路径后产生的等待时间，并报告 Groq 3 LPX 在所测设置下的表现。
+
+- **12-01** [从在轨计算到地理空间 Agent：卫星数据怎样进入分析流程](https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents") · 未做
+
+  文章梳理哪些计算可以在卫星上先做，再由地面工作流检索和分析结果，讨论原始数据传输与就地推理之间的取舍。
+
+- **12-01** [企业 Agent 读取分散资料之前，数据怎样准备](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture") · 未做
+
+  参考架构追踪企业数据从不同应用、数据库进入处理流水线的过程，说明为检索准备数据怎样成为推理服务之外的独立开销。
+
+- **12-01** [Aerial Sense：让蜂窝网络的无线电信号兼做环境感知](https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks") · 未做
+
+  NVIDIA 说明如何把无线电观测、GPU 信号处理与学习算法接在一起，并介绍多模态数据和仿真在评估感知结果时的作用。
+
+</details>
+
+<details>
+<summary><strong>Amazon Science · 2 篇</strong></summary>
+
+- **12-04** [Chronos-3：把节假日等文字信息加入时间序列预测](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language "Introducing Chronos-3: Steering forecasts with natural language") · 未做
+
+  Amazon 通过文本编码器把自然语言背景接入预测，并用节假日电力需求说明数字序列之外的信息如何起作用。文章同时介绍跨多个时间步的聚合预测。
+
+- **12-03** [AWS Trainium4 怎样用硬件编码减少四位表示的精度损失](https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted") · 未做
+
+  Amazon Science 解释格形编码与硬件重排如何配合，提高受限位宽下的表示精度。文中的理论上限与实测结果采用作者给出的定义和条件。
+
+</details>
+
+<details>
+<summary><strong>GitHub AI &amp; ML · 1 篇</strong></summary>
+
+- **12-02** [AI 写的代码越来越多，安全审查放在哪一步](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/ "How do you build securely when AI is writing more of the code?") · 未做
+
+  GitHub 用开发工作流说明静态分析和 AI 辅助审查各自检查什么，以及工程师如何在提交与合并过程中确认、修正和复核发现的问题。
+
+</details>
+
+<details>
+<summary><strong>Mistral AI · 5 篇</strong></summary>
+
+- **12-03** [Mistral Crash Dynamics：用物理模型预测车辆碰撞轨迹](https://mistral.ai/news/mistral-crash-dynamics "Mistral Crash Dynamics (Crashtral): our first physics foundation model") · 未做
+
+  Mistral 介绍面向碰撞仿真的模型，说明训练材料、几何条件和轨迹预测的使用方式。原文发布元数据未给有效日期，本条采用官方新闻目录的 12 月 3 日。
+
+- **12-02** [Mistral Cloud 接入 GLM-5.4：图像输入与百万 token 上下文](https://mistral.ai/news/glm-5-4/ "GLM-5.4 is now available on Mistral Cloud, on day zero.") · 未做
+
+  文章从托管平台角度说明 GLM-5.4 的推理、图像输入、上下文窗口和访问入口，便于区分服务平台的支持范围与模型团队自身的发布。
+
+- **12-02** [Keyrings 与 TextOrca：兼容推测解码的文本水印和检测](https://mistral.ai/news/keyrings-textorca-watermark "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding") · 未做
+
+  Mistral 分别解释采样时加入水印与检测时统计证据的机制，讨论保持输出多样性、token 分布和服务效率所需的条件，并提供公开实现与对照评测。
+
+- **12-02** [Mistral 的生成内容标记：元数据、水印与检测入口](https://mistral.ai/news/content-authenticity "Content authenticity and detection tools for generative AI transparency") · 未做
+
+  文章说明产品怎样组合 C2PA 元数据与生成水印，并列出默认启用和可选启用的入口。读者可用它理解内容来源标记与检测服务的具体范围。
+
+- **12-01** [Voxtral Transcribe 3：多语转写、说话人分离与上下文偏置](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive "Voxtral Transcribe 3: Under the hood.") · 未做
+
+  Mistral 拆解模型架构与训练，公布五十多种语言的评测方法和文本规范化工具，并讨论以转写内容评估说话人分离、关键短语偏置与回合结束检测。
+
+</details>
+
+[回到顶部](#顶尖技术博客更新)
 
 <a id="m202611"></a>
 
@@ -388,7 +737,11 @@
 
 
 <details>
-<summary><strong>AMD ROCm · 32 篇 · 1 篇已学习</strong></summary>
+<summary><strong>AMD ROCm · 33 篇 · 1 篇已学习</strong></summary>
+
+- **11-30** [在 MI350X 上测 SWE-bench Pro：前缀缓存瓶颈如何显现](https://rocm.blogs.amd.com/artificial-intelligence/agentic-rl-swebenchpro/README.html "Benchmarking and Optimizing Inference on SWE-bench Pro with Qwen3.8-27B on AMD Instinct™ MI350X") · 未做
+
+  作者为 Qwen3.8-27B 的每次尝试记录推理指标，追到前缀缓存的瓶颈。文章把一道题的完成情况与推理服务的等待开销放在一起看。
 
 - **11-26** [MI300 与 FlyDSL：软件解码优化 MXFP4 MoE](https://rocm.blogs.amd.com/artificial-intelligence/gfx942-moe-mxfp4/README.html "Bringing MXFP4 MoE to AMD Instinct MI300 Series GPUs with FlyDSL") · 未做
 
@@ -688,7 +1041,7 @@
 
 
 <details>
-<summary><strong>Hugging Face 与机构作者 · 40 篇 · 13 篇已学习</strong></summary>
+<summary><strong>Hugging Face 与机构作者 · 41 篇 · 13 篇已学习</strong></summary>
 
 - **11-30** [Hugging Face 开源 AI 状态报告：2026 年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 "State of Open Source on Hugging Face: Fall 2026") · 未做
 
@@ -696,7 +1049,7 @@
 
 - **11-30** [Ai2 Olmicro：五种规模的开放混合架构小模型](https://huggingface.co/blog/allenai/olmicro "Introducing Olmicro: Small, efficient hybrid models built in the open") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Olmicro_深度解析_20261202.md)
 
-  Ai2 发布五种规模的开放基座模型、训练配方、权重和代码，便于在较少算力下研究模型规模与后训练；混合架构的内存优势需要结合实际部署条件看。
+  Ai2 发布五种规模的开放基座模型、训练配方、权重和代码，便于在较少算力下研究模型规模与后训练；混合架构的内存优势需要结合实际部署条件看。 [Ai2 官网同文](https://allenai.org/blog/olmicro)
 
 - **11-30** [Granite Docling V2：小型视觉语言模型转换完整文档](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_深度解析_20261202.md)
 
@@ -709,6 +1062,10 @@
 - **11-30** [Arm 端侧 AI：手机上的语音生成与实时翻译](https://huggingface.co/blog/Arm/edge-ai-in-wonderland "Edge AI in wonderland") · 未做
 
   Arm 用手机上的 Qwen3-TTS 和现场翻译说明离线语言能力的进展，并介绍预优化模型入口；正文是设备示例与开发导读，未独立复测延迟。
+
+- **11-28** [在 Hugging Face Hub 上完成一轮 Agent 评测](https://huggingface.co/blog/agent-evals-on-the-hub "Evaluating agents entirely on the Hub") · 未做
+
+  示例把每次试验放进单独的沙箱，运行时持续保存轨迹与得分。读者可以沿任务级记录查看一次失败发生在哪里。
 
 - **11-27** [Trainium3 上的 LTX-2.5：音视频生成与推理优化](https://huggingface.co/blog/video-trainium3 "Taking Trainium3 to the Track: Generating Videos with LTX-2.5") · 未做
 
@@ -1047,7 +1404,11 @@
 </details>
 
 <details>
-<summary><strong>Apple 机器学习研究 · 7 篇</strong></summary>
+<summary><strong>Apple 机器学习研究 · 8 篇</strong></summary>
+
+- **11-30** [小语言模型先扩大再剪枝，算上预训练还划算吗](https://machinelearning.apple.com/research/efficiency-structured-pruning "On the Efficiency of Structured Pruning in Small Language Model Pretraining") · 未做
+
+  Apple 将大模型的预训练也计入总成本，再比较剪到目标尺寸与从头训练小模型的结果。文章明确说明预算怎样影响两种路线的比较。
 
 - **11-20** [Depth Pro 2：兼顾边缘清晰与视频稳定的单目深度估计](https://machinelearning.apple.com/research/depth-pro-2-monocular "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth") · 未做
 
@@ -1284,6 +1645,23 @@
 - **11-30** [Seed Audio 1.5：视频参考、多轨分离与长音频](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production "Introducing Seed Audio 1.5: Audio Creation for Professional Production") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_深度解析_20261202.md)
 
   Seed 的音频模型新增视频参考、多轨分离和最长六分钟生成，并说明时序控制与配音用途；正文同时列出长段一致性、串音与复杂指令仍待改善。
+
+</details>
+
+<details>
+<summary><strong>Ai2 · 3 篇</strong></summary>
+
+- **11-30** [Ai2 一周发布四项工具：从小模型训练到研究与视觉 Agent](https://allenai.org/blog/beyond-the-model "One week, four new tools to help researchers study and build AI") · 未做
+
+  这篇系列总览从 Olmicro 的中间检查点和训练记录讲起，预告深度研究、网页导航和三维空间理解三条后续研究线。可以用它找到各篇发布之间的联系。
+
+- **11-19** [Asta 加入 Theorizer：科研 Agent 与代码开放](https://allenai.org/blog/theorizer-in-asta "Theorizer comes to Asta") · 未做
+
+  Ai2 的官方摘要介绍 Theorizer 如何加入科研 Agent 平台 Asta，并开放代码。发布日期已由官方订阅核实。
+
+- **11-02** [Olmo 3 与 Nextcloud：透明、可审计的自托管 AI](https://allenai.org/blog/nextcloud "How Olmo 3 earned the highest ethical rating from Nextcloud") · 未做
+
+  Ai2 说明 Nextcloud 从开放程度与可审计性等方面怎样评价 Olmo 3，以及这些标准对自行部署模型的团队意味着什么。
 
 </details>
 
@@ -1546,10 +1924,34 @@
 </details>
 
 <details>
-<summary><strong>Ai2 · 1 篇</strong></summary>
+<summary><strong>Ai2 · 7 篇</strong></summary>
 
 - **10-27** [Novelty Bench：大模型能判断研究创新吗](https://allenai.org/blog/novelty-bench "Can we trust LLMs to judge whether a research idea is novel?") · 未做  
   Ai2 发布研究想法新颖性评估；同时有其 Hugging Face 官方镜像。 [官方镜像](https://huggingface.co/blog/allenai/novelty-bench)
+
+- **10-23** [LitPivot：用动态文献检索发展研究想法](https://allenai.org/blog/litpivot "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape") · 未做
+
+  让新论文影响研究方向，而不只是最后补参考文献。
+
+- **10-22** [OlmoEarth 1.3：全球卫星数据嵌入](https://allenai.org/blog/olmoearth-v1-3 "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet") · 未做
+
+  介绍模型与预计算地理表示。
+
+- **10-22** [PLANTEUR：热带农作物制图基准](https://allenai.org/blog/planteur "A crop-mapping benchmark for the tropics") · 未做
+
+  研究遥感模型在不同地理环境中的表现。
+
+- **10-20** [FairStress：更深入地评估模型公平性](https://allenai.org/blog/fairstress "FairStress: A deeper evaluation of fairness in LLM decision-making") · 未做
+
+  不只看最终选择，也检查决策过程中的差异。
+
+- **10-07** [Bolmo：让语言模型直接处理字节](https://allenai.org/blog/bolmo-nature "Now in Nature: Retrofitting language models to operate over bytes") · 未做
+
+  介绍字节级模型的研究与后续开放产物。
+
+- **10-02** [AstaBrief：开放的快速报告生成模型](https://allenai.org/blog/astabrief "Open-sourcing AstaBrief, the fast report-generation model in Asta") · 未做
+
+  关注科学资料检索、证据综合和报告生成。
 
 </details>
 
@@ -1946,7 +2348,7 @@
   介绍专用提取模型的定位，关注它与通用模型在任务上的分工。
 
 - **10-19** [Cloudflare 怎样降低 AI 代码审查推理费用](https://blog.cloudflare.com/obsessive-inference-optimization "Cutting our inference bill by 68% by being obsessive about optimization") · **已学习**  
-  拆解请求、模型与服务优化，并核对文章里的成本比较口径。 [阅读报告](../ai-learning/reports/knowledge_reports/Cloudflare_AI代码审查推理成本优化_68%降本_深度解析_20261025.md)
+  拆解请求、模型与服务优化，并核对文章里的成本比较口径。 [阅读报告](../ai-learning/reports/knowledge_reports/Cloudflare_AI代码审查推理成本优化_68%25降本_深度解析_20261025.md)
 
 - **10-15** [Cloudflare × OpenAI：AI 如何发现网站内容](https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web "Cloudflare and OpenAI: making AI discovery better for everyone | Cloudflare Blog") · 未做  
   介绍双方的研究试点，关注内容发现、网站和 AI 访问之间的关系。
@@ -2568,10 +2970,12 @@
 
 ## 已有学习报告
 
-本轮清单中，85 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本页日期已核实的清单中，86 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [MiniMax M4：算力约束下的智能前沿](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md) · 直接研究 M4 发布文与技术报告，也是阅读 Forge V2.0 专文的背景资料。
 
 - [Namazu Small：专项后训练与平均分边界](../ai-learning/reports/knowledge_reports/Namazu_Small_深度解析_20261202.md) · 对应本页 1 篇原文。
 
@@ -2679,7 +3083,7 @@
 - [MegaKernel：低延迟交互式推理](../ai-learning/reports/knowledge_reports/AMD_ROCm_MegaKernel_MI355X交互式单请求推理_深度解析_20261025.md) · 对应本页 1 篇原文。
 - [ALTK-Evolve：从经验中学习客服工作方法](../ai-learning/reports/knowledge_reports/ALTK_Evolve_学习型Memory与Agent服务任务_深度解析_20261021.md) · 对应本页 1 篇原文。
 - [CUDA Tile 加速 Mamba-2](../ai-learning/reports/knowledge_reports/NVIDIA_CUDA_Tile_Mamba2高性能Kernel_深度解析_20261021.md) · 对应本页 1 篇原文。
-- [Cloudflare 怎样降低 AI 代码审查推理费用](../ai-learning/reports/knowledge_reports/Cloudflare_AI代码审查推理成本优化_68%降本_深度解析_20261025.md) · 对应本页 1 篇原文。
+- [Cloudflare 怎样降低 AI 代码审查推理费用](../ai-learning/reports/knowledge_reports/Cloudflare_AI代码审查推理成本优化_68%25降本_深度解析_20261025.md) · 对应本页 1 篇原文。
 - [自主湿实验室：让 Agent 接受现实检验](../ai-learning/reports/knowledge_reports/Google_自主湿实验室Agent_生物现实约束与闭环_深度解析_20261021.md) · 对应本页 1 篇原文。
 - [先规划还是先找工具](../ai-learning/reports/paper_analyses/49_plan_retrieve_tool_discovery_2026.md) · 对应本页 1 篇原文。
 - [MLX 与 RDMA：多台 Mac 协同推理](../ai-learning/reports/knowledge_reports/Apple_MLX_RDMA_Mac_Studio分布式大模型推理_深度解析_20261021.md) · 对应本页 1 篇原文。
@@ -2713,16 +3117,9 @@
 <details>
 <summary><strong>Ai2：待补日期的研究文章</strong></summary>
 
-- [Olmo 3 与 Nextcloud：透明、可审计的自托管 AI](https://allenai.org/blog/nextcloud) · 未做。正文已读；本轮未取得确切发布日期，原始页面返回 403，不采用搜索的相对日期。
-- [LitPivot：用动态文献检索发展研究想法](https://allenai.org/blog/litpivot) · 未做。让新论文影响研究方向，而不只是最后补参考文献。
 - [Olmo-core 3：开放的规模化训练基础设施](https://allenai.org/blog/olmocore3) · 未做。介绍 MoE 训练系统与框架更新。
-- [OlmoEarth 1.3：全球卫星数据嵌入](https://allenai.org/blog/olmoearth-v1-3) · 未做。介绍模型与预计算地理表示。
-- [FairStress：更深入地评估模型公平性](https://allenai.org/blog/fairstress) · 未做。不只看最终选择，也检查决策过程中的差异。
 - [BenchMIRT：基准究竟测量了什么](https://allenai.org/blog/benchmirt) · 未做。分析单道题目如何影响模型能力评估。
-- [AstaBrief：开放的快速报告生成模型](https://allenai.org/blog/astabrief) · 未做。关注科学资料检索、证据综合和报告生成。
-- [Bolmo：让语言模型直接处理字节](https://allenai.org/blog/bolmo-nature) · 未做。介绍字节级模型的研究与后续开放产物。
 - [Goodfire 用开放后训练栈研究行为变化](https://allenai.org/blog/goodfire-olmo) · 未做。观察偏好训练怎样改变模型表现。
-- [PLANTEUR：热带农作物制图基准](https://allenai.org/blog/planteur) · 未做。研究遥感模型在不同地理环境中的表现。
 - [AI 辅助科学研究中真正困难的部分](https://allenai.org/blog/swedish-autodiscovery-recap) · 未做。讨论从文献搜索、数据分析到假设验证的实际难点。
 - [让未来科学家学会质疑 AI 研究工具](https://allenai.org/blog/autodiscovery-student-challenge) · 未做。通过 AutoDiscovery 的使用案例讨论研究结果的检查。
 
@@ -2737,8 +3134,6 @@
 - [Anthropic 经济情景模型](https://www.anthropic.com/institute/econ-scenarios) · **已学习**。将 AI 能力与采用假设映射到经济情景；已有 [深度报告](../ai-learning/reports/knowledge_reports/Anthropic经济情景模型_深度解析_20260911.md)。本次页面未提供可核实的完整发布日期。
 
 </details>
-
-- [Asta 加入 Theorizer：科研 Agent 与代码开放](https://allenai.org/blog/theorizer-in-asta) · 未做。仅据 Ai2 官方搜索摘要：将 Theorizer 加入科研 Agent 平台并开放代码；正文返回 403，发布日期待核实，不计入本轮日期已核实的新增数量。
 
 <a id="older"></a>
 
@@ -2762,44 +3157,42 @@
 
 ## 渠道获取情况
 
-2026-12-01 已检查注册表全部 28 个渠道，结合技术博客雷达、官方 RSS、目录与原文补入 32 篇技术文章。搜索型渠道即使返回成功，也可能只给旧文或缺少日期；本轮另读官方目录，不把零命中解释为没有更新。
+2026-12-07 复查注册表全部 28 个渠道，技术博客雷达与官方订阅、目录和原文共补入 16 篇。新增已分别放回实际发布日期，不用本次检查日期改写文章日期。搜索零命中与抓取失败都保留为获取记录，不能据此判断渠道没有更新。
 
-RSS 和页面先通过 eacli 读取。当前 eacli 将部分大结果放入 artifact，本轮取回文件后再核对内容；RSS XML 结构缺失、返回错误或超时后，降级读取同一官方订阅。Microsoft Research 的原文 reader 可读，HTTP 回源返回 403；其 11 月 30 日发布日期取官方 RSS。
+本轮补查 Mistral 官方目录后取得四篇近期文章。Voxtral 3 的产品发布页标为 10 月 22 日，其技术解读为 12 月 1 日，分别看待。Crash Dynamics 原文的发布元数据为占位文字，采用官方目录的 12 月 3 日。Google Research 与 Developers 的 RSS/目录回源不稳定，补查返回的目录覆盖情况逐项列在表内。
 
-DeepMind 的 Mass Spec Skills 正文为 11 月 25 日，RSS 为 24 日，采用正文日期。NVIDIA Mission Control 搜索线索在订阅中标为 25 日，原文实际为 19 日，未作为本轮近期新增。Anthropic 的 advanced tool use 与员工使用 AI 研究分别为 2025 年 11 月、12 月旧文，也未算入本轮。
-
-Ai2 官方目录与部分原文 HTTP 回源仍返回 403，但 Ai2 在 Hugging Face 发布的 Olmicro 已取得正文。腾讯混元与 Qwen 目录仍是动态外壳，Z.ai /blog 返回 404；这些近期与历史缺口继续保留。Seed 官方目录和 Seed Audio 1.5 原文已可读取，本轮补入 11 月 30 日发布。
+Apple CoRe 上线日取官方 RSS，为 12 月 5 日。NVIDIA CodonFM 的订阅为 3 日、正文为 2 日，采用正文日期；几篇已收录原文的 RSS 更新不再计新文章。此前 MiniMax M4 模型/PDF 与英文博客的发布日期区分、Ai2 官网与 Hugging Face 同文合并继续保留。
 
 | 渠道 | 累计已收录 | 获取情况与待补项 |
 | --- | ---: | --- |
-| [OpenAI Developers](https://developers.openai.com/blog/) | 14 | 官方目录可读，最近可见生产监控与安全开发流程已在清单中；未取得窗口内需新增的文章。 |
-| [OpenAI 研究与技术更新](https://openai.com/news/) | 68 | 核对官方 RSS 与目录；11 月 30 日新增为公司立场文章，未纳入本清单技术范围。 |
-| [Anthropic](https://www.anthropic.com/engineering) | 32 | 核对工程和研究目录，补入 11 月 25 日 Messages API Rust 迁移；搜索返回的部分文章经原文核实为 2025 年旧文。 |
-| [Google Research](https://research.google/blog/) | 20 | RSS 与原文补入 GenFocal 气候风险和可核验社会推理两篇，日期分别为 11 月 30 日和 25 日。 |
-| [Google DeepMind](https://deepmind.google/discover/blog/) | 31 | 补入 Mass Spec Skills；原文为 11 月 25 日，RSS 为 24 日，采用正文日期。 |
-| [Google Developers](https://developers.googleblog.com/) | 23 | 官方目录与原文可读，补入 MoE 训练扩展、Agent Retrieval 和语义治理三篇；较早线索未计入本轮。 |
-| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | 13 | 补入模型遗忘压力测试，日期取官方 RSS；原文 reader 可读，HTTP 返回 403，未独立复验研究结果。 |
-| [Apple 机器学习研究](https://machinelearning.apple.com/) | 17 | 官方 RSS 已检查，未取得窗口内需新增条目；历史缺口继续保留。 |
-| [Meta AI / FAIR](https://ai.meta.com/blog/) | 0 | 官方目录可读，最新可见仍为 7 月 27 日；未取得近期日期已核实新增，覆盖缺口保留。 |
-| [Ai2](https://allenai.org/blog) | 1 | 官方目录及部分原文 HTTP 返回 403，reader 不足以核实新的近期日期；Olmicro 按实际发布渠道收录在 Hugging Face。 |
-| [ByteDance Seed](https://seed.bytedance.com/en/) | 1 | 目录和 Seed Audio 1.5 原文已可读，补入 11 月 30 日发布；此前未补齐的历史仍有缺口。 |
-| [腾讯混元](https://hy.tencent.ai/research) | 3 | 目录仍返回动态外壳，未取得近期日期已核实新增；保留获取缺口。 |
-| [Qwen](https://qwen.ai/blog) | 0 | 目录及 Qwen3.8 页面仍返回动态外壳，搜索线索未取得可核实的近期日期；保留缺口。 |
-| [Kimi](https://www.kimi.com/blog) | 1 | 官方研究目录可读，最新可见 K3.1 Pro 为 10 月 24 日；未取得窗口内需新增条目。 |
-| [vLLM](https://vllm.ai/blog/) | 50 | RSS 和原文补入 11 月 30 日 GPU 后缀解码；窗口内其他订阅条目已在清单中。 |
-| [PyTorch](https://pytorch.org/blog/) | 35 | 补入 11 月 25 日 vLLM 新加坡技术分享；会议日程通知未纳入技术文章清单。 |
-| [AMD ROCm](https://rocm.blogs.amd.com/blog.html) | 79 | RSS 与原文补入 xDiT、Ray、MXFP4 MoE 和 PC Sampling 四篇，核对页面日期和适用版本。 |
-| [NVIDIA 技术博客](https://developer.nvidia.com/blog/) | 103 | 补入浏览器 Agent 后训练和 NVFP4 注意力优化；Mission Control 原文为 11 月 19 日，未按 RSS 的 25 日算近期新增。 |
-| [Hugging Face 与机构作者](https://huggingface.co/blog) | 64 | RSS 与原文补入 10 篇，覆盖 Ai2、IBM、NVIDIA、Arm 和官方项目作者；未使用个人媒体转载。 |
-| [GitHub AI & ML](https://github.blog/ai-and-ml/) | 8 | 官方 RSS 与原文补入多 Agent 代码审查和应用现代化两篇，日期分别为 11 月 30 日和 25 日。 |
-| [Cloudflare AI](https://blog.cloudflare.com/) | 11 | RSS 与原文补入 Search for Agents；DNS 与纯密码学更新未纳入本清单 AI 技术范围。 |
-| [Amazon Science](https://www.amazon.science/blog) | 15 | RSS 与原文补入 11 月 30 日 Agent 后训练的样本效率文章。 |
-| [Sakana AI](https://sakana.ai/blog) | 19 | 官方 RSS 已检查；未取得窗口内需新增条目，已有正文日期说明继续保留。 |
-| [MiniMax](https://www.minimax.io/blog) | 5 | 目录与原文补入 11 月 26 日 H3 Family；采用和下载数字按厂商披露看待。 |
-| [Mistral AI](https://mistral.ai/news) | 4 | reader 可读目录，HTTP 回源仍超时；最新可见目录文章为 11 月 5 日，历史覆盖缺口保留。 |
-| [Z.ai / 智谱](https://z.ai/blog) | 6 | /blog 仍返回 404，搜索未取得近期日期已核实新增；保留获取缺口。 |
-| [DeepSeek](https://www.deepseek.com/en/news) | 1 | 官方 sitemap 已检查，未取得确切发布日期的近期新增；不把 lastmod 当作发布时间。 |
-| [Manus](https://manus.im/blog) | 7 | 官方目录可读，最新可见仍为 11 月 16 日赞助消息；未取得窗口内需新增技术文章。 |
+| [OpenAI Developers](https://developers.openai.com/blog/) | 14 | 官方目录可读，返回材料含较早文章；本窗口未取得日期已核实的新增技术原文。 |
+| [OpenAI 研究与技术更新](https://openai.com/news/) | 71 | 核对 RSS 和原文，新增可见内容为政府合作、企业合作与密码迁移声明，按本页技术范围筛选。 |
+| [Anthropic](https://www.anthropic.com/engineering) | 35 | 官方研究目录与原文补入 12 月 4 日的前沿能力衡量文章，讨论预训练损失指标。 |
+| [Google Research](https://research.google/blog/) | 21 | RSS 回源超时后补查官方目录，最近可见目录材料为 11 月 30 日。已收录的 MedGemma 2 保留原有 RSS 日期，近期目录覆盖不完整。 |
+| [Google DeepMind](https://deepmind.google/discover/blog/) | 33 | 官方 RSS 在本窗口返回的两篇已收录，保持原文日期与导读。 |
+| [Google Developers](https://developers.googleblog.com/) | 26 | 回源超时后 reader 取得英文官网的精选摘要，最新发布区未完整返回，本窗口的新文章日期尚未进一步核实。 |
+| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | 13 | 官方 RSS 本窗口返回的模型遗忘压力测试已收录。 |
+| [Apple 机器学习研究](https://machinelearning.apple.com/) | 23 | 官方 RSS 补入 12 月 5 日的 CoRe，上线日取订阅，原文保留研究对照与参数条件。 |
+| [Meta AI / FAIR](https://ai.meta.com/blog/) | 0 | 官方目录已可读取，但未取得窗口内日期已核实的新增原文，近期与历史覆盖仍有缺口。 |
+| [Ai2](https://allenai.org/blog) | 12 | 补查官方订阅，窗口内 MolmoWeb 2 与 DR Tulu 2 已收录，保留原有历史补档和同文合并记录。 |
+| [ByteDance Seed](https://seed.bytedance.com/en/) | 1 | 核对官方目录，最近可见 Seed Audio 1.5 已在清单中，未取得窗口内需补入的新技术原文。 |
+| [腾讯混元](https://hy.tencent.ai/research) | 3 | 官方研究目录仍返回动态页面，未取得窗口内标题与日期可核对的新文章。 |
+| [Qwen](https://qwen.ai/blog) | 0 | 官方目录依赖动态加载，本窗口未取得可核对标题与日期的新增独立博客。 |
+| [Kimi](https://www.kimi.com/blog) | 1 | 官方目录可读，另读 Vendor Verifier 原文但未取得确切发布日期，近期覆盖仍有日期缺口。 |
+| [vLLM](https://vllm.ai/blog/) | 54 | 官方 RSS 本窗口返回的 Qwen4、Semantic Router、Ergo 与推测解码等文章均已有条目。 |
+| [PyTorch](https://pytorch.org/blog/) | 41 | 官方订阅与原文补入季度工程进展，其他窗口内技术发布已收录。 |
+| [AMD ROCm](https://rocm.blogs.amd.com/blog.html) | 87 | 补入 ATOMesh 预填充与解码分离、Octave 三位 KV 缓存和 Triton 三角算子三篇，均核对正文日期。 |
+| [NVIDIA 技术博客](https://developer.nvidia.com/blog/) | 114 | 补入 NIM 调优、TFU 遥测和 CodonFM 模型表征三篇。CodonFM 正文为 12 月 2 日，保留该日，其他订阅更新时间不重复计。 |
+| [Hugging Face 与机构作者](https://huggingface.co/blog) | 72 | 补入机构作者发布的 Ash 端侧机器人模型，核对官方页面日期及自测条件。 |
+| [GitHub AI & ML](https://github.blog/ai-and-ml/) | 9 | 核对官方订阅，本窗口没有取得需补入的日期已核实原文。 |
+| [Cloudflare AI](https://blog.cloudflare.com/) | 11 | 核对官方订阅与原文，本窗口主要是收购与密码迁移内容，按现有 AI 技术范围筛选。 |
+| [Amazon Science](https://www.amazon.science/blog) | 17 | 补入 12 月 4 日的 Chronos-3 文字条件预测文章，日期采用正文署名。 |
+| [Sakana AI](https://sakana.ai/blog) | 19 | 官方 RSS 已检查，本窗口未取得需新增的日期已核实文章。 |
+| [MiniMax](https://www.minimax.io/blog) | 8 | 官方目录与原文补入 12 月 5 日的 Finance Last Exam 金融工作流评测，已有 M4 和 Forge 的学习状态继续保留。 |
+| [Mistral AI](https://mistral.ai/news) | 9 | reader 取得官方新闻目录和四篇原文，补入 Crash Dynamics、Keyrings、生成内容来源标记与 Voxtral 技术解读。RSS 返回较早材料，历史覆盖继续注明。 |
+| [Z.ai / 智谱](https://z.ai/blog) | 6 | 官方 /blog 仍返回 404，本窗口没有取得可核实的新独立博客原文。 |
+| [DeepSeek](https://www.deepseek.com/en/news) | 1 | 官方 sitemap 可读，页面修改时间不足以确认新文章发布日期，保留日期缺口。 |
+| [Manus](https://manus.im/blog) | 7 | 官方目录可读，返回材料含旧文，本窗口没有取得日期已核实的新增技术文章。 |
 
 ## 日期与学习记录怎么维护
 

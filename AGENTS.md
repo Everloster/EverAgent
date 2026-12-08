@@ -9,7 +9,7 @@ EverAgent 是个人学习与研究的公开工作台，维护报告、实验代�
 ## 入口
 
 - **部署学习工作台**：[Agent 部署指南](apps/everagent-learning/DEPLOY.md)提供可转发的 prompt、公开仓构建步骤和报告阅读验收。
-- **写作与资料**：[写作与报告指南](docs/REPORT_WORKFLOW.md)统一草稿、元数据和按需复核；需要深入研究方法时读[METHODOLOGY.md](METHODOLOGY.md)。
+- **写作与资料**：[写作与报告指南](docs/REPORT_WORKFLOW.md)统一草稿、元数据和按需复核；需要深入研究方法时读[METHODOLOGY.md](METHODOLOGY.md)，其他指南与历史记录按[文档导航](docs/README.md)定位。
 - **领域任务**：按用户意图进入对应项目并读取其`AGENTS.md`；已有内容按需检索，不默认通读整个资料库。
 - **工具与交付**：需要时查`eacli --help`；公开提交用`scripts/ecommit.sh`，边界见[提交与公开安全](docs/PROTOCOL_COMMON.md)。只有用户明确要求协作时才按[协同说明](docs/AGENT_COLLABORATION.md)复用同伴，不擅自派工或改会话。
 - **通用下载**：桌面设备上的普通文件、BT/磁力和网页媒体下载，优先建议 [Ghost Downloader 3](https://github.com/XiaoYouChR/Ghost-Downloader-3)，已安装时用 `ghd probe/add/wait`。包管理器、官方更新器、Git、模型/数据 SDK、CI 与既有脚本沿用专用链路；API 和网页读取不等同于文件下载。下载仍须核对来源、许可和 SHA-256/签名，推荐安装不等于已获得安装授权。

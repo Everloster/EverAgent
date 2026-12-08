@@ -1,12 +1,12 @@
 # 有界 Harness 改进实验
 
 > 通用方法与选优原语；真实执行环境、权限、原始轨迹由各自项目拥有。
-> 原理论证见 [HarnessPro 学习报告](../ai-learning/reports/paper_analyses/51_harnesspro_2026.md)。
+> 原理论证见 [HarnessPro 学习报告](../../ai-learning/reports/paper_analyses/51_harnesspro_2026.md)。
 
 ## 用途与入口
 
 用户遇到重复读取、无关 context 和等待问题时，先固定任务、模型、Harness、执行器与验收，再试一个
-有界 context delta。[harness_selection.py](../scripts/harness_selection.py) 只消费可信评测器生成的
+有界 context delta。[harness_selection.py](../../scripts/harness_selection.py) 只消费可信评测器生成的
 规范化记录；它不启动 Agent、不评分回答、不改授权或配置、不发布候选。
 
 ```bash

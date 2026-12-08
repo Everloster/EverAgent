@@ -33,7 +33,7 @@ Dense/MoE 的模型定义在 import 时不下载、不训练。显式运行 `pyt
 | Skill 策展 | [exp_007](./experiments/exp_007_skillos_curator_simulation.md)、[代码](./src/skillos_curator_simulation.py) | 确定性任务流与技能增删改模拟 |
 | GRPO toy | [exp_008](./experiments/exp_008_grpo_simulation.md)、[代码](./src/grpo_simulation.py) | NumPy、2-token 策略，包含共享答案和不同答案的对照 |
 
-本地 LLM 选型的历史材料不作为当前性能基准；工具推荐与速度估算需要和实际推理测量分开。
+[本地 LLM 选型笔记](./experiments/exp_009_local_llm_selector.md)保留历史工具比较，不作为当前性能基准；工具推荐与速度估算需要和实际推理测量分开。
 
 ## 前置知识
 
@@ -58,4 +58,5 @@ ai-practice/
 - [LEARNING_PATH.md](./LEARNING_PATH.md)：早期四阶段 Notebook 路径；新增实验以本页和 MAP 为准。
 - [MAP.md](./MAP.md)：已有证据与待补问题。
 - [wiki/index.md](./wiki/index.md)：概念查询。
+- [历史 Context](./archive/legacy-context/CONTEXT.md)：旧实验库存、迁移来源与当时的操作说明，按历史记录读取。需要沿原相对链接查阅时，打开[来源提交中的目录](https://github.com/Everloster/EverAgent/tree/a3be3b52f261e3d0734f378e552c673f798f84f3/ai-practice)。
 - [AGENTS.md](./AGENTS.md)：本目录的执行约定。

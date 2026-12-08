@@ -45,7 +45,7 @@ status: active
 - **近代**：笛卡尔（《沉思录》）= 1 篇
 - **德国观念论**：康德（《道德形而上学奠基》）+ 黑格尔（《精神现象学》导论）= 2 篇
 - **20 世纪**：盖提尔（1963）+ 内格尔（1974）+ 罗尔斯（1971）= 3 篇
-- 知识报告 2 篇（哲学关键人物图谱 + 知识_跨时代比较）+ knowledge/ 旧层 1 篇（epistemology）
+- 知识报告 2 篇（哲学关键人物图谱 + 知识_跨时代比较）+ [旧知识层的 epistemology](../archive/legacy-context/knowledge/epistemology.md)
 
 ---
 

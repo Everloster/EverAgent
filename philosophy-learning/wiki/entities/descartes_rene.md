@@ -5,7 +5,7 @@ type: entity/person
 domain: [philosophy-learning]
 created: 2026-04-07
 updated: 2026-04-07
-sources: [哲学关键人物图谱, 02_descartes_meditations_1641, knowledge/epistemology.md]
+sources: [哲学关键人物图谱, 02_descartes_meditations_1641, archive/legacy-context/knowledge/epistemology.md]
 ---
 
 # René Descartes（笛卡尔，1596–1650）
@@ -16,9 +16,9 @@ sources: [哲学关键人物图谱, 02_descartes_meditations_1641, knowledge/epi
 ## 核心贡献
 - **方法论怀疑（Methodological Doubt）**：通过三波怀疑（感官欺骗 → 梦境论证 → 恶魔假说）系统性地清除一切可疑信念，目的是寻找不可动摇的真理基础。来源：02_descartes_meditations_1641 §一
 - **Cogito, ergo sum（我思故我在）**：任何试图否定"我在思考"的思考行为本身就是思考，自我推翻；因此我作为思维之物（res cogitans）必然存在。这不是三段论而是自我确证的直觉认知。来源：02_descartes_meditations_1641 §二
-- **清晰明确原则**："凡我清晰明确地感知到的，都是真的"——成为重建知识的真理标准。来源：knowledge/epistemology.md
+- **清晰明确原则**："凡我清晰明确地感知到的，都是真的"——成为重建知识的真理标准。来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 - **身心二元论**：心灵（res cogitans，无广延、不可分割）与身体（res extensa，有广延、可分割）是两种根本不同的实体；松果腺为交互场所（公认不足）。来源：02_descartes_meditations_1641 §四
-- **笛卡尔循环**：用清晰明确原则证明上帝存在，又用上帝不欺骗保证清晰明确原则——阿诺德首次指出，至今仍是研究焦点。来源：knowledge/epistemology.md
+- **笛卡尔循环**：用清晰明确原则证明上帝存在，又用上帝不欺骗保证清晰明确原则——阿诺德首次指出，至今仍是研究焦点。来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 
 ## 在本项目的相关报告
 - [02_descartes_meditations_1641](../../reports/text_analyses/02_descartes_meditations_1641.md)

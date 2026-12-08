@@ -7,11 +7,13 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | ai-learning |
 | 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | ai-learning |
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | web-surfing |
 | 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | web-surfing |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | podcast-learning |
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | podcast-learning |
+| 2026-12-02 | [后 AI 时代最重要的问题：劳动、公共红利与人的价值](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%90%8EAI%E6%97%B6%E4%BB%A3%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E9%97%AE%E9%A2%98_20261202.md) | ai-learning |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | podcast-learning |
 | 2026-12-02 | [从智驾界面到人形机器人：物理 AI 怎样跨过展示与部署之间的距离](../podcast-learning/reports/2026-11-30_%E5%A4%A7%E5%B0%8F%E9%A9%AC%E8%81%8A%E7%A7%91%E6%8A%80_V96_physical-ai.md) | podcast-learning |
 | 2026-12-02 | [五位 AI Native 创业者：开发成本下降后，产品为什么仍需要组织与判断](../podcast-learning/reports/2026-11-17_%E5%BC%80%E5%A7%8B%E8%BF%9E%E6%8E%A5_138_ai-native-opc.md) | podcast-learning |
@@ -30,14 +32,14 @@
 | 2026-12-01 | [vLLM GPU 后缀解码：重复信息如何变成推理收益，验证预算又怎样吃掉收益](../ai-learning/reports/knowledge_reports/vLLM_GPU%E5%90%8E%E7%BC%80%E8%A7%A3%E7%A0%81_%E9%AA%8C%E8%AF%81%E9%A2%84%E7%AE%97%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E6%96%99_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [AI迁移生产服务时，怎样知道它做对了：Anthropic Rust迁移的验证闭环](../ai-learning/reports/knowledge_reports/AI%E7%94%9F%E4%BA%A7%E6%9C%8D%E5%8A%A1%E8%BF%81%E7%A7%BB_Rust%E8%A1%8C%E4%B8%BA%E4%B8%80%E8%87%B4%E6%80%A7%E4%B8%8E%E9%AA%8C%E8%AF%81%E9%97%AD%E7%8E%AF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [AI证明了一个数学命题之后：Lean验证、概念理解与研究价值的分歧](../podcast-learning/reports/2026-12-01_%E7%A1%85%E8%B0%B7101_E262_%E6%95%B0%E5%AD%A6%E8%AF%81%E6%98%8E%E4%B8%8E%E7%90%86%E8%A7%A3.md) | podcast-learning |
-| 2026-12-01 | [AI失败分析怎样避免找错原因：AutoFA的分类、检测器与证据边界](../ai-learning/reports/knowledge_reports/AutoFA%E5%A4%B1%E8%B4%A5%E5%88%86%E6%9E%90_%E6%A3%80%E6%B5%8B%E5%85%B3%E8%81%94%E4%B8%8E%E6%9C%BA%E5%88%B6%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
-| 2026-12-01 | [AI 行业日报 · 2026-12-01](../web-surfing/reports/ai-news-daily-2026-12-01.md) | web-surfing |
 
-## 🤖 AI Learning（267 篇）
+## 🤖 AI Learning（269 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | `goal_mode`, `agent_harness`, `claude_code`, `codex`, `agent_evaluation`, `long_running_tasks` |
 | 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | `minimax-m4`, `moe`, `sparse-attention`, `rl-scaling`, `inference-systems`, `compute-efficiency` |
+| 2026-12-02 | [后 AI 时代最重要的问题：劳动、公共红利与人的价值](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%90%8EAI%E6%97%B6%E4%BB%A3%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E9%97%AE%E9%A2%98_20261202.md) | `AI政治经济学`, `劳动与资本`, `内容产业`, `公共红利`, `人的尊严` |
 | 2026-12-02 | [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `audio-generation`, `multimodal`, `source-separation`, `temporal-control` |
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `small-language-model`, `hybrid-architecture`, `scaling`, `reproducibility` |
 | 2026-12-02 | [Namazu Small：30B 模型超过 120B 平均分，究竟赢在哪里](../ai-learning/reports/knowledge_reports/Namazu_Small_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | `post-training`, `agentic-search`, `context-grounding`, `benchmark-analysis` |

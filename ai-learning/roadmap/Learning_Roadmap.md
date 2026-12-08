@@ -5,37 +5,37 @@
 > 更新日期：2026-06-22
 
 > **本文件结构**：上半部分是面向「对话学习模式」的两栏——「核心知识地图」（该掌握的骨架）与「新知识雷达」（领域最新动态）；下半部分「附录：详细课程表」保留原 4 阶段路径正文。
-> 分工：成品报告台账（含摘要）见 [CONTEXT.md](../CONTEXT.md)「已有报告」；本文件只放**状态 + 链接**与**计划 backlog**，不复制摘要。
+> 分工：主题覆盖与缺口见 [MAP.md](../MAP.md)，逐篇报告见[报告索引](../../docs/REPORT_INDEX.md)；本文件保存学习路线与计划，不维护另一份完成台账。
 
 ---
 
 ## 核心知识地图
 
-> 这门学科该掌握的骨架。每条标 `[已学]` / `[在学]` / `[未学]`，已学的链接到 CONTEXT 对应报告。
-> 状态是**派生视图**——出报告后在此翻成 `[已学]`+链接，摘要只写进 CONTEXT，不在此抄录。
+> 以下状态沿用原学习路线记录，表示当时的材料整理；当前验证范围与覆盖以 MAP 和原报告为准。
+> 新材料改变某条学习路线时，只更新对应入口；报告的状态与摘要留在原文件。
 
 ### 基础与核心架构
-- `[已学]` Transformer / Self-Attention — 见 CONTEXT「论文精读 01」「self_attention 深度解析」
-- `[已学]` 残差连接 / CNN（ResNet、AlexNet、ViT、Swin）— 见 CONTEXT 对应精读
+- `[已学]` Transformer / Self-Attention — [Transformer](../reports/paper_analyses/01_transformer_2017.md)、[Self-Attention](../reports/knowledge_reports/self_attention_深度解析.md)
+- `[已学]` 残差连接 / CNN（ResNet、AlexNet、ViT、Swin）— [ResNet](../reports/paper_analyses/07_resnet_2015.md)、[ViT](../reports/paper_analyses/11_vit_2020.md)
 - `[未学]` Batch Normalization 专项、VGGNet 专项
 
 ### 大语言模型
-- `[已学]` 预训练范式（GPT-1/2、BERT、GPT-3、LLaMA 系列）— 见 CONTEXT 对应精读
-- `[已学]` Scaling Laws / 涌现能力 — 见 CONTEXT「Scaling_Laws 深度解析」
-- `[已学]` 对齐与后训练（InstructGPT、RLHF、Tulu3、推理模型三流派）— 见 CONTEXT 对应报告
-- `[已学]` 高效微调与推理（LoRA、KV Cache、推理优化引擎）— 见 CONTEXT 对应报告
+- `[已学]` 预训练范式（GPT-1/2、BERT、GPT-3、LLaMA 系列）— [BERT](../reports/paper_analyses/02_bert_2018.md)、[GPT-3](../reports/paper_analyses/03_gpt3_2020.md)
+- `[已学]` Scaling Laws / 涌现能力 — [Scaling Laws](../reports/paper_analyses/05_scaling_laws_2020.md)
+- `[已学]` 对齐与后训练（InstructGPT、RLHF、Tulu3、推理模型三流派）— [InstructGPT](../reports/paper_analyses/04_instructgpt_2022.md)、[Tulu3](../reports/paper_analyses/26_tulu3_2024.md)
+- `[已学]` 高效微调与推理（LoRA、KV Cache、推理优化引擎）— [LoRA](../reports/paper_analyses/15_lora_2021.md)、[FlashAttention](../reports/paper_analyses/18_flashattention_2022.md)
 
 ### 训练系统与数据工程
-- `[已学]` 分布式训练（ZeRO、Megatron-LM、MegaScale、MoE）— 见 CONTEXT 对应报告
-- `[已学]` 数据工程（RefinedWeb、LAION-5B）— 见 CONTEXT 对应精读
+- `[已学]` 分布式训练（ZeRO、Megatron-LM、MegaScale、MoE）— [ZeRO](../reports/paper_analyses/25_zero_2019.md)、[MoE](../reports/paper_analyses/21_moe_2017.md)
+- `[已学]` 数据工程（RefinedWeb、LAION-5B）— [RefinedWeb](../reports/paper_analyses/30_refinedweb_2023.md)、[LAION-5B](../reports/paper_analyses/29_laion5b_2022.md)
 
 ### 生成模型
-- `[已学]` GAN→DDPM→LDM→DiT 演化 — 见 CONTEXT「生成模型演化全景」
+- `[已学]` GAN→DDPM→LDM→DiT 演化 — [DDPM](../reports/paper_analyses/09_ddpm_2020.md)、[DiT](../reports/paper_analyses/27_dit_2022.md)
 - `[未学]` DDIM 加速采样、Consistency Models 专项
 
 ### 多模态与前沿
-- `[已学]` CLIP / 多模态理解模型对比 / 世界模型 JEPA — 见 CONTEXT 对应报告
-- `[已学]` Agent 系统（ReAct、Harness、Memory、自进化）— 见 CONTEXT 对应报告
+- `[已学]` CLIP / 多模态理解模型对比 / 世界模型 JEPA — [CLIP](../reports/paper_analyses/12_clip_2021.md)
+- `[已学]` Agent 系统（ReAct、Harness、Memory、自进化）— [ReAct](../reports/paper_analyses/17_react_2022.md)、[Harness](../reports/paper_analyses/46_evolve_the_harness_2026.md)
 - `[未学]` 机制可解释性（Mechanistic Interpretability）
 
 ---

@@ -5,7 +5,7 @@ type: entity/person
 domain: [philosophy-learning]
 created: 2026-04-07
 updated: 2026-04-07
-sources: [03_gettier_1963, knowledge/epistemology.md]
+sources: [03_gettier_1963, archive/legacy-context/knowledge/epistemology.md]
 ---
 
 # Edmund Gettier（盖提尔，1927–2021）
@@ -15,9 +15,9 @@ sources: [03_gettier_1963, knowledge/epistemology.md]
 
 ## 核心贡献
 - **JTB 反例**：通过两个简短的反例证明"有理由的真信念（Justified True Belief）"不足以构成知识。来源：03_gettier_1963 §三
-- **杠杆**：辩护的推导封闭性原则——若 S 对 P 有辩护，S 从 P 正确推导出 Q，则 S 对 Q 也有辩护。盖提尔通过让 P 是"有辩护但实际为假"的信念，然后让 Q 因不相干的原因恰好为真，构造出 JTB 满足但不是知识的情形。来源：knowledge/epistemology.md
+- **杠杆**：辩护的推导封闭性原则——若 S 对 P 有辩护，S 从 P 正确推导出 Q，则 S 对 Q 也有辩护。盖提尔通过让 P 是"有辩护但实际为假"的信念，然后让 Q 因不相干的原因恰好为真，构造出 JTB 满足但不是知识的情形。来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 - **认识论运气（Epistemic Luck）的命名**：盖提尔情境的本质是真信念的真实性源于与辩护不相干的巧合。这个概念后来成为整个后盖提尔认识论的核心议题。
-- **方法论冲击**：证明了概念分析方法的脆弱性——一个 2500 年的"分析性"定义可以被一个 3 页论文推翻。来源：knowledge/epistemology.md
+- **方法论冲击**：证明了概念分析方法的脆弱性——一个 2500 年的"分析性"定义可以被一个 3 页论文推翻。来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 
 ## 在本项目的相关报告
 - [03_gettier_1963](../../reports/text_analyses/03_gettier_1963.md)

@@ -2,28 +2,28 @@
 
 > 上半部分面向「对话学习模式」：核心知识地图（该掌握的骨架）+ 新知识雷达（动态）；下半部分「附录：西方哲学详细课程表」保留原 Phase 1-5 路径正文。
 > 范围：西方哲学史 + 中国哲学（先秦诸子 / 道家道教 / 宋明理学 / 当代学者）。
-> 分工：成品报告台账（含摘要）见 [CONTEXT.md](../CONTEXT.md)「已有报告」；本文件只放**状态 + 链接**与**计划 backlog**，不复制摘要。
+> 分工：主题覆盖与缺口见 [MAP.md](../MAP.md)，逐篇报告见[报告索引](../../docs/REPORT_INDEX.md)；本文件保存学习路线与计划，不维护另一份完成台账。
 > 创建日期：2026-03-23 | 范围扩展为世界哲学：2026-06-22
 
 ---
 
 ## 核心知识地图
 
-> 该掌握的骨架。每条标 `[已学]` / `[在学]` / `[未学]`，已学的链接到 CONTEXT 对应报告。
-> 状态是**派生视图**——出报告后在此翻成 `[已学]`+链接，摘要只写进 CONTEXT，不在此抄录。
+> 以下状态沿用原学习路线记录，表示当时的材料整理；当前验证范围与覆盖以 MAP 和原报告为准。
+> 新材料改变某条学习路线时，只更新对应入口；报告的状态与摘要留在原文件。
 
 ### 西方哲学
-- `[已学]` 古希腊（柏拉图《理想国》洞穴/《美诺》、亚里士多德《尼各马可伦理学》）— 见 CONTEXT「文本精读」
-- `[已学]` 近代认识论（笛卡尔《沉思录》）— 见 CONTEXT
-- `[已学]` 德国古典（康德《道德形而上学基础》、黑格尔《精神现象学》导论）— 见 CONTEXT
-- `[已学]` 分析哲学/知识论（Gettier、Russell《论指称》、Wittgenstein《逻辑哲学论》）— 见 CONTEXT
-- `[已学]` 伦理学/政治哲学（Rawls《正义论》、Singer《饥荒、富裕与道德》）— 见 CONTEXT
-- `[已学]` 心灵哲学（Nagel《成为蝙蝠是什么感觉》）— 见 CONTEXT
-- `[已学]` 美学三论（康德/杜威/丹托）— 见 CONTEXT
+- `[已学]` 古希腊（柏拉图《理想国》洞穴/《美诺》、亚里士多德《尼各马可伦理学》）— [柏拉图](../reports/text_analyses/01_plato_republic_cave_-380.md)、[亚里士多德](../reports/text_analyses/06_aristotle_nicomachean_ethics_-350.md)
+- `[已学]` 近代认识论（笛卡尔《沉思录》）— [笛卡尔](../reports/text_analyses/02_descartes_meditations_1641.md)
+- `[已学]` 德国古典（康德《道德形而上学基础》、黑格尔《精神现象学》导论）— [康德](../reports/text_analyses/05_kant_groundwork_1785.md)、[黑格尔](../reports/text_analyses/07_hegel_phaenomenologie_1807.md)
+- `[已学]` 分析哲学/知识论（Gettier、Russell《论指称》、Wittgenstein《逻辑哲学论》）— [Gettier](../reports/text_analyses/03_gettier_1963.md)、[Wittgenstein](../reports/text_analyses/09_wittgenstein_tractatus_1921.md)
+- `[已学]` 伦理学/政治哲学（Rawls《正义论》、Singer《饥荒、富裕与道德》）— [Rawls](../reports/text_analyses/08_rawls_theory_of_justice_1971.md)、[Singer](../reports/text_analyses/08_singer_famine_1972.md)
+- `[已学]` 心灵哲学（Nagel《成为蝙蝠是什么感觉》）— [Nagel](../reports/text_analyses/04_nagel_bat_1974.md)
+- `[已学]` 美学三论（康德/杜威/丹托）— [报告索引](../../docs/REPORT_INDEX.md)
 - `[未学]` 近代经验主义（休谟《人性论》）、尼采、现象学（胡塞尔/海德格尔）、晚期维特根斯坦、Quine、Nozick
 
 ### 中国哲学（2026-06-22 范围扩展新增）
-- `[在学]` 当代学者：程乐松（道教史 / 宗教经典诠释学 / 中国哲学方法）— 见 CONTEXT「概念报告·程乐松思想综述」
+- `[在学]` 当代学者：程乐松（道教史 / 宗教经典诠释学 / 中国哲学方法）— [程乐松专题](../README.md)
 - `[未学]` 先秦诸子：《老子》《庄子》《论语》《孟子》
 - `[未学]` 道家道教经典：早期道教经典、六朝隋唐道教
 - `[未学]` 宋明理学：朱熹、王阳明

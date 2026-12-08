@@ -63,7 +63,7 @@ rg -n '检索实验|关键词' my-context/
 
 后续如果决定改用向量检索，记录新的依据和适用范围，将旧决定标为已替代，再问相同问题，检查旧信息是否仍被当成当前决定。边界没有获得新授权时保持不变。这里验证的是记录能否被找到、正确引用和更新，不是模型已经具备可靠的长期记忆。
 
-在本仓中，[报告](./docs/REPORT_INDEX.md)保留来源与分析，[实验地图](./ai-practice/MAP.md)定位已有材料与缺口，[AGENTS.md](./AGENTS.md)约定任务路由和读取边界。这些做法可以分别借鉴，无需复制整套目录或运行环境。
+在本仓中，[报告](../REPORT_INDEX.md)保留来源与分析，[实验地图](../../ai-practice/MAP.md)定位已有材料与缺口，[AGENTS.md](../../AGENTS.md)约定任务路由和读取边界。这些做法可以分别借鉴，无需复制整套目录或运行环境。
 
 ## 3. 分清来源、事实和索引
 
@@ -141,7 +141,7 @@ Git 历史、已有备份、第三方服务日志或别人已复制的内容，�
 
 资料少、目录清楚时，Markdown、Git 和 `rg` 往往够用。只有在反复遇到字面检索找不到内容、需要跨客户端共享检索、或人工整理成本明显增加时，再考虑语义索引或 Context 服务。
 
-引入服务后仍要保留原始记录、权限与删除约定。多客户端访问一个中心实例，不等于已有离线同步、多主合并或自动故障切换。相关分析见[三层 Context / Memory 报告](./ai-learning/reports/knowledge_reports/个人Context与Memory三层架构_OpenViking_手机环境_APP跨对话_深度解析_20261025.md)。
+引入服务后仍要保留原始记录、权限与删除约定。多客户端访问一个中心实例，不等于已有离线同步、多主合并或自动故障切换。相关分析见[三层 Context / Memory 报告](../../ai-learning/reports/knowledge_reports/个人Context与Memory三层架构_OpenViking_手机环境_APP跨对话_深度解析_20261025.md)。
 
 ## 10. 私有经验怎样安全进入公开仓
 
@@ -172,7 +172,7 @@ scripts/edocs.sh disclosure --scope worktree
 
 ### 真实脱敏案例：多设备 Agent 会话 Context
 
-案例依据是上述[公开报告的试点章节](./ai-learning/reports/knowledge_reports/个人Context与Memory三层架构_OpenViking_手机环境_APP跨对话_深度解析_20261025.md#33-项目试点已经证明了什么)及其[证据账本 S15](./ai-learning/reports/knowledge_reports/.quality/个人Context与Memory三层架构_OpenViking_手机环境_APP跨对话_深度解析_20261025.evidence.json)。原始运行资料未公开，本页没有重跑该试点。
+案例依据是上述[公开报告的试点章节](../../ai-learning/reports/knowledge_reports/个人Context与Memory三层架构_OpenViking_手机环境_APP跨对话_深度解析_20261025.md#33-项目试点已经证明了什么)及其[证据账本 S15](../../ai-learning/reports/knowledge_reports/.quality/个人Context与Memory三层架构_OpenViking_手机环境_APP跨对话_深度解析_20261025.evidence.json)。原始运行资料未公开，本页没有重跑该试点。
 
 **问题与方式**：多客户端的项目会话分散，采用受限采集、中心文本归档与语义检索；正式事实仍由原始文档维护。公开的是这个组织方式，不是运行入口或个人内容。
 
@@ -192,12 +192,12 @@ scripts/edocs.sh disclosure --scope worktree
 | 来源头和重复正文影响排名 | 保留来源追踪，同时分别比较检索表示与去重策略；先冻结评分口径 |
 | 文本快照恢复不等于记忆恢复 | 分开检查原文、用户确认记录与派生索引的恢复，另测删除后是否重新出现 |
 
-对应的[机器可读摘要](./docs/personal-context-multidevice-case-20261025.json)绑定公开报告与账本的文件哈希，只便于核对引用和范围。当前公开来源没有这次检索诊断的完整量化结果表，因此摘要不列样本量、命中率或提升比例，也不借用报告评分证明新摘要的正确性或匿名性。
+对应的[机器可读摘要](../records/personal-context-multidevice-case-20261025.json)绑定公开报告与账本的文件哈希，只便于核对引用和范围。当前公开来源没有这次检索诊断的完整量化结果表，因此摘要不列样本量、命中率或提升比例，也不借用报告评分证明新摘要的正确性或匿名性。
 
 公开读者能核对摘要是否忠于所引报告，不能据此重放私有语料或验证实际运行。若需要可复现的检索实验，应另用可公开的数据和查询，而不是补出私有原文。
 
 ## 延伸阅读
 
-- [Personal Context 正交论](./ai-learning/reports/knowledge_reports/PersonalContext正交论_PC构建指南_20261010.md)
-- [Agent 与 Harness 的 Context Engineering](./docs/CONTEXT_ENGINEERING.md)
-- [AI 学习与实践记录](./AI_PROGRESS.md)
+- [Personal Context 正交论](../../ai-learning/reports/knowledge_reports/PersonalContext正交论_PC构建指南_20261010.md)
+- [Agent 与 Harness 的 Context Engineering](../CONTEXT_ENGINEERING.md)
+- [AI 学习与实践记录](../records/AI_PROGRESS.md)

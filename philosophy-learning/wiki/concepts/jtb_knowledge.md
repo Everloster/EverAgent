@@ -5,7 +5,7 @@ type: concept
 domain: [philosophy-learning]
 created: 2026-04-07
 updated: 2026-04-07
-sources: [03_gettier_1963, knowledge/epistemology.md, 知识_跨时代比较]
+sources: [03_gettier_1963, archive/legacy-context/knowledge/epistemology.md, 知识_跨时代比较]
 status: active
 ---
 
@@ -27,7 +27,7 @@ S 知道 P，当且仅当 P 为真、S 相信 P、S 有理由相信 P——即"�
 - 没有信念（不相信真的）→ 不是知识
 - 没有辩护（瞎猜碰对的）→ 不是知识
 
-来源：knowledge/epistemology.md
+来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 
 ## 1963 年盖提尔的反例
 盖提尔仅 3 页论文构造出**满足 JTB 三条件但直觉上不是知识**的反例。
@@ -55,7 +55,7 @@ S 知道 P，当且仅当 P 为真、S 相信 P、S 有理由相信 P——即"�
 | 知识优先论 | Williamson | 知识不可分析，是原始概念 | 无法解释知识标准 |
 | 美德认识论 | Sosa, Zagzebski | 认识论美德的正确运用 | 美德如何界定 |
 
-来源：knowledge/epistemology.md
+来源：[历史 epistemology](../../archive/legacy-context/knowledge/epistemology.md)
 
 ## 在本项目的相关报告
 - [03_gettier_1963](../../reports/text_analyses/03_gettier_1963.md)

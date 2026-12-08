@@ -5,7 +5,7 @@ type: concept
 domain: [philosophy-learning]
 created: 2026-04-07
 updated: 2026-04-07
-sources: [02_descartes_meditations_1641, knowledge/epistemology.md]
+sources: [02_descartes_meditations_1641, archive/legacy-context/knowledge/epistemology.md]
 status: active
 ---
 

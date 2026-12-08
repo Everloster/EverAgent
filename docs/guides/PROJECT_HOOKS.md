@@ -42,4 +42,4 @@ macOS使用launchd的非强制`kickstart`；Linux使用`systemctl --user start -
 
 Git不会随clone/pull复制`.git/hooks`，所以首次初始化及更新后需执行上述项目安装步骤。后置钩子不自动修改仓库或升级自身。当前仅支持macOS/Linux的主checkout；`.git`指向仓外的linked worktree及Windows不自动安装，也不为适配它们扩大写入范围。
 
-这些是本地Git的可选保护，不是不可能绕过的安全边界。公开提交仍遵守[提交与公开安全](PROTOCOL_COMMON.md)。
+这些是本地Git的可选保护，不是不可能绕过的安全边界。公开提交仍遵守[提交与公开安全](../PROTOCOL_COMMON.md)。

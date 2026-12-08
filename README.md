@@ -6,7 +6,7 @@
 
 另一条实践是 Personal Context：把查过的资料、做过的决定和确认过的偏好记录下来，供下一次任务使用。方法与案例可以分享，个人数据由使用者自己保存。
 
-**[读报告](./docs/REPORT_INDEX.md)** · **[部署学习工作台](./apps/everagent-learning/DEPLOY.md)** · **[构建 Personal Context](./PERSONAL_CONTEXT.md)** · **[学习与实践记录](./AI_PROGRESS.md)** · **[项目网站](https://everloster.com/)**
+**[读报告](./docs/REPORT_INDEX.md)** · **[部署学习工作台](./apps/everagent-learning/DEPLOY.md)** · **[构建 Personal Context](./docs/guides/PERSONAL_CONTEXT.md)** · **[学习与实践记录](./docs/records/AI_PROGRESS.md)** · **[项目网站](https://everloster.com/)**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/everagent-horizontal.jpg">
@@ -18,11 +18,11 @@
 ## 最近更新
 
 <!-- AUTO-RECENT:START -->
+- 2026-12-07 · [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](./ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md)
 - 2026-12-04 · [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](./ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md)
 - 2026-12-04 · [AI 行业日报 · 2026-12-04](./web-surfing/reports/ai-news-daily-2026-12-04.md)
 - 2026-12-03 · [AI 行业日报 · 2026-12-03](./web-surfing/reports/ai-news-daily-2026-12-03.md)
 - 2026-12-02 · [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](./podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md)
-- 2026-12-02 · [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](./podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -60,7 +60,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 <!-- AUTO-OVERVIEW:START -->
 | 项目 | 报告 | Wiki(概念/实体/综合) |
 |------|------|----------------------|
-| 🤖 [AI Learning](./ai-learning/) | 267 篇 | 54/30/1 |
+| 🤖 [AI Learning](./ai-learning/) | 269 篇 | 54/30/1 |
 | 💻 [CS Learning](./cs-learning/) | 33 篇 | 24/17/1 |
 | 📚 [Philosophy Learning](./philosophy-learning/) | 22 篇 | 20/14/1 |
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
@@ -93,7 +93,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 
 下一次任务先找相关记录，用完再更新。检查它是否找对了依据、是否仍在引用过期决定，再考虑增加检索或同步服务。
 
-[构建指南](./PERSONAL_CONTEXT.md)提供可照做的示例；[多设备试点](./PERSONAL_CONTEXT.md#真实脱敏案例多设备-agent-会话-context)记录实际结果与尚未证明的部分；[共享 Context 与会话续接研究](./ai-learning/reports/knowledge_reports/多设备多Agent共享Context与会话续接_Manus实践与架构边界_深度解析_20261029.md)解释共用资料和接续任务的区别。目前公开的是方法与试点经验，完整记忆系统仍有待验证。
+[构建指南](./docs/guides/PERSONAL_CONTEXT.md)提供可照做的示例；[多设备试点](./docs/guides/PERSONAL_CONTEXT.md#真实脱敏案例多设备-agent-会话-context)记录实际结果与尚未证明的部分；[共享 Context 与会话续接研究](./ai-learning/reports/knowledge_reports/多设备多Agent共享Context与会话续接_Manus实践与架构边界_深度解析_20261029.md)解释共用资料和接续任务的区别。目前公开的是方法与试点经验，完整记忆系统仍有待验证。
 
 ## 怎样做研究
 
@@ -103,7 +103,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 
 已有报告保留当时的证据与复核记录；新笔记、草稿与报告按用途选择复核，不再统一要求评分和独立Reviewer。收录不等于通过复核，阅读时仍应结合状态、来源、日期与具体论证判断。
 
-方法见[研究方法论](./METHODOLOGY.md)，写作、元数据及按需复核统一见[写作与报告指南](./docs/REPORT_WORKFLOW.md)。已有成果与缺口见 [AI 学习与实践记录](./AI_PROGRESS.md)。
+方法见[研究方法论](./METHODOLOGY.md)，写作、元数据及按需复核统一见[写作与报告指南](./docs/REPORT_WORKFLOW.md)。已有成果与缺口见 [AI 学习与实践记录](./docs/records/AI_PROGRESS.md)。
 
 ## 实践中留下的经验
 
@@ -141,14 +141,14 @@ git clone https://github.com/Everloster/EverAgent.git
 cd EverAgent
 ```
 
-- Agent 从 [AGENTS.md](./AGENTS.md) 进入，Claude Code 由 [CLAUDE.md](./CLAUDE.md) 导入。
-- 提交与维护工具需要已安装的 eacli 11.0.0 或更新版本。安装、身份校验及工具选择见[工作区搭建](./docs/WORKSPACE_SETUP.md)和[提交与公开安全](./docs/PROTOCOL_COMMON.md)。
+- Agent 从 [AGENTS.md](./AGENTS.md) 进入，Claude Code 由 [CLAUDE.md](./CLAUDE.md) 导入；共享规范、指南与历史记录见[文档导航](./docs/README.md)。
+- 提交与维护工具需要已安装的 eacli 11.0.0 或更新版本。安装、身份校验及工具选择见[工作区搭建](./docs/guides/WORKSPACE_SETUP.md)和[提交与公开安全](./docs/PROTOCOL_COMMON.md)。
 - 报告索引和本页的自动区块用 `scripts/edocs.sh index --write` 更新。报告编写见[写作指南](./docs/REPORT_WORKFLOW.md)，图片和动画见[媒体说明](./docs/assets/README.md)。
 
 </details>
 
 ---
 
-私人对话、设备、账号与网络细节保留在私有环境，公开经验的处理方式见 [Personal Context 指南](./PERSONAL_CONTEXT.md#10-私有经验怎样安全进入公开仓)。
+私人对话、设备、账号与网络细节保留在私有环境，公开经验的处理方式见 [Personal Context 指南](./docs/guides/PERSONAL_CONTEXT.md#10-私有经验怎样安全进入公开仓)。
 
 原创知识内容采用 CC BY 4.0，原创软件代码采用 [MIT License](./LICENSE)。第三方论文、转写等材料保留各自权利，详见[版权与使用说明](./DISCLAIMER.md)及[播客来源规则](./podcast-learning/COPYRIGHT.md)。

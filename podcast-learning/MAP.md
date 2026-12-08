@@ -1,7 +1,7 @@
 # 播客内容 — 领域地图（MAP）
 
 > 这个领域我想覆盖什么、已覆盖什么、缺口在哪。对话学习时 AI 据此建议"下一步学什么"。
-> 维护规则：每出一篇报告，更新对应主线的"已覆盖"；发现新缺口时补充。
+> 维护规则：主题覆盖或未解问题变化时更新对应条目；逐篇完成状态见原报告与生成索引。
 
 ---
 
@@ -16,6 +16,14 @@
 | 读书方法论 / 认知框架 | ✓ | **2026-07-09 明镜关于 F×X 公式 / 四种配速 / 人是滤器（首次）**；**2026-08-14 竹竹解读×鲍曼《工作、消费主义和新穷人》双源深读（工作伦理/消费者社会/新穷人，wiki: zhuzhu-baofengxue、work-ethic、consumer-society、new-poor-bauman）**；**2026-10-22 声东击西 #408 李晶（增长反馈回路 / 家庭外部性 / 看见—允许—选择 / 重画边界）** | 待深化；竹竹领读系列（下集新穷人、乡土中国/生育制度等 35 集）可追踪；增长组织的家庭与健康反向指标待研究 |
 | 哲学/人文访谈 | ✓ | **2026-09-11 长谈64 程乐松×脱不花（个体化评价/过度反思/道教三负责/从哲学史出发的中国哲学）**，与 philosophy-learning 程乐松专题联动 | 《留白》读后回填；《从哲学史出发的中国哲学》精读挂 A 类 |
 | 健康/营养科普 | ✓ | 2026-07-14 鹿哥Gustav 早餐的真相（观念考古 + 黎明现象，wiki: dawn-phenomenon）；**2026-07-13 面基仨账户·肌肉与睡眠两账（wiki: muscle-retirement-savings、sleep-cybernetics）** | 时间限制进食（TRE）/断食专题；睡眠专题可与 biology-learning 联动 |
+
+### 2026-11 Personal Agent、创业与具身智能
+
+- [朱啸虎：Personal Agent 是个伪需求？](reports/2026-11-11_xiaoyuzhou-guiji-lichang_zhuxiaohu.md)：应用频率、留存、Token 消耗与投资判断，嘉宾预测与已核验事实按原报告区分。
+- [硅谷101 E258：HF0 与 OpenRouter](reports/2026-11-10_rss-guigu101_e258-hf0-openrouter.md)：创业目标、减法与路由层的入口价值。
+- [AI 炼金术 × 鸭哥](reports/2026-11-10_xiaoyuzhou-ai-lianjinshu_yage-superalinear.md)：委托中的验收与技术拍板、跨会话协调、反向对微调；相关实验设想继续见原报告与 open-questions。
+- [晚点聊 187 × LiberAI](reports/2026-11-13_rss-wandian-latetalk_187-liberai-astra.md)：System 2/1/0 分层、具身数据与软硬件设计，性能口径和外推限制见原报告。
+- [42章经 × 骁腾：RL 与 RLaaS](reports/2026-11-07_xiaoyuzhou-42zhangjing_xiaoteng-rl-rlaas.md)：模型、数据与 Harness 的配合，以及研究与产品共同设计。
 
 ### 2026-10-31 AI 炼金术 × 余一
 

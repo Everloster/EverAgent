@@ -54,7 +54,7 @@ semantic_tags: ["experiment"]
 ## 使用规则
 
 1. **数值必须来自实际运行**：若 notebook 未执行，标注 `[未运行]`，不得虚构结果
-2. **experiment_id 序号**：查阅 `CONTEXT.md` 中最大 exp ID，顺序递增
-3. **notebook 字段**：一篇报告对应一个 notebook，必须一一映射
+2. **experiment_id 序号**：检索 `experiments/` 的现有文件名和 frontmatter 编号，从最大已占用编号递增；修订已有实验沿用原编号
+3. **notebook 字段**：有对应 notebook 时填写真实路径；纯脚本实验省略该字段
 4. **wiki 更新（条件式）**：只有形成跨实验可复用的概念或结论时，才更新 `wiki/concepts/` 或 `wiki/log.md`
-5. **CONTEXT.md 追加（条件式）**：新实验需要进入项目台账时追加一行；修订既有实验只更新原条目
+5. **MAP 更新（条件式）**：新增实验改变主题覆盖或验证结论时更新对应行；实验完成状态以原文件 frontmatter 为准

@@ -179,15 +179,15 @@
 
 ```
 1. 读取 PDF 论文原文（或下载后读取）
-2. 按 skills/paper_analysis/SKILL.md 的 7 步模板撰写报告
-3. 报告包含完整 YAML frontmatter
-4. Wiki 操作（按 CLAUDE.md 规定）:
+2. 按当前 AGENTS.md 选择论文分析技能，按研究问题取用相应参考
+3. 在报告 frontmatter 中记录实际状态与日期，字段见公共报告指南
+4. 形成可复用知识时，按需维护 Wiki:
    a. 更新/新建 wiki/entities/ 页面
    b. 更新/新建 wiki/concepts/ 页面
    c. 追加 wiki/log.md
    d. 更新 wiki/index.md
 5. 更新 papers/PAPERS_INDEX.md（如有新论文）
-6. 更新 CONTEXT.md 已完成列表
+6. 主题覆盖或缺口变化时更新 MAP.md；报告完成状态留在原文件
 7. 更新本文件中对应任务的状态 [ ] -> [x]
 ```
 
@@ -212,7 +212,7 @@
 在新的会话中继续执行时，请：
 
 1. 读取本文件查看当前进度（哪些 `[ ]`，哪些 `[x]`）
-2. 读取 `ai-learning/CONTEXT.md` 确认已完成列表
-3. 从第一个 `[ ]` 任务开始执行
+2. 按主题查询报告索引或原报告，必要时读取 `ai-learning/MAP.md` 确认覆盖
+3. 按本次用户指定的范围选择尚未完成的任务，先核实原报告是否已存在
 4. 每完成一篇，更新本文件状态为 `[x]`
-5. 按标准执行流程完成所有配套更新（Wiki、Index 等）
+5. 只同步本次变化影响的路线、MAP 或 Wiki；需要更新生成索引时使用现有工具
