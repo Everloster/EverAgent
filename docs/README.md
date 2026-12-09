@@ -19,6 +19,7 @@
 - [构建 Personal Context](guides/PERSONAL_CONTEXT.md)
 - [阅读偏好与编辑样例](guides/WRITING_EXAMPLES.md)
 - [工作区搭建](guides/WORKSPACE_SETUP.md)
+- [网页开发调试](guides/BROWSER_DEBUGGING.md)：独立 Chrome 会话、网络/控制台与性能排障。
 - [项目本地 Git 钩子](guides/PROJECT_HOOKS.md)
 - [有界 Harness 改进实验](guides/HARNESS_EXPERIMENTS.md)
 
