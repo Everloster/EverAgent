@@ -19,10 +19,10 @@
 
 <!-- AUTO-RECENT:START -->
 - 2026-12-11 · [AI 行业日报 · 2026-12-11](./web-surfing/reports/ai-news-daily-2026-12-11.md)
+- 2026-12-10 · [困惑度与智能：从预训练损失到能力跃迁与安全上限](./ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md)
 - 2026-12-10 · [AI 行业日报 · 2026-12-10](./web-surfing/reports/ai-news-daily-2026-12-10.md)
 - 2026-12-09 · [AI 行业日报 · 2026-12-09](./web-surfing/reports/ai-news-daily-2026-12-09.md)
 - 2026-12-08 · [AI 行业日报 · 2026-12-08](./web-surfing/reports/ai-news-daily-2026-12-08.md)
-- 2026-12-07 · [AI 行业日报 · 2026-12-07](./web-surfing/reports/ai-news-daily-2026-12-07.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -60,7 +60,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 <!-- AUTO-OVERVIEW:START -->
 | 项目 | 报告 | Wiki(概念/实体/综合) |
 |------|------|----------------------|
-| 🤖 [AI Learning](./ai-learning/) | 269 篇 | 54/30/1 |
+| 🤖 [AI Learning](./ai-learning/) | 270 篇 | 54/30/1 |
 | 💻 [CS Learning](./cs-learning/) | 33 篇 | 24/17/1 |
 | 📚 [Philosophy Learning](./philosophy-learning/) | 22 篇 | 20/14/1 |
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |

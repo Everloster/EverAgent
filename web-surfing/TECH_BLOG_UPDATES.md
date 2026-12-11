@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**86 篇已学习**，**11 篇有相关报告**，**611 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**87 篇已学习**，**11 篇有相关报告**，**610 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -43,7 +43,7 @@
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
 | [2026-12](#m202612) | 65 篇 | 1 篇 |
-| [2026-11](#m202611) | 285 篇 | 42 篇 |
+| [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -427,7 +427,7 @@
 
 
 <details>
-<summary><strong>OpenAI 研究与技术更新 · 52 篇 · 3 篇已学习</strong></summary>
+<summary><strong>OpenAI 研究与技术更新 · 52 篇 · 4 篇已学习</strong></summary>
 
 - **11-24** [用 Astra 与 Codex 在公开数据中寻找系外行星](https://openai.com/index/searching-for-distant-planets-with-astra "Searching for distant planets with Astra") · 未做
 
@@ -441,9 +441,9 @@
 
   OpenAI 与 Cisco 开源基于 eBPF 的防护运行时。运营者批准 shield 后可在补丁部署期间保护服务，原文给出受控攻击测试。
 
-- **11-22** [困惑度与智能：一种跨模型比较指标的提议](https://openai.com/index/perplexity-and-intelligence "Perplexity and Intelligence") · 未做
+- **11-22** [困惑度与智能：一种跨模型比较指标的提议](https://openai.com/index/perplexity-and-intelligence "Perplexity and Intelligence") · **已学习**
 
-  Jakub Pachocki 主张公开预训练困惑度，作为比较模型进展与讨论共同安全标准的依据；这是一项研究主张，不代表单一指标已覆盖全部能力。
+  Jakub Pachocki 主张公开预训练困惑度，作为比较模型进展与讨论共同安全标准的依据；这是一项研究主张，不代表单一指标已覆盖全部能力。 [阅读报告](../ai-learning/reports/knowledge_reports/拆书_困惑度与智能_20261210.md)
 
 - **11-20** [对抗恶意蒸馏：训练防护、检测与协同处置](https://openai.com/index/combatting-adversarial-distillation "Combatting adversarial distillation") · 未做
 
@@ -2970,10 +2970,12 @@
 
 ## 已有学习报告
 
-本页日期已核实的清单中，86 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
+本页日期已核实的清单中，87 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [困惑度与智能：预训练损失、能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/拆书_困惑度与智能_20261210.md) · 对应本页 1 篇原文，核读官方曲线与监测研究，附指标关系的可复算示例。
 
 - [MiniMax M4：算力约束下的智能前沿](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md) · 直接研究 M4 发布文与技术报告，也是阅读 Forge V2.0 专文的背景资料。
 

@@ -1,0 +1,99 @@
+{
+  "source_title": "Perplexity and Intelligence",
+  "source_url": "https://openai.com/index/perplexity-and-intelligence/#base-model-log-perplexity",
+  "retrieved_on": "2026-12-10",
+  "scope": "Selected fields from the public chart specification; provider-reported measurements, not reproduced evaluations.",
+  "month_note": "The month is a chart coordinate and is not a verified first publication date for every grouped model label.",
+  "predicted_window": {
+    "low": 0.68,
+    "high": 0.7,
+    "mid": 0.69,
+    "label": "?"
+  },
+  "points": [
+    {
+      "month": "2022-03",
+      "model": "GPT-3.5",
+      "value": 0.986,
+      "series": "Released models"
+    },
+    {
+      "month": "2023-03",
+      "model": "GPT-4",
+      "value": 0.913,
+      "series": "Released models"
+    },
+    {
+      "month": "2023-11",
+      "model": "GPT-4 Turbo",
+      "value": 0.909,
+      "series": "Released models"
+    },
+    {
+      "month": "2024-05",
+      "model": "GPT-4o / o1",
+      "value": 0.904,
+      "series": "Released models"
+    },
+    {
+      "month": "2025-02",
+      "model": "GPT-4.5",
+      "value": 0.876,
+      "series": "Released models"
+    },
+    {
+      "month": "2025-04",
+      "model": "GPT-4.1 / o3",
+      "value": 0.902,
+      "series": "Released models"
+    },
+    {
+      "month": "2025-08",
+      "model": "GPT-5 / 5.1",
+      "value": 0.893,
+      "series": "Released models"
+    },
+    {
+      "month": "2025-12",
+      "model": "GPT-5.2",
+      "value": 0.888,
+      "series": "Released models"
+    },
+    {
+      "month": "2026-02",
+      "model": "GPT-5.3-Codex / 5.4",
+      "value": 0.871,
+      "series": "Released models"
+    },
+    {
+      "month": "2026-04",
+      "model": "GPT-5.5",
+      "value": 0.848,
+      "series": "Released models"
+    },
+    {
+      "month": "2026-07",
+      "model": "GPT-5.6 Sol",
+      "value": 0.828,
+      "series": "Released models"
+    },
+    {
+      "month": "2026-09",
+      "model": "GPT-6 Astra",
+      "value": 0.783,
+      "series": "Released models"
+    },
+    {
+      "month": "2026-11",
+      "model": "GPT-6.2 Astra",
+      "value": 0.761,
+      "series": "Released models"
+    },
+    {
+      "month": "2026-11",
+      "model": "Internal model",
+      "value": 0.732,
+      "series": "Internal model"
+    }
+  ]
+}

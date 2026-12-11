@@ -8,6 +8,7 @@
 | 日期 | 报告 | 领域 |
 |------|------|------|
 | 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
+| 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | ai-learning |
 | 2026-12-10 | [AI 行业日报 · 2026-12-10](../web-surfing/reports/ai-news-daily-2026-12-10.md) | web-surfing |
 | 2026-12-09 | [AI 行业日报 · 2026-12-09](../web-surfing/reports/ai-news-daily-2026-12-09.md) | web-surfing |
 | 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | web-surfing |
@@ -31,12 +32,12 @@
 | 2026-12-02 | [Granite Docling V2：让文档结构进入生成目标，怎样读懂精度与速度](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [AI 行业日报 · 2026-12-02](../web-surfing/reports/ai-news-daily-2026-12-02.md) | web-surfing |
 | 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
-| 2026-12-01 | [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](../podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md) | podcast-learning |
 
-## 🤖 AI Learning（269 篇）
+## 🤖 AI Learning（270 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | `perplexity`, `cross-entropy`, `compression`, `scaling-laws`, `emergent-capabilities`, `research-acceleration` |
 | 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | `goal_mode`, `agent_harness`, `claude_code`, `codex`, `agent_evaluation`, `long_running_tasks` |
 | 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | `minimax-m4`, `moe`, `sparse-attention`, `rl-scaling`, `inference-systems`, `compute-efficiency` |
 | 2026-12-02 | [后 AI 时代最重要的问题：劳动、公共红利与人的价值](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%90%8EAI%E6%97%B6%E4%BB%A3%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E9%97%AE%E9%A2%98_20261202.md) | `AI政治经济学`, `劳动与资本`, `内容产业`, `公共红利`, `人的尊严` |
