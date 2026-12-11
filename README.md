@@ -18,11 +18,11 @@
 ## 最近更新
 
 <!-- AUTO-RECENT:START -->
+- 2026-12-11 · [AI 行业日报 · 2026-12-11](./web-surfing/reports/ai-news-daily-2026-12-11.md)
 - 2026-12-10 · [AI 行业日报 · 2026-12-10](./web-surfing/reports/ai-news-daily-2026-12-10.md)
 - 2026-12-09 · [AI 行业日报 · 2026-12-09](./web-surfing/reports/ai-news-daily-2026-12-09.md)
 - 2026-12-08 · [AI 行业日报 · 2026-12-08](./web-surfing/reports/ai-news-daily-2026-12-08.md)
 - 2026-12-07 · [AI 行业日报 · 2026-12-07](./web-surfing/reports/ai-news-daily-2026-12-07.md)
-- 2026-12-07 · [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](./ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -68,7 +68,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
 | 🎙️ [Podcast Learning](./podcast-learning/) | 163 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
-| 🏄 [Web Surfing](./web-surfing/) | 82 篇 | 0/0/0 |
+| 🏄 [Web Surfing](./web-surfing/) | 83 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->
 
 </details>

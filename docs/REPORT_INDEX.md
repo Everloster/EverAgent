@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
 | 2026-12-10 | [AI 行业日报 · 2026-12-10](../web-surfing/reports/ai-news-daily-2026-12-10.md) | web-surfing |
 | 2026-12-09 | [AI 行业日报 · 2026-12-09](../web-surfing/reports/ai-news-daily-2026-12-09.md) | web-surfing |
 | 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | web-surfing |
@@ -31,7 +32,6 @@
 | 2026-12-02 | [AI 行业日报 · 2026-12-02](../web-surfing/reports/ai-news-daily-2026-12-02.md) | web-surfing |
 | 2026-12-01 | [把浏览器工作流变成强化学习任务：可验证奖励、轨迹诊断与留出评测](../ai-learning/reports/knowledge_reports/%E6%B5%8F%E8%A7%88%E5%99%A8Agent%E5%90%8E%E8%AE%AD%E7%BB%83_%E5%8F%AF%E9%AA%8C%E8%AF%81%E5%A5%96%E5%8A%B1%E4%B8%8E%E7%95%99%E5%87%BA%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261201.md) | ai-learning |
 | 2026-12-01 | [把可爱的机器人做成产品：RoboMaster经验、角色设计与持续关系的验证](../podcast-learning/reports/2026-12-01_%E6%AD%A4%E8%AF%9D%E5%BD%93%E7%9C%9F_%E5%BC%A0%E4%BD%B3%E6%98%8A_%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81.md) | podcast-learning |
-| 2026-12-01 | [当AI能证明，人还要研究什么：邓煜的数学实践、验证责任与理解](../podcast-learning/reports/2026-12-01_%E5%BC%A0%E5%B0%8F%E7%8F%BA_159_AI%E6%95%B0%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E4%BB%B7%E5%80%BC.md) | podcast-learning |
 
 ## 🤖 AI Learning（269 篇）
 
@@ -731,10 +731,11 @@
 | 2026-03-17 | [AstrBotDevs/AstrBot](../github-trending-analyzer/reports/research_AstrBotDevs_AstrBot.md) | — |
 | 2026-03-17 | [666ghj/BettaFish 深度研究报告](../github-trending-analyzer/reports/research_666ghj_BettaFish.md) | — |
 
-## 🏄 Web Surfing（82 篇）
+## 🏄 Web Surfing（83 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | `ai_news`, `daily` |
 | 2026-12-10 | [AI 行业日报 · 2026-12-10](../web-surfing/reports/ai-news-daily-2026-12-10.md) | `ai_news`, `daily` |
 | 2026-12-09 | [AI 行业日报 · 2026-12-09](../web-surfing/reports/ai-news-daily-2026-12-09.md) | `ai_news`, `daily` |
 | 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | `ai_news`, `daily` |
