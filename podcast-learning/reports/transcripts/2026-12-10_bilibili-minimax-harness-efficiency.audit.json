@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.bilibili.com/video/BV1zvCEzVE6F/",
+  "source_ref": "sha256:1b080191c94b179b8a4f88eeda65a0c9ead8ab56db6cf6accc4b5bbe2ed3cdd2",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 28857,
+    "sha256": "1b080191c94b179b8a4f88eeda65a0c9ead8ab56db6cf6accc4b5bbe2ed3cdd2",
+    "lines": 54,
+    "segments": 54,
+    "duration_seconds": 1592,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}
