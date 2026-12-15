@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/AI-Can-Prove-It--Does-It-Understand-It---Jeremy-Avigad-e3tnc5i",
+  "source_ref": "sha256:a8afad06a58535b0978ba1ddce51be56076f464cd6cb9b96e3db66e4b4ad9aff",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 50603,
+    "sha256": "a8afad06a58535b0978ba1ddce51be56076f464cd6cb9b96e3db66e4b4ad9aff",
+    "lines": 10,
+    "segments": 10,
+    "duration_seconds": 2852,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}

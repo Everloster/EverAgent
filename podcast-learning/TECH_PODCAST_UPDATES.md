@@ -4,7 +4,7 @@
 
 **最近检查：2026-12-15（北京时间）** · **本轮查询：2026-12-05—2026-12-15**
 
-本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **22 期相关更新**：**10 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 13 期发表于最近一周（12 月 9—15 日）。当前 6 期已完成全期学习，16 期尚未完成。
+本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **22 期相关更新**：**10 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 13 期发表于最近一周（12 月 9—15 日）。当前 7 期已完成全期学习，15 期尚未完成。
 
 另补入用户指定的《开始连接》本期，来源取自精选节目页。
 
@@ -47,7 +47,7 @@
 | 2026-12-08 | Interconnects | [RSI 的人类因素](https://www.interconnects.ai/p/rsis-human-factors "RSI&#x27;s human factors") · [音频](https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228296838/c7e01e6328c9c02dedf0ad27b86e0cb7.mp3) · 短篇讨论递归自我改进中的人类因素，适合作为研究问题线索。 | 7分钟 | 未做 |
 | 2026-12-08 | Latent Space: The AI Engineer Podcast | [Multiply Labs：个性化细胞治疗与机器人](https://latent.space/p/multiply "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3) · 以一人一批的细胞治疗生产为主题，适合观察机器人自动化与生产经济性。 | 1小时31分 | 未做 |
 | 2026-12-07 | 屠龙之术 | [AI 模型发展的三个要素：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50 "AI模型“进化论”---孔雀、食物与天敌---40页PPT solo") · [音频](https://media.xyzcdn.net/6507bc165c88d2412626b401/nrv9S0ceXIeWIHeXS9HuB-pUR3Fq.m4a) · 用进化论比喻串起评测、RSI、成本与安全，是主题导航；PPT 入口需按官方说明获取。 | 34分钟 | 未做 |
-| 2026-12-07 | Machine Learning Street Talk | [Jeremy Avigad：AI 能证明，是否也理解](https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/AI-Can-Prove-It--Does-It-Understand-It---Jeremy-Avigad-e3tnc5i "AI Can Prove It. Does It Understand It? — Jeremy Avigad") · [音频](https://traffic.megaphone.fm/APO4687334330.mp3) · 将数学证明与理解区分开，适合跟进形式化推理、验证和认识论讨论。 | 48分钟 | 未做 |
+| 2026-12-07 | Machine Learning Street Talk | [Jeremy Avigad：AI 能证明，是否也理解](https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/AI-Can-Prove-It--Does-It-Understand-It---Jeremy-Avigad-e3tnc5i "AI Can Prove It. Does It Understand It? — Jeremy Avigad") · [音频](https://traffic.megaphone.fm/APO4687334330.mp3) · 将数学证明与理解区分开，适合跟进形式化推理、验证和认识论讨论。 | 48分钟 | [阅读报告](./reports/2026-12-07_mlst_avigad-proof-understanding.md) |
 
 <a id="other"></a>
 

@@ -23,6 +23,7 @@
 | 2026-12-15 | [Boltz 与 AI 制药：从预测分子到减少实验](../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | podcast-learning |
 | 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | podcast-learning |
 | 2026-12-15 | [ATOMesh：编码 Agent 的缓存容量与预填充／解码分离](../ai-learning/reports/knowledge_reports/ATOMesh_%E7%BC%93%E5%AD%98%E5%AE%B9%E9%87%8F%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%B9%B6%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
+| 2026-12-15 | [AI 能证明，是否也理解：Jeremy Avigad 谈验证、发现与人的判断](../podcast-learning/reports/2026-12-07_mlst_avigad-proof-understanding.md) | podcast-learning |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | ai-learning |
 | 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | ai-learning |
@@ -31,7 +32,6 @@
 | 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | web-surfing |
 | 2026-12-07 | [AI 行业日报 · 2026-12-07](../web-surfing/reports/ai-news-daily-2026-12-07.md) | web-surfing |
 | 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | ai-learning |
-| 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | web-surfing |
 
 ## 🤖 AI Learning（281 篇）
 
@@ -444,7 +444,7 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（169 篇）
+## 🎙️ Podcast Learning（170 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
@@ -454,6 +454,7 @@
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | `lovable`, `coding-agent`, `verification`, `sandbox`, `oj`, `product-quality` |
 | 2026-12-15 | [Boltz 与 AI 制药：从预测分子到减少实验](../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | `boltz`, `drug-discovery`, `binding-affinity`, `open-model`, `scientific-agent`, `compute` |
 | 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | `zero-trust`, `agent-permissions`, `observability`, `risk-management`, `human-in-the-loop` |
+| 2026-12-15 | [AI 能证明，是否也理解：Jeremy Avigad 谈验证、发现与人的判断](../podcast-learning/reports/2026-12-07_mlst_avigad-proof-understanding.md) | `formal-proof`, `lean`, `mathematical-understanding`, `symbolic-ai`, `proof-kernel`, `human-agency` |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | `ai-for-science`, `protein-design`, `scaling`, `wet-lab`, `pretraining` |
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | `fde`, `enterprise-agent`, `evaluation`, `context`, `deployment` |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | `ai-product`, `builder`, `incentives`, `retention` |
