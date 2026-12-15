@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**93 篇已学习**，**11 篇有相关报告**，**604 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**94 篇已学习**，**11 篇有相关报告**，**603 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 7 篇 |
+| [2026-12](#m202612) | 65 篇 | 8 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -213,13 +213,13 @@
 </details>
 
 <details>
-<summary><strong>Apple 机器学习研究 · 5 篇</strong></summary>
+<summary><strong>Apple 机器学习研究 · 5 篇 · 1 篇已学习</strong></summary>
 
 - **12-05** [Apple CoRe：让理解与生成共同塑造图像和文本表征](https://machinelearning.apple.com/research/core-contextual-representations "CoRe: Jointly Learning Contextual Representations for Understanding and Generation") · 未做
 
   研究团队从头训练共享的上下文表征，比较只做理解与同时学习生成时，各类读出任务获得了哪些信息。文中结果对应相同训练数据与架构下的对照。
 
-- **12-03** [FastFrames 如何缩短交互视频的逐帧生成延迟](https://machinelearning.apple.com/research/fastframes-video-generation "FastFrames: Video Generation at Interactive Latency") · 未做
+- **12 月（官方仅列月）** [FastFrames 如何缩短交互视频的逐帧生成延迟](https://machinelearning.apple.com/research/fastframes-video-generation "FastFrames: Video Generation at Interactive Latency") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/FastFrames_响应延迟与推理关键路径_深度解析_20261215.md)
 
   Apple 实测发现，VAE 解码和 KV 缓存更新占去原流程一半以上的端到端延迟，随后分别替换这两处。适合用来理解模型主体以外的耗时。
 
