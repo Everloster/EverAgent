@@ -18,6 +18,7 @@
 | 2026-12-15 | [TorchCodec 1.0：媒体流水线、自动调优与完整性](../ai-learning/reports/knowledge_reports/TorchCodec_%E5%AA%92%E4%BD%93%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [NVIDIA NIM 调优：吞吐收益、延迟约束与配置证据](../ai-learning/reports/knowledge_reports/NIM_%E8%BF%90%E8%A1%8C%E6%97%B6%E8%B0%83%E4%BC%98%E4%B8%8E%E5%90%9E%E5%90%90%E7%BA%A6%E6%9D%9F_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
+| 2026-12-15 | [Jev 与可编程智能：校准决策、类型边界和单位成本的真实含义](../podcast-learning/reports/2026-12-06_cognitive-revolution_jev-calibrated-decisions.md) | podcast-learning |
 | 2026-12-15 | [FastFrames：响应延迟、像素解码与 KV 修复](../ai-learning/reports/knowledge_reports/FastFrames_%E5%93%8D%E5%BA%94%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%8E%A8%E7%90%86%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Devin 的企业工程：模型能力、默认行为与交付结果之间](../podcast-learning/reports/2026-12-10_no-priors_scott-wu-devin-enterprise.md) | podcast-learning |
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
@@ -31,7 +32,6 @@
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | ai-learning |
 | 2026-12-10 | [AI 行业日报 · 2026-12-10](../web-surfing/reports/ai-news-daily-2026-12-10.md) | web-surfing |
 | 2026-12-09 | [AI 行业日报 · 2026-12-09](../web-surfing/reports/ai-news-daily-2026-12-09.md) | web-surfing |
-| 2026-12-08 | [AI 行业日报 · 2026-12-08](../web-surfing/reports/ai-news-daily-2026-12-08.md) | web-surfing |
 
 ## 🤖 AI Learning（281 篇）
 
@@ -444,7 +444,7 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（172 篇）
+## 🎙️ Podcast Learning（173 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
@@ -453,6 +453,7 @@
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | `ai-security`, `cyber-evaluation`, `agent-permissions`, `pqc`, `harness` |
 | 2026-12-15 | [Vivix 实时交互视频：反应延迟、低比特推理与内容机制](../podcast-learning/reports/2026-12-11_linkstart_vivix-interactive-video.md) | `interactive-video`, `vivix`, `streaming`, `ttfr`, `fp4`, `content-format` |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | `lovable`, `coding-agent`, `verification`, `sandbox`, `oj`, `product-quality` |
+| 2026-12-15 | [Jev 与可编程智能：校准决策、类型边界和单位成本的真实含义](../podcast-learning/reports/2026-12-06_cognitive-revolution_jev-calibrated-decisions.md) | `jev`, `system-one`, `rlcd`, `calibration`, `typed-decisions`, `software-composition` |
 | 2026-12-15 | [Devin 的企业工程：模型能力、默认行为与交付结果之间](../podcast-learning/reports/2026-12-10_no-priors_scott-wu-devin-enterprise.md) | `devin`, `coding-agent`, `model-routing`, `enterprise-deployment`, `cybersecurity`, `intelligence-saturation` |
 | 2026-12-15 | [Boltz 与 AI 制药：从预测分子到减少实验](../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | `boltz`, `drug-discovery`, `binding-affinity`, `open-model`, `scientific-agent`, `compute` |
 | 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | `zero-trust`, `agent-permissions`, `observability`, `risk-management`, `human-in-the-loop` |

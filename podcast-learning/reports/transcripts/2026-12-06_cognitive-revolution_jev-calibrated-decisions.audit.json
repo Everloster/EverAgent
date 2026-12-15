@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space",
+  "source_ref": "sha256:b8b6e45041821a350ec11428326ee30537f8d326c6baa1acbefe4c71465403c7",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 158862,
+    "sha256": "b8b6e45041821a350ec11428326ee30537f8d326c6baa1acbefe4c71465403c7",
+    "lines": 48,
+    "segments": 48,
+    "duration_seconds": 9339,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}

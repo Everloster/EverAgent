@@ -2,17 +2,17 @@
 
 按[任务说明](./ai-learning-20-goal.md)推进。用户启动目标时将交付节奏改为**每完成并验收一项就提交、推送**。四批只作为选题分组。
 
-更新于 2026-12-15（北京时间）。当前已验收 19/20，已推送 18/20；已验收播客 9/10，技术文章 10/10。
+更新于 2026-12-15（北京时间）。当前已验收 20/20，已推送 19/20；已验收播客 10/10，技术文章 10/10。
 
 | 任务 | 阶段 | 报告／证据 | 待处理事项 | 交付提交 |
 | --- | --- | --- | --- | --- |
 | P01 | 已推送 | [AI 安全报告](../../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | 全文与润色审查通过；保留字词对齐警告，联合声明与基准范围已核验；总索引已补齐 | 5fe19d2c（远端已核实） |
 | P02 | 已推送 | [Lovable 工程报告](../../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | 全文与润色已审查；RSS、OJ 数字和兼容边界核对，保留对齐警告 | e102b56a（远端已核实） |
-| P03 | 已验收 | [Devin企业工程报告](../../podcast-learning/reports/2026-12-10_no-priors_scott-wu-devin-enterprise.md) | 全期修复与润色、RSS和Citi一手披露已审查；原失败状态与数字边界保留，渲染、清单及索引完成；待提交推送 | 本项提交（推送待核实） |
+| P03 | 已推送 | [Devin企业工程报告](../../podcast-learning/reports/2026-12-10_no-priors_scott-wu-devin-enterprise.md) | 全期修复与润色、RSS和Citi一手披露已审查；原失败状态与数字边界保留，渲染、清单及索引完成；提交推送已核实 | d91c6279（远端已核实） |
 | P04 | 已推送 | [零信任报告](../../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | 全期与润色、重复和尾部审查完成；官方来源与 NIST 定义核对，渲染和索引通过 | 6b46eb67（远端已核实） |
 | P05 | 已推送 | [视频注意力报告](../../podcast-learning/reports/2026-12-09_twiml_hidden-attention-tax.md) | 全期与润色、正式元数据、手机版本及人类偏好三桶数字核对；渲染、清单与索引完成；提交推送已核实 | 113c720f（远端已核实） |
 | P06 | 已推送 | [Boltz 制药报告](../../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | 全文、润色、RSS 与模型输出核对；临床与预测边界、渲染与本地链接通过 | a444588f（远端已核实） |
-| P07 | 转写修复中 | 原任务保留；第 24 块具体重复区间已定位 | 修复片段与剩余音频运行；版本时长、全文与研究待核对 | — |
+| P07 | 已验收 | [Jev校准决策报告](../../podcast-learning/reports/2026-12-06_cognitive-revolution_jev-calibrated-decisions.md) | 全期修复与逐块润色审查、RSS与原语文档核对；保留74.538秒时长差、403/451补充来源及未实测边界；渲染、清单和索引完成；待提交推送 | 本项提交（推送待核实） |
 | P08 | 已推送 | [Personal Agent 报告](../../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | 全期原文与润色修改、两次访谈时点和披露数字核对；重复、首尾、渲染及清单已审查；总索引补齐 | 0db61041＋0b0b0a2e（远端已核实） |
 | P09 | 已推送 | [证明与理解报告](../../podcast-learning/reports/2026-12-07_mlst_avigad-proof-understanding.md) | 全文与润色、Lean 原始复盘、Gauss 与论文核对；日期与技术边界、渲染已审查；提交推送已核实 | 47c6320b（远端已核实） |
 | P10 | 已推送 | [Vivix 交互视频报告](../../podcast-learning/reports/2026-12-11_linkstart_vivix-interactive-video.md) | 全文与润色、官方技术说明、量化和单位核对；渲染与清单通过 | 0b8b27c6（远端已核实） |

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "podcast-worker-coverage-review",
+  "source_url": "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space",
+  "producer": "eacli transcription remote silent worker",
+  "client_version": "12.1.72",
+  "backend": "mlx-qwen3-asr",
+  "audio_playback": false,
+  "interactive_browser": false,
+  "media_sha256": "0507b40b6adbe86c905c691f6a2ea617423c35258c74cfdd327c390ea3959d6d",
+  "original_job_status": "failed",
+  "stitched_transcript_ref": "sha256:0ade12cda19227f9e984131f1fac00c8ad10a5e19529ee7b9f40cc72dfc23bc6",
+  "format_copy_ref": "sha256:b8b6e45041821a350ec11428326ee30537f8d326c6baa1acbefe4c71465403c7",
+  "polished_ref": "sha256:8e125972eb67277114648fc98725a092c8a54890055a1baa914b1304e4554c54",
+  "polished_bytes": 158075,
+  "coverage": {
+    "actual_media_duration_seconds": 9338.462063,
+    "initial_rss_duration_seconds": 9413,
+    "difference_reason": "unconfirmed; no inference of ads",
+    "full_input_interval": [
+      0,
+      9338.462
+    ],
+    "input_intervals": 48,
+    "intervals_contiguous": true,
+    "replacement_interval": [
+      7138.544,
+      7165.0521875
+    ],
+    "repair_input": [
+      7136.544,
+      7185
+    ],
+    "repair_clipping": "aligned word midpoint inside failed interval; other native eos intervals preserved",
+    "aligned_segments": 29365,
+    "zero_duration_segments": 1242,
+    "max_consecutive_identical_aligned_words": 5,
+    "last_aligned_word_end_seconds": 9338.322,
+    "native_segment_statuses": "needs_review; original failed aggregate preserved",
+    "verbatim_completeness": "unverified"
+  },
+  "review": {
+    "full_original_text_read": true,
+    "full_polished_text_reviewed": true,
+    "polished_review_method": "all 48 interval bodies compared to the fully read original; every naming and uncertainty correction context read (114 contexts); only precisely enumerated filler/stutter/paragraph transformations otherwise",
+    "head_tail_and_boundaries_read": true,
+    "boundary_findings": "repaired do-what-I-mean passage read with both surrounding original intervals; no extended repetition loop observed",
+    "tail_review": "song and complete host signoff covered; final 0.140 seconds not independently audio-reviewed",
+    "word_accuracy": "not independently established",
+    "source_identity": "same Cognitive Revolution repost, counted once"
+  }
+}
