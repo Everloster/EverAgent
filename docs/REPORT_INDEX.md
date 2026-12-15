@@ -13,6 +13,7 @@
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [TorchCodec 1.0：媒体流水线、自动调优与完整性](../ai-learning/reports/knowledge_reports/TorchCodec_%E5%AA%92%E4%BD%93%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
+| 2026-12-15 | [NVIDIA NIM 调优：吞吐收益、延迟约束与配置证据](../ai-learning/reports/knowledge_reports/NIM_%E8%BF%90%E8%A1%8C%E6%97%B6%E8%B0%83%E4%BC%98%E4%B8%8E%E5%90%9E%E5%90%90%E7%BA%A6%E6%9D%9F_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
 | 2026-12-15 | [FastFrames：响应延迟、像素解码与 KV 修复](../ai-learning/reports/knowledge_reports/FastFrames_%E5%93%8D%E5%BA%94%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%8E%A8%E7%90%86%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
@@ -31,9 +32,8 @@
 | 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | web-surfing |
 | 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | ai-learning |
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | web-surfing |
-| 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | web-surfing |
 
-## 🤖 AI Learning（280 篇）
+## 🤖 AI Learning（281 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
@@ -42,6 +42,7 @@
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `alignment`, `evaluation`, `eval-awareness`, `deployment-simulation`, `adversarial-auditing`, `monitoring` |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `semantic-router`, `decision-model`, `agent-harness`, `inference`, `cost-accounting`, `gateway` |
 | 2026-12-15 | [TorchCodec 1.0：媒体流水线、自动调优与完整性](../ai-learning/reports/knowledge_reports/TorchCodec_%E5%AA%92%E4%BD%93%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `torchcodec`, `media-pipeline`, `nvdec`, `decoding`, `auto-tuning`, `multimodal` |
+| 2026-12-15 | [NVIDIA NIM 调优：吞吐收益、延迟约束与配置证据](../ai-learning/reports/knowledge_reports/NIM_%E8%BF%90%E8%A1%8C%E6%97%B6%E8%B0%83%E4%BC%98%E4%B8%8E%E5%90%9E%E5%90%90%E7%BA%A6%E6%9D%9F_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `nim`, `inference-tuning`, `kv-cache`, `speculative-decoding`, `latency`, `benchmark` |
 | 2026-12-15 | [FastFrames：响应延迟、像素解码与 KV 修复](../ai-learning/reports/knowledge_reports/FastFrames_%E5%93%8D%E5%BA%94%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%8E%A8%E7%90%86%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `fastframes`, `video-diffusion`, `interactive-latency`, `kv-cache`, `vae`, `context-parallelism` |
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `chronos-3`, `time-series`, `forecast-steering`, `quantile`, `data-leakage` |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `cuga`, `harness-engineering`, `tool-selection`, `function-calling`, `vakra`, `grounding` |

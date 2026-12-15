@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**96 篇已学习**，**11 篇有相关报告**，**601 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**97 篇已学习**，**11 篇有相关报告**，**600 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 10 篇 |
+| [2026-12](#m202612) | 65 篇 | 11 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -300,9 +300,9 @@
 </details>
 
 <details>
-<summary><strong>NVIDIA 技术博客 · 11 篇</strong></summary>
+<summary><strong>NVIDIA 技术博客 · 11 篇 · 1 篇已学习</strong></summary>
 
-- **12-04** [NVIDIA NIM 调优：缓存、批量与推测解码怎样组合](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models") · 未做
+- **12-04** [NVIDIA NIM 调优：缓存、批量与推测解码怎样组合](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/NIM_运行时调优与吞吐约束_深度解析_20261215.md)
 
   官方文章在固定权重、精度、GPU 拓扑与上下文长度下调整推理配置，分别比较不同模型和硬件。标题中的两倍是部分配置结果，各组收益不同。
 
