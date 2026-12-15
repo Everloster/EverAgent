@@ -21,8 +21,8 @@
 - 2026-12-15 · [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](./ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
 - 2026-12-15 · [如何测量模型对齐：评测外推、监测盲区与对抗审计](./ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
 - 2026-12-15 · [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](./ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
+- 2026-12-15 · [Chronos-3：文本条件、概率聚合与预测证据](./ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
 - 2026-12-15 · [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](./ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
-- 2026-12-12 · [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](./ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -60,7 +60,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 <!-- AUTO-OVERVIEW:START -->
 | 项目 | 报告 | Wiki(概念/实体/综合) |
 |------|------|----------------------|
-| 🤖 [AI Learning](./ai-learning/) | 275 篇 | 54/30/1 |
+| 🤖 [AI Learning](./ai-learning/) | 276 篇 | 54/30/1 |
 | 💻 [CS Learning](./cs-learning/) | 33 篇 | 24/17/1 |
 | 📚 [Philosophy Learning](./philosophy-learning/) | 22 篇 | 20/14/1 |
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |

@@ -10,6 +10,7 @@
 | 2026-12-15 | [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](../ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
+| 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | ai-learning |
 | 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
@@ -31,15 +32,15 @@
 | 2026-12-02 | [从智驾界面到人形机器人：物理 AI 怎样跨过展示与部署之间的距离](../podcast-learning/reports/2026-11-30_%E5%A4%A7%E5%B0%8F%E9%A9%AC%E8%81%8A%E7%A7%91%E6%8A%80_V96_physical-ai.md) | podcast-learning |
 | 2026-12-02 | [五位 AI Native 创业者：开发成本下降后，产品为什么仍需要组织与判断](../podcast-learning/reports/2026-11-17_%E5%BC%80%E5%A7%8B%E8%BF%9E%E6%8E%A5_138_ai-native-opc.md) | podcast-learning |
 | 2026-12-02 | [Seed Audio 1.5：从生成整段声音到可编辑的音频生产](../ai-learning/reports/knowledge_reports/Seed_Audio_1_5_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
-| 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 
-## 🤖 AI Learning（275 篇）
+## 🤖 AI Learning（276 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-15 | [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](../ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `pretraining`, `perplexity`, `reinforcement-learning`, `capability-evaluation`, `frontier-governance`, `monitorability` |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `alignment`, `evaluation`, `eval-awareness`, `deployment-simulation`, `adversarial-auditing`, `monitoring` |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `semantic-router`, `decision-model`, `agent-harness`, `inference`, `cost-accounting`, `gateway` |
+| 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `chronos-3`, `time-series`, `forecast-steering`, `quantile`, `data-leakage` |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `cuga`, `harness-engineering`, `tool-selection`, `function-calling`, `vakra`, `grounding` |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | `minimax-code`, `agent-harness`, `token-efficiency`, `attention-efficiency`, `leverage-efficiency`, `tool-search` |
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | `perplexity`, `cross-entropy`, `compression`, `scaling-laws`, `emergent-capabilities`, `research-acceleration` |

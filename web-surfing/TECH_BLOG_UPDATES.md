@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**91 篇已学习**，**11 篇有相关报告**，**606 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**92 篇已学习**，**11 篇有相关报告**，**605 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 5 篇 |
+| [2026-12](#m202612) | 65 篇 | 6 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -349,9 +349,9 @@
 </details>
 
 <details>
-<summary><strong>Amazon Science · 2 篇</strong></summary>
+<summary><strong>Amazon Science · 2 篇 · 1 篇已学习</strong></summary>
 
-- **12-04** [Chronos-3：把节假日等文字信息加入时间序列预测](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language "Introducing Chronos-3: Steering forecasts with natural language") · 未做
+- **12-04** [Chronos-3：把节假日等文字信息加入时间序列预测](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language "Introducing Chronos-3: Steering forecasts with natural language") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Chronos3_文本条件与聚合预测_深度解析_20261215.md)
 
   Amazon 通过文本编码器把自然语言背景接入预测，并用节假日电力需求说明数字序列之外的信息如何起作用。文章同时介绍跨多个时间步的聚合预测。
 
