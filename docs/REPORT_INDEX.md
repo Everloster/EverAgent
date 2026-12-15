@@ -11,6 +11,7 @@
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | podcast-learning |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
+| 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | ai-learning |
@@ -31,7 +32,6 @@
 | 2026-12-02 | [后 AI 时代最重要的问题：劳动、公共红利与人的价值](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%90%8EAI%E6%97%B6%E4%BB%A3%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E9%97%AE%E9%A2%98_20261202.md) | ai-learning |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | podcast-learning |
 | 2026-12-02 | [从智驾界面到人形机器人：物理 AI 怎样跨过展示与部署之间的距离](../podcast-learning/reports/2026-11-30_%E5%A4%A7%E5%B0%8F%E9%A9%AC%E8%81%8A%E7%A7%91%E6%8A%80_V96_physical-ai.md) | podcast-learning |
-| 2026-12-02 | [五位 AI Native 创业者：开发成本下降后，产品为什么仍需要组织与判断](../podcast-learning/reports/2026-11-17_%E5%BC%80%E5%A7%8B%E8%BF%9E%E6%8E%A5_138_ai-native-opc.md) | podcast-learning |
 
 ## 🤖 AI Learning（276 篇）
 
@@ -439,11 +439,12 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（164 篇）
+## 🎙️ Podcast Learning（165 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | `ai-security`, `cyber-evaluation`, `agent-permissions`, `pqc`, `harness` |
+| 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | `lovable`, `coding-agent`, `verification`, `sandbox`, `oj`, `product-quality` |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | `ai-for-science`, `protein-design`, `scaling`, `wet-lab`, `pretraining` |
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | `fde`, `enterprise-agent`, `evaluation`, `context`, `deployment` |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | `ai-product`, `builder`, `incentives`, `retention` |

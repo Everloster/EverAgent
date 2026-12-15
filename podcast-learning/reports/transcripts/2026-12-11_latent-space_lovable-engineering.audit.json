@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://latent.space/p/lovable",
+  "source_ref": "sha256:5ef7c0b451604acf059839f10701c65b6496063778c3f8312cd7a4dd31d1170d",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 39373,
+    "sha256": "5ef7c0b451604acf059839f10701c65b6496063778c3f8312cd7a4dd31d1170d",
+    "lines": 8,
+    "segments": 8,
+    "duration_seconds": 2185,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}

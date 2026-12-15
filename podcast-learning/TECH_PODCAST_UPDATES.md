@@ -4,7 +4,7 @@
 
 **最近检查：2026-12-15（北京时间）** · **本轮查询：2026-12-05—2026-12-15**
 
-本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **21 期相关更新**：**9 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 12 期发表于最近一周（12 月 9—15 日）。当前 1 期已完成全期学习，20 期尚未完成。
+本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **21 期相关更新**：**9 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 12 期发表于最近一周（12 月 9—15 日）。当前 2 期已完成全期学习，19 期尚未完成。
 
 本轮检查[技术渠道清单](./sources/ai-tech-podcasts.json)中的 **24 个启用渠道**，23 个取得可用资料，Microsoft Research Podcast 获取失败。完整清单保留已学习条目；对话中推荐时可以略去已学习单集。分组先由[技术播客雷达](./skills/ai-tech-podcast-radar/SKILL.md)筛选，再按官方说明校准；它表示下一步适合怎样读，不是技术质量排名。
 
@@ -19,7 +19,7 @@
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
 | 2026-12-14 | 十字路口 Crossing | [戴嘉润：AI 攻防、安全评测与创业](https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960 "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nvRE9nH0B9IaTwAucdRnZS0cwGro.m4a) · 官方说明列出攻击、防守、Agent Security Bench 与商业化，便于按章节深挖评测口径。 | 1小时4分 | [阅读报告](./reports/2026-12-14_crossing_dai-jiarun-ai-security.md) |
-| 2026-12-11 | Latent Space: The AI Engineer Podcast | [Lovable：编程 Agent 的工程与结果质量](https://latent.space/p/lovable "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3) · 官方简介提出多个编程 Agent 都能编译时如何选答案的问题，适合研究结果质量与产品工程。 | 36分钟 | 未做 |
+| 2026-12-11 | Latent Space: The AI Engineer Podcast | [Lovable：编程 Agent 的工程与结果质量](https://latent.space/p/lovable "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3) · 官方简介提出多个编程 Agent 都能编译时如何选答案的问题，适合研究结果质量与产品工程。 | 36分钟 | [阅读报告](./reports/2026-12-11_latent-space_lovable-engineering.md) |
 | 2026-12-10 | No Priors | [Scott Wu：Devin、模型选择与企业 AI 工程](https://podcasts.apple.com/us/podcast/how-devin-hit-%241-3b-in-2-years-cognition-ceo-scott/id1668002688?i=1000806758495 "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI") · [音频](https://traffic.megaphone.fm/PDP6562642866.mp3) · 对照模型选择、默认行为与能力差异，继续追问企业部署和安全边界。 | 49分钟 | 未做 |
 | 2026-12-10 | Practical AI | [更安全的 AI Agent：零信任与风险管理](https://share.transistor.fm/s/0c5ed172 "Building Safer AI Agents: Zero Trust &amp; Risk Management") · [音频](https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3) · 以零信任和风险管理为切口，适合继续研究 Agent 的授权与运行边界。 | 46分钟 | 未做 |
 | 2026-12-09 | The TWIML AI Podcast | [Mohsen Ghafoorian：视频生成中的注意力成本](https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788") · [音频](https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3) · 围绕视频生成的注意力成本展开长访谈，适合继续核对生成模型的效率与质量取舍。 | 1小时4分 | 未做 |

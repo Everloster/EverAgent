@@ -22,7 +22,7 @@
 - 2026-12-15 · [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](./podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md)
 - 2026-12-15 · [如何测量模型对齐：评测外推、监测盲区与对抗审计](./ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
 - 2026-12-15 · [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](./ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
-- 2026-12-15 · [Chronos-3：文本条件、概率聚合与预测证据](./ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
+- 2026-12-15 · [Lovable：从代码验证到产品价值的工程闭环](./podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -66,7 +66,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
 | 🧬 [Biology Learning](./biology-learning/) | 18 篇 | 14/9/0 |
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
-| 🎙️ [Podcast Learning](./podcast-learning/) | 164 篇 | 60/61/0 |
+| 🎙️ [Podcast Learning](./podcast-learning/) | 165 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
 | 🏄 [Web Surfing](./web-surfing/) | 83 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->
