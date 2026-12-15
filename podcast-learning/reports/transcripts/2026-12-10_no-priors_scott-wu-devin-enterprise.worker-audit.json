@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "kind": "podcast-worker-coverage-review",
+  "source_url": "https://podcasts.apple.com/us/podcast/how-devin-hit-%241-3b-in-2-years-cognition-ceo-scott/id1668002688?i=1000806758495",
+  "producer": "eacli transcription remote silent worker",
+  "client_version": "12.1.72",
+  "backend": "mlx-qwen3-asr",
+  "audio_playback": false,
+  "interactive_browser": false,
+  "media_bytes": 58293597,
+  "media_sha256": "fafa5bd1a3d0846b5f30f3ae6db9f2d1b20c140e85f5a664bd813959e07818fc",
+  "original_job_status": "failed",
+  "unsuccessful_intermediate_repair_status": "failed",
+  "stitched_transcript_ref": "sha256:3cff346e29a6f1c262e410b2c348eff6b1608bd12863a0806c0688cb6e25ee9c",
+  "format_copy_ref": "sha256:618d6881f749bc77902a7617254a953fb93bc5cd2836d40f5cd2f95431a10f5b",
+  "polished_ref": "sha256:edb9fed58d33756eaf586dc7f6e3db3b596744b8035e780f49ee3e364ac50c49",
+  "polished_bytes": 56623,
+  "coverage": {
+    "actual_media_duration_seconds": 2911.817156,
+    "full_input_interval": [
+      0,
+      2911.817
+    ],
+    "input_intervals": 25,
+    "intervals_contiguous": true,
+    "replacement_interval": [
+      310.55475,
+      331.524
+    ],
+    "repair_inputs": [
+      [
+        308.55475,
+        323
+      ],
+      [
+        322,
+        360
+      ]
+    ],
+    "repair_clipping": "aligned word midpoint inside failed interval; other native eos intervals preserved",
+    "aligned_segments": 10827,
+    "zero_duration_segments": 518,
+    "max_consecutive_identical_aligned_words": 5,
+    "last_aligned_word_end_seconds": 2908.897,
+    "native_segment_statuses": "needs_review; original failed aggregate preserved",
+    "verbatim_completeness": "unverified"
+  },
+  "review": {
+    "full_text_read": true,
+    "full_polished_text_read": true,
+    "head_tail_and_boundaries_read": true,
+    "boundary_findings": "short oral restarts at 310.55475/331.524; no long repetition loop observed",
+    "final_polish_review": "all original intervals read; full sentence polish read; last revision checked to add only uncertainty markers",
+    "word_accuracy": "not independently established",
+    "tail_review": "conclusion present; final acoustic tail not independently audio-reviewed",
+    "source_identity": "official RSS matched original single episode; no replacement of topic"
+  }
+}

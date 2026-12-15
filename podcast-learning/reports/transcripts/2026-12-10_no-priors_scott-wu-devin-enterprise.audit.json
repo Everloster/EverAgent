@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://podcasts.apple.com/us/podcast/how-devin-hit-%241-3b-in-2-years-cognition-ceo-scott/id1668002688?i=1000806758495",
+  "source_ref": "sha256:618d6881f749bc77902a7617254a953fb93bc5cd2836d40f5cd2f95431a10f5b",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 58140,
+    "sha256": "618d6881f749bc77902a7617254a953fb93bc5cd2836d40f5cd2f95431a10f5b",
+    "lines": 25,
+    "segments": 25,
+    "duration_seconds": 2912,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}
