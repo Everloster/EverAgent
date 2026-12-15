@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "podcast-worker-coverage-review",
+  "source_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+  "producer": "eacli transcription remote silent worker",
+  "client_version": "12.1.72",
+  "backend": "mlx-qwen3-asr",
+  "audio_playback": false,
+  "interactive_browser": false,
+  "media_sha256": "6f1a4e5b393cda7ad4f89eb85b79707a5182089717547db3aed14e5995d5ab4d",
+  "original_transcript_ref": "sha256:47211f22b3589269a90d803c08c1531ff88047a5ae293574ad177782eb444591",
+  "format_copy_ref": "sha256:0f7fb4864a2ad95a949b94705e80014c92865d2cdac57bdda031f4681e048fd5",
+  "polished_ref": "sha256:dc36a001c119f94043e835452054b7a2405d2ae64eb16e88c13e3ffa0b871bac",
+  "polished_bytes": 60204,
+  "quality": {
+    "audio_duration_seconds": 3815.262,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 13,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 3805.908,
+    "max_consecutive_identical": 3,
+    "max_gap_seconds": 2.295,
+    "max_overlap_seconds": 0,
+    "overlapping_segments": 0,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 9.354,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "zero-duration-segments-review-required"
+    ],
+    "zero_duration_segments": 332
+  },
+  "review": {
+    "full_text_read": true,
+    "full_polished_text_read": true,
+    "final_polish_review": "all 13 blocks checked against the fully read name-calibrated polish; only immediate function-word stutters, you-know filler and sentence paragraphs changed",
+    "head_tail_and_boundaries_read": true,
+    "repetition_review": "max3 short identical aligned words; no long loop observed in full text",
+    "tail_review": "farewell present; last 9.354 seconds not independently audio-reviewed",
+    "word_accuracy": "not independently established",
+    "service_status_preserved": "needs_review"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+  "source_ref": "sha256:0f7fb4864a2ad95a949b94705e80014c92865d2cdac57bdda031f4681e048fd5",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 59950,
+    "sha256": "0f7fb4864a2ad95a949b94705e80014c92865d2cdac57bdda031f4681e048fd5",
+    "lines": 13,
+    "segments": 13,
+    "duration_seconds": 3816,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}
