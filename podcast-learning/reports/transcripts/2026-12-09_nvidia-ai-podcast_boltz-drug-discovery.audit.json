@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://podcasts.apple.com/us/podcast/why-most-drug-candidates-fail-and-how-ai-can-help/id1186480811?i=1000806547870",
+  "source_ref": "sha256:93d679d24630ef43a8b21a0d44593a5cc3f19af270ea2938a7a6a6fab5cae1dd",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 25635,
+    "sha256": "93d679d24630ef43a8b21a0d44593a5cc3f19af270ea2938a7a6a6fab5cae1dd",
+    "lines": 5,
+    "segments": 5,
+    "duration_seconds": 1487,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 0,
+    "tail_gap_seconds": 0
+  }
+}
