@@ -13,6 +13,7 @@
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | podcast-learning |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
+| 2026-12-15 | [Vivix 实时交互视频：反应延迟、低比特推理与内容机制](../podcast-learning/reports/2026-12-11_linkstart_vivix-interactive-video.md) | podcast-learning |
 | 2026-12-15 | [TorchCodec 1.0：媒体流水线、自动调优与完整性](../ai-learning/reports/knowledge_reports/TorchCodec_%E5%AA%92%E4%BD%93%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [NVIDIA NIM 调优：吞吐收益、延迟约束与配置证据](../ai-learning/reports/knowledge_reports/NIM_%E8%BF%90%E8%A1%8C%E6%97%B6%E8%B0%83%E4%BC%98%E4%B8%8E%E5%90%9E%E5%90%90%E7%BA%A6%E6%9D%9F_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
@@ -31,7 +32,6 @@
 | 2026-12-07 | [AI 行业日报 · 2026-12-07](../web-surfing/reports/ai-news-daily-2026-12-07.md) | web-surfing |
 | 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | ai-learning |
 | 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | web-surfing |
-| 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | web-surfing |
 
 ## 🤖 AI Learning（281 篇）
 
@@ -444,12 +444,13 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（168 篇）
+## 🎙️ Podcast Learning（169 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-15 | [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | `personal-agent`, `operating-system`, `personalization`, `proactive`, `agent-network`, `product-engineering` |
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | `ai-security`, `cyber-evaluation`, `agent-permissions`, `pqc`, `harness` |
+| 2026-12-15 | [Vivix 实时交互视频：反应延迟、低比特推理与内容机制](../podcast-learning/reports/2026-12-11_linkstart_vivix-interactive-video.md) | `interactive-video`, `vivix`, `streaming`, `ttfr`, `fp4`, `content-format` |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | `lovable`, `coding-agent`, `verification`, `sandbox`, `oj`, `product-quality` |
 | 2026-12-15 | [Boltz 与 AI 制药：从预测分子到减少实验](../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | `boltz`, `drug-discovery`, `binding-affinity`, `open-model`, `scientific-agent`, `compute` |
 | 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | `zero-trust`, `agent-permissions`, `observability`, `risk-management`, `human-in-the-loop` |

@@ -30,7 +30,7 @@
 
 **本次新增 37 期**，发表于 12 月 8—15 日。包括 AI 安全攻防、Personal Agent、实时视频交互、即梦 AI 与硬件复盘，也有城市商业、投资、品牌出海、历史文化和健康话题。
 
-本页收录 **548 条单集发布记录**：**116 条已有专题报告**，**1 条仅有相关报告**，**431 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **548 条单集发布记录**：**117 条已有专题报告**，**1 条仅有相关报告**，**430 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -38,11 +38,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 181 条 | 95 条 |
+| [AI / 科技](#tech) | 181 条 | 96 条 |
 | [商业 / 投资 / 职场](#business) | 195 条 | 15 条 |
 | [泛文化 / 生活 / 健康](#life) | 172 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 116 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 117 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术播客速看表](./TECH_PODCAST_UPDATES.md)、[顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -50,7 +50,7 @@
 
 ## 最近一周
 
-2026-12-09—2026-12-15，共 31 条，其中 2 条已有专题报告。
+2026-12-09—2026-12-15，共 31 条，其中 3 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -75,7 +75,7 @@
 | 2026-12-11 | 温柔一刀 | [153｜中国品牌出海：营销与经营安全感](https://www.xiaoyuzhoufm.com/episode/6b1ab3f51cf81347ed8bea85 "中国品牌出海，卖得越好越没底？安全感到底从哪来？&#124; Vol.153 和蓝标聊聊出海营销新解法") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/np12cVD2uE5c2LMdkUH7U-on7DhW.m4a) | 56分钟 | 未做 |
 | 2026-12-11 | 忽左忽右 | [523｜刘歆益：青铜时代崩溃与地中海历史](https://www.xiaoyuzhoufm.com/episode/6b1bb70e1cf81347ed8d0d36 "523 考古学家刘歆益谈青铜时代大崩溃与「第一地中海」的覆亡") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nsv1g_VLR1ZXfax2ijtFM31DQJrl.m4a) | 1小时5分 | 未做 |
 | 2026-12-11 | 张小珺Jùn｜商业访谈录 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | [阅读报告](./reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) |
-| 2026-12-11 | 开始连接 LinkStart | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | 未做 |
+| 2026-12-11 | 开始连接 LinkStart | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | [阅读报告](./reports/2026-12-11_linkstart_vivix-interactive-video.md) |
 | 2026-12-11 | 声动早咖啡 | [咖啡豆｜麻辣烫为什么在日本受到欢迎](https://www.xiaoyuzhoufm.com/episode/6b1aba6c1cf81347ed8bf5f2 "咖啡豆｜「杨国福们」在东京大阪排起长队，麻辣烫为什么在日本火了起来？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/npXUV9JlHB5aAwXKlD7mO4WALQ0_.m4a) | 16分钟 | 未做 |
 | 2026-12-11 | 商业就是这样 | [特番｜豆包上车：汽车里的 AI 应用](https://www.ximalaya.com/sound/1040067961 "特番｜把豆包放进车里，拢共分几步？") | 50分钟 | 未做 |
 | 2026-12-11 | 全嘻嘻 | [视频｜桌面整理与工作效率](https://www.xiaoyuzhoufm.com/episode/6b1bd0431cf81347ed8d385e "【视频】价值5000元的「桌面整理术」，工作效率提升50%") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/noqBk0rXpzqb4Ar3Qlrx6eUao4UO.m4a) | 17分钟 | 未做 |
@@ -199,14 +199,14 @@
 <a id="show-linkstart"></a>
 
 <details>
-<summary><strong>开始连接 LinkStart · 14 条 · 6 条有报告</strong></summary>
+<summary><strong>开始连接 LinkStart · 14 条 · 7 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/q9a6lueucj6a) · [更早单集索引](./wiki/show-indexes/linkstart.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
 | 2026-12-14 | [142｜刘靖康、Tim：AI 影像与日常记录](https://www.xiaoyuzhoufm.com/episode/6b1bcb848b841ef58e5ff307 "Vol.142｜刘靖康对话 Tim：AI 影像时代，我们如何留住正在消失的日常？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nhZaZXq7JhsPiaJCwBTbuwRB72sB.m4a) | 51分钟 | 未做 |
-| 2026-12-11 | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | 未做 |
+| 2026-12-11 | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | [阅读报告](./reports/2026-12-11_linkstart_vivix-interactive-video.md) |
 | 2026-12-06 | [140｜张宏江、苏煜：更强模型之后，AI 如何持续学习](https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76 "Vol.140｜张宏江苏煜硅谷对谈：AI 有了更强的模型，还需要持续学习吗？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/ntV8sWbTd37_f41nHw4M3jxL4_bq.m4a) | 37分钟 | 未做 |
 | 2026-12-03 | [139｜小团队做机器人：NVIDIA 工具链、开源硬件与深圳供应链](https://www.xiaoyuzhoufm.com/episode/6b0fde1e8b841ef58e50ea20 "Vol.139｜从 NVIDIA 工具链到开源硬件再到深圳供应链：小团队怎么做机器人？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nqfQpAGc3a_wqZpMsVzU_WAdBmDA.m4a) | 1小时7分 | 未做 |
 | 2026-11-17 | [Vol.138｜五位 AI Native 创业者：一人公司的实践与边界](https://www.xiaoyuzhoufm.com/episode/6afb9f76fe62f8f52c4c4399 "Vol.138｜对话 5 位 AI Native 创业者：创业复兴，一人公司能走多远？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/63ff0da51b1faf8a0b70b337/6afb9f76fe62f8f52c4c4399/media.xyzcdn.net/63ff0da51b1faf8a0b70b337/lhF-oh45cuEcFwnESn5isvCLPgLh.m4a) | 1小时1分 | [阅读报告](./reports/2026-11-17_开始连接_138_ai-native-opc.md) |
