@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**87 篇已学习**，**11 篇有相关报告**，**610 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**88 篇已学习**，**11 篇有相关报告**，**609 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 1 篇 |
+| [2026-12](#m202612) | 65 篇 | 2 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -140,9 +140,9 @@
 </details>
 
 <details>
-<summary><strong>OpenAI 研究与技术更新 · 3 篇</strong></summary>
+<summary><strong>OpenAI 研究与技术更新 · 3 篇 · 1 篇已学习</strong></summary>
 
-- **12-03** [OpenAI 如何衡量模型对齐：评测、监测与对抗审计](https://openai.com/index/how-we-measure-alignment "How we measure alignment") · 未做
+- **12-03** [OpenAI 如何衡量模型对齐：评测、监测与对抗审计](https://openai.com/index/how-we-measure-alignment "How we measure alignment") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/模型对齐测量_评测外推与审计边界_深度解析_20261215.md)
 
   静态题集测已知场景，训练与部署监测观察行为变化，对抗审计主动寻找遗漏。文章用三类证据各自看不到什么，解释为什么要结合使用。
 
@@ -2973,7 +2973,7 @@
 本页日期已核实的清单中，87 篇原文已有完成报告。有些报告研究一个系列或比较多篇原文，因此两者数量不同。
 
 <details>
-<summary><strong>展开报告速查</strong></summary>
+<summary><strong>展开报告速查 · 0 篇</strong></summary>
 
 - [困惑度与智能：预训练损失、能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/拆书_困惑度与智能_20261210.md) · 对应本页 1 篇原文，核读官方曲线与监测研究，附指标关系的可复算示例。
 
@@ -3117,7 +3117,7 @@
 这些条目已取得正文，但尚未核实完整发布时间，可能含更早的文章。先保留阅读入口，不把搜索显示的日期当成发布日，也不计入逐日收录数量。
 
 <details>
-<summary><strong>Ai2：待补日期的研究文章</strong></summary>
+<summary><strong>Ai2：待补日期的研究文章 · 0 篇</strong></summary>
 
 - [Olmo-core 3：开放的规模化训练基础设施](https://allenai.org/blog/olmocore3) · 未做。介绍 MoE 训练系统与框架更新。
 - [BenchMIRT：基准究竟测量了什么](https://allenai.org/blog/benchmirt) · 未做。分析单道题目如何影响模型能力评估。
@@ -3128,7 +3128,7 @@
 </details>
 
 <details>
-<summary><strong>Z.ai 与 Anthropic：待补日期的文章</strong></summary>
+<summary><strong>Z.ai 与 Anthropic：待补日期的文章 · 0 篇</strong></summary>
 
 - [GLM-Legal：专业法律 Agent](https://z.ai/blog/glm-legal) · 未做。介绍面向法律专业工作的模型与 Agent 能力。
 - [GLM 如何构建自己的推理基础设施](https://z.ai/blog/glm-built-its-inference-infrastructure) · 未做。关注模型参与基础设施开发与自我改进的实践。
