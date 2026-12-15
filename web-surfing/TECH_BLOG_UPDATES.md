@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**90 篇已学习**，**11 篇有相关报告**，**607 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**91 篇已学习**，**11 篇有相关报告**，**606 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 4 篇 |
+| [2026-12](#m202612) | 65 篇 | 5 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -94,7 +94,7 @@
 </details>
 
 <details>
-<summary><strong>Hugging Face 与机构作者 · 7 篇</strong></summary>
+<summary><strong>Hugging Face 与机构作者 · 7 篇 · 1 篇已学习</strong></summary>
 
 - **12-04** [Hugging Face 的 Qwen4 指南：混合架构、端侧推理与微调](https://huggingface.co/blog/qwen4 "Welcome Qwen 4: Cutting-edge intelligence on-device") · 未做
 
@@ -120,7 +120,7 @@
 
   300 段英文职场录音中标了 1,482 个关键值。两个系统的词错率都接近 10%，关键值匹配率却相差约 8.5 个百分点，直接影响下游能否使用转写。
 
-- **12-01** [IBM CUGA：固定同一个模型，工具配置能改变多少](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra "Harness Engineering Through Configuration: What VAKRA Taught CUGA") · 未做
+- **12-01** [IBM CUGA：固定同一个模型，工具配置能改变多少](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra "Harness Engineering Through Configuration: What VAKRA Taught CUGA") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/CUGA_工具配置与逐步执行_深度解析_20261215.md)
 
   IBM 在 VAKRA 评测中逐项调整工具选择、多步执行和回答格式，并和使用同一底座的 ReAct Agent 比较。文中列出哪些改动能抽成通用配置。
 
