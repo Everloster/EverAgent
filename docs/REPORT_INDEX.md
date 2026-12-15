@@ -17,6 +17,7 @@
 | 2026-12-15 | [FastFrames：响应延迟、像素解码与 KV 修复](../ai-learning/reports/knowledge_reports/FastFrames_%E5%93%8D%E5%BA%94%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%8E%A8%E7%90%86%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
+| 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | podcast-learning |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | ai-learning |
 | 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | ai-learning |
@@ -31,7 +32,6 @@
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | web-surfing |
 | 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | web-surfing |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | podcast-learning |
-| 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | podcast-learning |
 
 ## 🤖 AI Learning（279 篇）
 
@@ -442,12 +442,13 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（165 篇）
+## 🎙️ Podcast Learning（166 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | `ai-security`, `cyber-evaluation`, `agent-permissions`, `pqc`, `harness` |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | `lovable`, `coding-agent`, `verification`, `sandbox`, `oj`, `product-quality` |
+| 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | `zero-trust`, `agent-permissions`, `observability`, `risk-management`, `human-in-the-loop` |
 | 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | `ai-for-science`, `protein-design`, `scaling`, `wet-lab`, `pretraining` |
 | 2026-12-02 | [王书元谈 FDE：怎样把企业 AI 样板间变成可持续的能力](../podcast-learning/reports/2026-11-18_%E7%A1%85%E5%9F%BA%E7%AB%8B%E5%9C%BA_36_fde.md) | `fde`, `enterprise-agent`, `evaluation`, `context`, `deployment` |
 | 2026-12-02 | [公开做 AI 产品，怎样避免把关注度误当成产品进展](../podcast-learning/reports/2026-11-29_%E8%AF%BE%E4%BB%A3%E8%A1%A8%E7%AB%8B%E6%AD%A3_235_build-in-public.md) | `ai-product`, `builder`, `incentives`, `retention` |
