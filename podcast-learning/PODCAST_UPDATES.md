@@ -30,7 +30,7 @@
 
 **本次新增 37 期**，发表于 12 月 8—15 日。包括 AI 安全攻防、Personal Agent、实时视频交互、即梦 AI 与硬件复盘，也有城市商业、投资、品牌出海、历史文化和健康话题。
 
-本页收录 **548 条单集发布记录**：**115 条已有专题报告**，**1 条仅有相关报告**，**432 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **548 条单集发布记录**：**116 条已有专题报告**，**1 条仅有相关报告**，**431 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -38,11 +38,11 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 181 条 | 94 条 |
+| [AI / 科技](#tech) | 181 条 | 95 条 |
 | [商业 / 投资 / 职场](#business) | 195 条 | 15 条 |
 | [泛文化 / 生活 / 健康](#life) | 172 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 115 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 116 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
 也可以看 [顶尖技术播客速看表](./TECH_PODCAST_UPDATES.md)、[顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
@@ -50,7 +50,7 @@
 
 ## 最近一周
 
-2026-12-09—2026-12-15，共 31 条，其中 1 条已有专题报告。
+2026-12-09—2026-12-15，共 31 条，其中 2 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
@@ -74,7 +74,7 @@
 | 2026-12-11 | 知行小酒馆 | [E262｜全职投资：离开工作后，钱生钱可行吗](https://www.xiaoyuzhoufm.com/episode/6b1a482a8b841ef58e5df0c1 "E262 不想上班了，想全职在家研究钱生钱，可行吗？") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/npAKHgqy6uM0ujQjWLTFcc0zSglR.m4a) | 1小时8分 | 未做 |
 | 2026-12-11 | 温柔一刀 | [153｜中国品牌出海：营销与经营安全感](https://www.xiaoyuzhoufm.com/episode/6b1ab3f51cf81347ed8bea85 "中国品牌出海，卖得越好越没底？安全感到底从哪来？&#124; Vol.153 和蓝标聊聊出海营销新解法") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/np12cVD2uE5c2LMdkUH7U-on7DhW.m4a) | 56分钟 | 未做 |
 | 2026-12-11 | 忽左忽右 | [523｜刘歆益：青铜时代崩溃与地中海历史](https://www.xiaoyuzhoufm.com/episode/6b1bb70e1cf81347ed8d0d36 "523 考古学家刘歆益谈青铜时代大崩溃与「第一地中海」的覆亡") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nsv1g_VLR1ZXfax2ijtFM31DQJrl.m4a) | 1小时5分 | 未做 |
-| 2026-12-11 | 张小珺Jùn｜商业访谈录 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | 未做 |
+| 2026-12-11 | 张小珺Jùn｜商业访谈录 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | [阅读报告](./reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) |
 | 2026-12-11 | 开始连接 LinkStart | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | 未做 |
 | 2026-12-11 | 声动早咖啡 | [咖啡豆｜麻辣烫为什么在日本受到欢迎](https://www.xiaoyuzhoufm.com/episode/6b1aba6c1cf81347ed8bf5f2 "咖啡豆｜「杨国福们」在东京大阪排起长队，麻辣烫为什么在日本火了起来？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/npXUV9JlHB5aAwXKlD7mO4WALQ0_.m4a) | 16分钟 | 未做 |
 | 2026-12-11 | 商业就是这样 | [特番｜豆包上车：汽车里的 AI 应用](https://www.ximalaya.com/sound/1040067961 "特番｜把豆包放进车里，拢共分几步？") | 50分钟 | 未做 |
@@ -98,13 +98,13 @@
 <a id="show-zhangxiaojun"></a>
 
 <details>
-<summary><strong>张小珺Jùn｜商业访谈录 · 8 条 · 5 条有报告</strong></summary>
+<summary><strong>张小珺Jùn｜商业访谈录 · 8 条 · 6 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/dk4yh3pkpjp3) · [更早单集索引](./wiki/show-indexes/zhangxiaojun.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-12-11 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | 未做 |
+| 2026-12-11 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | [阅读报告](./reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) |
 | 2026-11-30 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | [阅读报告](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md) |
 | 2026-11-25 | [158｜沈驿康：xAI、RSI、持续学习与硅谷创业](https://www.xiaoyuzhoufm.com/episode/6b05746801b0ab432eddab62 "158.【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/lo59f0zXlNXrDkwHxIAtSKKZ8KF0.m4a) | 3小时23分 | [阅读报告](./reports/2026-11-25_zhangxiaojun_158-rsi-pretraining.md) |
 | 2026-11-18 | [157｜蔡伟：Personal Agent 的需求、入口与产品竞争](https://www.xiaoyuzhoufm.com/episode/6afd12c6a4a79edf137afd61 "157. 复盘Personal Agent集体诞生背后：和蔡伟聊AI产品史、需求真伪、入口与未来想象") · [音频](https://dts-api.xiaoyuzhoufm.com/track/626b46ea9cbbf0451cf5a962/6afd12c6a4a79edf137afd61/media.xyzcdn.net/626b46ea9cbbf0451cf5a962/ltU-y2wl0s2fvaEJBluGHouM2hO0.m4a) | 2小时44分 | 未做 |

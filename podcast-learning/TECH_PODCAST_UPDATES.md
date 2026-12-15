@@ -4,7 +4,7 @@
 
 **最近检查：2026-12-15（北京时间）** · **本轮查询：2026-12-05—2026-12-15**
 
-本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **21 期相关更新**：**9 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 12 期发表于最近一周（12 月 9—15 日）。当前 4 期已完成全期学习，17 期尚未完成。
+本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **21 期相关更新**：**9 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 12 期发表于最近一周（12 月 9—15 日）。当前 5 期已完成全期学习，16 期尚未完成。
 
 本轮检查[技术渠道清单](./sources/ai-tech-podcasts.json)中的 **24 个启用渠道**，23 个取得可用资料，Microsoft Research Podcast 获取失败。完整清单保留已学习条目；对话中推荐时可以略去已学习单集。分组先由[技术播客雷达](./skills/ai-tech-podcast-radar/SKILL.md)筛选，再按官方说明校准；它表示下一步适合怎样读，不是技术质量排名。
 
@@ -37,7 +37,7 @@
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
 | 2026-12-11 | The Cognitive Revolution | [AI:AM｜训练算力、Agent 偏离与开放式发现](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold&#x27;s Black Hole &amp; the Rise of Open-Ended AI") · [音频](https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP6356069781.mp3) · 多议题讨论汇总，涉及模型预算、真实资本实验与开放式发现；适合先找原始研究入口。 | 2小时13分 | 未做 |
-| 2026-12-11 | 张小珺Jùn｜商业访谈录 | [齐俊元：Personal Agent、操作系统与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) · 访谈含创业经历；Agent 与操作系统的结合从约 1:29:11 开始，适合聚焦后半部分。 | 4小时32分 | 未做 |
+| 2026-12-11 | 张小珺Jùn｜商业访谈录 | [齐俊元：Personal Agent、操作系统与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) · 访谈含创业经历；Agent 与操作系统的结合从约 1:29:11 开始，适合聚焦后半部分。 | 4小时32分 | [阅读报告](./reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) |
 | 2026-12-10 | 人民公园说AI | [MiniMax、DeepSeek：算力约束与制造业路径](https://www.xiaoyuzhoufm.com/episode/6b1a69ae8b841ef58e5e33b9 "美国封锁算力，却可能逼出另一种AI！DeepSeek、MiniMax如何把AI做成制造业？") · [音频](https://media.xyzcdn.net/65257ff6e8ce9deaf70a65e9/npdXJiaPR83zeHs_W-KnLHosrMEr.m4a) · 围绕显存、SSD、端云协同与产品路线的节目评论；成本和模型数字仍需原始技术资料核验。 | 22分钟 | 未做 |
 | 2026-12-09 | Latent Space: The AI Engineer Podcast | [Apify：Agent 商业与 API 支付](https://latent.space/p/apify "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2562a-96b4-76ce-93df-64ceb905e2a6/01a2562a-9a42-77a8-996b-1751b57d7569.mp3) · 以 Agent 购买 API 调用、按结果付费为切口，可跟进工具获取和商业协议。 | 24分钟 | 未做 |
 | 2026-12-08 | 硅谷101 | [E264｜AI 安全：密码学与人机共存](https://sv101.fireside.fm/278 "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来") · [音频](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3) · 围绕密码学与认知风险展开讨论，可作为安全议题线索；具体事件与技术进展需另核一手资料。 | 1小时40分 | 未做 |
