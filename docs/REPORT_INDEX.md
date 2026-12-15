@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-15 | [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | podcast-learning |
 | 2026-12-15 | [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](../ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [科研数据整理与引用核验：来源定位、语义支持和评测边界](../ai-learning/reports/knowledge_reports/%E7%A7%91%E7%A0%94%E6%95%B0%E6%8D%AE%E6%95%B4%E7%90%86_%E6%9D%A5%E6%BA%90%E5%AE%9A%E4%BD%8D%E4%B8%8E%E5%BC%95%E7%94%A8%E8%95%B4%E5%90%AB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | podcast-learning |
@@ -31,7 +32,6 @@
 | 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | ai-learning |
 | 2026-12-06 | [AI 行业日报 · 2026-12-06](../web-surfing/reports/ai-news-daily-2026-12-06.md) | web-surfing |
 | 2026-12-05 | [AI 行业日报 · 2026-12-05](../web-surfing/reports/ai-news-daily-2026-12-05.md) | web-surfing |
-| 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | ai-learning |
 
 ## 🤖 AI Learning（281 篇）
 
@@ -444,10 +444,11 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（167 篇）
+## 🎙️ Podcast Learning（168 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-15 | [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | `personal-agent`, `operating-system`, `personalization`, `proactive`, `agent-network`, `product-engineering` |
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | `ai-security`, `cyber-evaluation`, `agent-permissions`, `pqc`, `harness` |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | `lovable`, `coding-agent`, `verification`, `sandbox`, `oj`, `product-quality` |
 | 2026-12-15 | [Boltz 与 AI 制药：从预测分子到减少实验](../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | `boltz`, `drug-discovery`, `binding-affinity`, `open-model`, `scientific-agent`, `compute` |
