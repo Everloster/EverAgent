@@ -6,7 +6,7 @@
 
 每次查询「小宇宙精选播客最近有什么更新」，都更新这一页，保留之前的单集和报告链接。
 
-**最近检查：2026-12-07（北京时间）** · **已收录时段：2026-09-02—2026-12-07**
+**最近检查：2026-12-15（北京时间）** · **已收录时段：2026-09-02—2026-12-15**
 
 报告状态更新于 **2026-11-16**：本批 11 期报告已完成独立复核，校准了嘉宾归因、案例性质、实验口径与转写疑点；阅读入口保留在对应单集。转写、排队或相关主题材料不计为完成本期学习。
 
@@ -28,9 +28,9 @@
 
 **本轮学习（2026-12-01）：**[机器人产品验证](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md)、[AI产品需求与PMF](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md)、[数学证明与人类理解](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md)、[专家AI分身评测](./reports/2026-12-01_屠龙大实话_67_AI专家分身评测.md)、[邓煜的数学实践与研究价值](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md)均已完成独立复核；正文保留实际证据范围与未验证项。
 
-**本次新增 8 期**，发表于 12 月 5—7 日。包括张宏江、苏煜谈持续学习，AI 模型的能力、成本与安全，AI Native 组织与个人提效，也有被动投资、赵鼎新的人生经历、电影评分平台和听力健康。
+**本次新增 37 期**，发表于 12 月 8—15 日。包括 AI 安全攻防、Personal Agent、实时视频交互、即梦 AI 与硬件复盘，也有城市商业、投资、品牌出海、历史文化和健康话题。
 
-本页收录 **511 条单集发布记录**：**114 条已有专题报告**，**1 条仅有相关报告**，**396 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
+本页收录 **548 条单集发布记录**：**115 条已有专题报告**，**1 条仅有相关报告**，**432 条暂无报告**。覆盖精选清单的 **57 档节目**，其中 45 档在这一时段有记录；其余节目的可见日期和获取情况列在[页尾](#coverage)。
 
 同场串台在不同节目发布的版本分别保留入口，并在条目旁注明；后续选学习任务时合并处理。
 
@@ -38,65 +38,56 @@
 
 | 节目类别 | 本页记录 | 已有学习报告 |
 | --- | ---: | ---: |
-| [AI / 科技](#tech) | 172 条 | 93 条 |
-| [商业 / 投资 / 职场](#business) | 179 条 | 15 条 |
-| [泛文化 / 生活 / 健康](#life) | 160 条 | 6 条 |
+| [AI / 科技](#tech) | 181 条 | 94 条 |
+| [商业 / 投资 / 职场](#business) | 195 条 | 15 条 |
+| [泛文化 / 生活 / 健康](#life) | 172 条 | 6 条 |
 
-「已有学习报告」表示本期有对应的已完成或已归档报告，共 114 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
+「已有学习报告」表示本期有对应的已完成或已归档报告，共 115 份；转写、排队和日报提及不算。「未做」表示尚未找到对应的已完成报告。
 
-也可以看 [顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
+也可以看 [顶尖技术播客速看表](./TECH_PODCAST_UPDATES.md)、[顶尖技术博客历史速看表](../web-surfing/TECH_BLOG_UPDATES.md)、[全部播客学习报告](./README.md)，或把[精选订阅源](./wiki/curated-podcasts.opml)导入播客客户端。
 
 <a id="recent"></a>
 
 ## 最近一周
 
-2026-12-01—2026-12-07，共 40 条，其中 1 条已有专题报告。
+2026-12-09—2026-12-15，共 31 条，其中 1 条已有专题报告。
 
 <details open>
 <summary><strong>展开 / 收起本周全部更新</strong></summary>
 
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
-| 2026-12-07 | 屠龙之术 | [AI 模型发展的三个要素：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50 "AI模型“进化论”---孔雀、食物与天敌---40页PPT solo") · [音频](https://media.xyzcdn.net/6507bc165c88d2412626b401/nrv9S0ceXIeWIHeXS9HuB-pUR3Fq.m4a) | 34分钟 | 未做 |
-| 2026-12-07 | 投资ABC | [E69｜被动投资：选股与择时之外，还需要操心什么](https://www.xiaoyuzhoufm.com/episode/6b1283b88b841ef58e544e65 "E69 聊聊被动投资：我既不择时、也不选股，怎么一点也没少操心？") · [音频](https://media.xyzcdn.net/64b0bfde585daadfc82f3b12/nnJ_QK_vxlV7I7kxmLNv6Zj_nbjH.m4a) | 1小时 | 未做 |
-| 2026-12-07 | 乱翻书 | [280｜AI Native 组织：个人提效怎样变成团队效率](https://www.xiaoyuzhoufm.com/episode/6b167afa1cf81347ed8659b6 "280.AI Native 时代，什么样的组织能跑得更快，什么样的打工人不会被落下？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nlj3lHh5c4g3CTwRfCXE3WSi8Nko.m4a) | 1小时11分 | 未做 |
-| 2026-12-07 | 面基 | [赵鼎新：跨界经历、社会学与人生选择](https://www.xiaoyuzhoufm.com/episode/6b1629c58b841ef58e57fb12 "确定的未来约等于死亡，玩得要嗨！我的朋友") · [音频](https://media.xyzcdn.net/6388760f22567e8ea6ad070f/nqNEqaVettcT2LSj_4Qwxq2e-YH-.m4a) | 1小时35分 | 未做 |
-| 2026-12-07 | 声动早咖啡 | [Letterboxd：电影评分平台如何吸引新一代观众](https://www.xiaoyuzhoufm.com/episode/6b1562191cf81347ed8474bb "明星扎堆打卡「海外版豆瓣」，Letterboxd 如何从老牌影评网站中突围？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/noH58fvIS-gH6XW6V7delPAiLl0d.m4a) | 19分钟 | 未做 |
-| 2026-12-07 | 菠萝健康派 | [144｜吴拥真：耳鸣、听力与耳机使用](https://www.xiaoyuzhoufm.com/episode/6b140e481cf81347ed832fbf "吴拥真教授：耳鸣无小事，健康使用耳机记住这三点！vol.144") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/no-KMTpDyojoixCzIoWbIPTlCPfo.m4a) | 48分钟 | 未做 |
-| 2026-12-06 | 开始连接 LinkStart | [140｜张宏江、苏煜：更强模型之后，AI 如何持续学习](https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76 "Vol.140｜张宏江苏煜硅谷对谈：AI 有了更强的模型，还需要持续学习吗？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/ntV8sWbTd37_f41nHw4M3jxL4_bq.m4a) | 37分钟 | 未做 |
-| 2026-12-05 | 二的三次方 | [169｜钝感与敏感：两种性格如何相处](https://www.xiaoyuzhoufm.com/episode/6b129f7d1cf81347ed81c29c "vol:169 钝感vs敏感 没头脑和不高兴") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/njtUUzAyY-jpziqhw358VNjljgje.m4a) | 1小时17分 | 未做 |
-| 2026-12-04 | 赛博对话 | [63｜孔云鹏、小宇谈中国职业赛车与王一博带来的关注](https://www.xiaoyuzhoufm.com/episode/6b1218391cf81347ed80c10b "vol.63｜王一博给中国赛车圈带来了什么？｜对话赛车手孔云鹏x说车的小宇") · [音频](https://media.xyzcdn.net/67d7955023ab6b5506e80ea4/nkK_apFa0Ch-NndUEgQywXRdFqek.m4a) | 1小时20分 | 未做 |
-| 2026-12-04 | 商业就是这样 | [特番｜海信视像李炜谈电视与新型显示技术](https://www.ximalaya.com/sound/1038016820 "特番｜当屏幕不只是电视，新型显示技术已经走到哪里了？") | 50分钟 | 未做 |
-| 2026-12-04 | 能者多唠｜商业原声 | [137｜优篮子邹青：从华强北到全球摄影配件市场](https://www.xiaoyuzhoufm.com/episode/6b127e401cf81347ed8184ad "Vol.137 在直播短视频时代“卖铲子”，年收入14亿，他从华强北干到全球第一") · [音频](https://media.xyzcdn.net/64dc85711f9ccf7870016a0e/ni1dxSGd7Ev1TQ2WGa14ZihY4A_x.m4a) | 1小时38分 | 未做 |
-| 2026-12-04 | 温柔一刀 | [152｜SIINSIIN 林雅琳：从鲨鱼裤到多品类和线下门店](https://www.xiaoyuzhoufm.com/episode/6b1179a58b841ef58e53104b "哭都哭了，痛都痛了，还是想拿第一丨Vol.152 对话SIINSIIN联创林雅琳") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/ntI_vhTMb46OLq1z8cYN6v99QNsG.m4a) | 1小时8分 | 未做 |
-| 2026-12-04 | 全嘻嘻 | [全嘻嘻记录阿娇胃部手术后的一天（视频）](https://www.xiaoyuzhoufm.com/episode/6b128d2e8b841ef58e545d4b "【视频】我，切掉胃，每天吃零食喝奶茶，全职生活") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/npbB9cCOK8ZP5cUIieHZiSuCTr6q.m4a) | 35分钟 | 未做 |
-| 2026-12-04 | 忽左忽右 | [522｜曲柄睿谈班固家族、《汉书》与两汉豪族](https://www.xiaoyuzhoufm.com/episode/6b1277241cf81347ed8177a5 "522 曲柄睿谈班固家族的两汉沉浮：外戚、《汉书》与东汉豪族生态") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nn1zBEG9iArmLdTsVKR0fRQ_unsq.m4a) | 1小时44分 | 未做 |
-| 2026-12-04 | 声动早咖啡 | [咖啡豆｜驾校降价，为什么学员没有增多](https://www.xiaoyuzhoufm.com/episode/6b1151d88b841ef58e52cb7b "咖啡豆｜驾校纷纷降价招生，为何等不来更多学员？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/njXKLXSaKIChtgT-WGoZK8O3RDJp.m4a) | 15分钟 | 未做 |
-| 2026-12-04 | 说医解药 | [96｜血友病治疗史：从欧洲王室记录到新疗法](https://www.xiaoyuzhoufm.com/episode/6b0f418c8b841ef58e4ffab3 "血友病的150年：从欧洲皇室病到拉斯克奖突破 Vol.96") · [音频](https://media.xyzcdn.net/675fed6284447b1bd047dc1b/nkTXlCdPmTzrmH53MOzGB-AkoAVo.m4a) | 59分钟 | 未做 |
-| 2026-12-03 | 十字路口Crossing | [年终复盘④｜卡兹克谈做 AI 工具与产品的十个瞬间](https://www.xiaoyuzhoufm.com/episode/6b1105341cf81347ed7f857a "【年终复盘④】对话卡兹克：伟大的乐趣、惊魂的三天、特别的十个瞬间") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nl0XSpug2FokNAOKs5r9mqSggIoQ.m4a) | 1小时3分 | 未做 |
-| 2026-12-03 | 开始连接 LinkStart | [139｜小团队做机器人：NVIDIA 工具链、开源硬件与深圳供应链](https://www.xiaoyuzhoufm.com/episode/6b0fde1e8b841ef58e50ea20 "Vol.139｜从 NVIDIA 工具链到开源硬件再到深圳供应链：小团队怎么做机器人？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nqfQpAGc3a_wqZpMsVzU_WAdBmDA.m4a) | 1小时7分 | 未做 |
-| 2026-12-03 | 晚点聊 LateTalk | [192｜AI 数学证明出现之后，数学家如何理解、评估和使用它](https://podcast.latepost.com/192 "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？") | 1小时6分 | 未做 |
-| 2026-12-03 | 商业就是这样 | [284｜佳明怎样从导航仪走进运动、航海与汽车市场](https://www.ximalaya.com/sound/1037662492 "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？") | 38分钟 | 未做 |
-| 2026-12-03 | 声东击西 | [412｜沈从乐谈过去十年的中国城市与商业空间](https://etw.fm/2233 "#412 沈从乐：十年间城市的变身和未来丨十周年特别节目") | 1小时9分 | 未做 |
-| 2026-12-03 | 声动早咖啡 | [微短剧治理与首批智利车厘子的降价](https://www.xiaoyuzhoufm.com/episode/6b0ff6a41cf81347ed7e5007 "广电总局推进微短剧治理，今年首批智利车厘子价格跳水") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/np9Oz97YLgvnvQ5mJ4j7vGVQZSkV.m4a) | 12分钟 | 未做 |
-| 2026-12-03 | 菠萝健康派 | [小 C 谈陪伴肺癌母亲九年的选择与告别](https://www.xiaoyuzhoufm.com/episode/6b1028dd8b841ef58e516538 "小C：「不怕死一点都不酷」，陪肺癌妈妈9年后，我对勇敢有了新理解") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/nqvCp4UrbphFDqfSlP7cNSpkBkTm.m4a) | 1小时3分 | 未做 |
-| 2026-12-02 | AI炼金术 | [陈天、徐文浩谈 AI Agent 在工程团队里的实际用法](https://www.ximalaya.com/sound/1037648950 "AIAgent工程实战：瓶颈不在模型，而在人适应的速度") | 41分钟 | 未做 |
-| 2026-12-02 | 硅谷101 | [E263｜OceanBase 杨传辉：Agent 怎样改变数据库设计](https://sv101.fireside.fm/277 "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉") | 56分钟 | 未做 |
-| 2026-12-02 | 课代表立正 | [237｜从不婚到育儿：一个 AI 从业者的家庭选择（限时公开）](https://share.transistor.fm/s/c34e3b56 "立正说 237｜（限时公开）从不婚主义到两年半生俩娃：AI时代的终极焦虑解药") | 24分钟 | 未做 |
-| 2026-12-02 | 课代表立正 | [236｜怎样估算财富自由所需的开支，并维持这种生活](https://share.transistor.fm/s/f624fce7 "立正说 236｜如何获得和保持财富自由?") | 14分钟 | 未做 |
-| 2026-12-02 | 知行小酒馆 | [E261｜重听巴菲特：投资收益背后的模型、系统与选择](https://www.xiaoyuzhoufm.com/episode/6b10050a8b841ef58e5127c2 "E261 在今天，重听巴菲特：传奇收益背后的模型、系统与选择") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/nmfsiO9i7Ht-dfOdKg-9XlREbo0O.m4a) | 1小时50分 | 未做 |
-| 2026-12-02 | 半拿铁｜商业沉浮录 | [229｜中国相机简史：从海鸥相机到自动跟拍](https://www.xiaoyuzhoufm.com/episode/6b0fb1511cf81347ed7dcfba "No.229 📷 中国相机简史：从排队买海鸥，到镜头跟人走") · [音频](https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/nqbo4MVszm26a2tqG0Y9I6ZFi8pT.m4a) | 2小时19分 | 未做 |
-| 2026-12-02 | 乱翻书 | [279｜从张楠卸任剪映负责人谈字节的用人与调动](https://www.xiaoyuzhoufm.com/episode/6b101de78b841ef58e5151b6 "279.要有阵地意识，不要有领地意识丨从张楠卸任聊起") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/ni_qS3ZhJdU114HWCWsd9kIGjP8p.m4a) | 51分钟 | 未做 |
-| 2026-12-02 | 声动早咖啡 | [北面在亚太市场遇到了什么问题](https://www.xiaoyuzhoufm.com/episode/6b0ec2551cf81347ed7cc5e8 "一度成为年轻人「校服」的北面，为何在户外热潮中掉队？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nhRDzz0qLVGrhxogF4r6GV_tt_g6.m4a) | 16分钟 | 未做 |
-| 2026-12-02 | 李诞 | [44｜与争议解决律师大暄哥聊规矩、胜负与命运](https://www.xiaoyuzhoufm.com/episode/6b0ec4a98b841ef58e4f8c4f "44.与大暄哥闲聊，规矩、胜负与命运") · [音频](https://media.xyzcdn.net/65bb55f6513a776b57dedb32/nvgYUwGmxhP-PdW-2S9gFPyNsTJw.m4a) | 1小时1分 | 未做 |
-| 2026-12-01 | 此话当真 | [张佳昊：从 RoboMaster 到 IP 机器人创业](https://www.xiaoyuzhoufm.com/episode/6b0d3f264f8498e1dc5ac3ac "21 岁，RoboMaster 三连冠队长，创业做机器生命") · [音频](https://media.xyzcdn.net/646f194853a5e5ea1408d97c/lpe7TXUbVUR3DGJT4yWlGHwEGnSD.m4a) | 46分钟 | [阅读报告](./reports/2026-12-01_此话当真_张佳昊_机器人产品验证.md) |
-| 2026-12-01 | 罗永浩的十字路口 | [张国伟：跳高、短视频与自费追梦](https://www.xiaoyuzhoufm.com/episode/6b0e25198006ecbdc5ffe607 "张国伟×罗永浩！用貌似最不正经的方式，坚持生命中最认真对待的事") · [音频](https://media.xyzcdn.net/68981df29e7bcd326eb91d88/lrEzVkTQiI20l4JA_UWQCuVCYOgD.m4a) | 2小时12分 | 未做 |
-| 2026-12-01 | 半拿铁·周刊 | [57｜大疆竞业争议、利乐反垄断与消费品牌近况](https://www.xiaoyuzhoufm.com/episode/6b0e3f7a8006ecbdc50017d7 "No.57 大疆竞业争端、利乐垄断清算、金锣股东换、茶颜口播层层管、抗菌内裤等级乱、褪黑素假洋货被揭穿、纸质短剧进校园") · [音频](https://media.xyzcdn.net/682c566cc7c5f17595635a2c/nrJSXMLYIsrOMIki8-J8k7Kehe-P.m4a) | 2小时10分 | 未做 |
-| 2026-12-01 | 起朱楼宴宾客 | [191｜从百年抗癌史看创新药研发](https://www.xiaoyuzhoufm.com/episode/6b0c14344f8498e1dc5926a4 "191.想理解今日创新药，得先读懂百年抗癌史") · [音频](https://media.xyzcdn.net/61dd99a47b29652ff572257b/lsfyezfcRvi6SckGR8tcaNPAiIYL.m4a) | 1小时27分 | 未做 |
-| 2026-12-01 | 忽左忽右 | [521｜刘诗古谈鄱阳湖与长江中游的水上社会](https://www.xiaoyuzhoufm.com/episode/6b0e88341cf81347ed7c60b3 "521 码头争夺与开垦沙洲：刘诗古谈鄱阳湖与长江中游的水上社会") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/ntWIqn0axqf1OgHgwQHT5_lal50D.m4a) | 1小时23分 | 未做 |
-| 2026-12-01 | 声动早咖啡 | [娃哈哈生产线停工与 LV 中国区人事消息](https://www.xiaoyuzhoufm.com/episode/6b0d6dba4f8498e1dc5b1850 "娃哈哈杭州多条生产线停工，LV 或更换中国区负责人") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/lnuB2ncaTOgeuyXcoSPvp1C9IlfF.m4a) | 11分钟 | 未做 |
-| 2026-12-01 | 纵横四海 | [EP90｜Mini MBA：战略管理与资源选择](https://www.xiaoyuzhoufm.com/episode/6b0d44c64f8498e1dc5acfe1 "EP90 Mini MBA 战略管理：不要用战术性勤奋，掩盖战略性懒惰") · [音频](https://media.xyzcdn.net/62694abdb221dd5908417d1e/nt8qzkdymZ_pSujdAt3eFdpWVuCe.m4a) | 3小时59分 | 未做 |
-| 2026-12-01 | 天真不天真 | [59｜彭凯平：一致的选择与积极心理](https://www.xiaoyuzhoufm.com/episode/6b0d56f98006ecbdc5ff0d79 "vol.59 对谈彭凯平：选你能一致坚持的，积极才会发生") · [音频](https://media.xyzcdn.net/65cef9e3cace72dff8d98de3/lgFWSiiSnWugqeHutaXU4-hX4nrQ.m4a) | 1小时20分 | 未做 |
+| 2026-12-15 | 疯投圈 | [154｜城市商业新机遇](https://crazy.capital/154 "154 ✪ 城市商业新机遇") | 1小时20分 | 未做 |
+| 2026-12-15 | 梁将军商业内参 | [32｜绿的谐波：具身智能产业中的公司观察](https://www.xiaoyuzhoufm.com/episode/6b1fbfe08b841ef58e645ca9 "32 期｜中国具身智能最贵公司——绿的谐波") · [音频](https://media.xyzcdn.net/65814c66991e2ee608035f29/nusGBCl7J5y6-go6mEvnoXyTuW9z.m4a) | 15分钟 | 未做 |
+| 2026-12-15 | 声动早咖啡 | [山姆烘焙供应商开店与谷子市场变化](https://www.xiaoyuzhoufm.com/episode/6b1fd89e1cf81347ed91cafc "山姆烘焙供应商开店，国内谷子市场持续降温") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nkIjEnzS3DGbtj7mY5JE-vRfCgui.m4a) | 11分钟 | 未做 |
+| 2026-12-15 | 听懂涨声 | [市场回撤：全球投资者怎样面对波动](https://www.xiaoyuzhoufm.com/episode/6b202b128b841ef58e650b33 "比特币暴跌、AI退潮、美股回撤：四处挨打的全球投资者如何自处？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/nsmp96OaDd2zqRe_HArWIYOyOeLx.m4a) | 41分钟 | 未做 |
+| 2026-12-15 | 乱翻书 | [292｜即梦 AI：短剧、内容定制与创作者的新机会](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/noKh8g1tvAb2rds-3CNm5HtWaeG5.m4a) | 40分钟 | 未做 |
+| 2026-12-14 | 菠萝健康派 | [145｜何继业：膝盖疼、跑步与爬山](https://www.xiaoyuzhoufm.com/episode/6b1ea0441cf81347ed902141 "何继业教授：膝盖疼就不能跑步、爬山？你可能搞反了！vol.145") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/nloLt0MqXEbMxL6HVunb3iw7asn1.m4a) | 1小时7分 | 未做 |
+| 2026-12-14 | 开始连接 LinkStart | [142｜刘靖康、Tim：AI 影像与日常记录](https://www.xiaoyuzhoufm.com/episode/6b1bcb848b841ef58e5ff307 "Vol.142｜刘靖康对话 Tim：AI 影像时代，我们如何留住正在消失的日常？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nhZaZXq7JhsPiaJCwBTbuwRB72sB.m4a) | 51分钟 | 未做 |
+| 2026-12-14 | 声动早咖啡 | [壹番屋易主：咖喱连锁的经营挑战](https://www.xiaoyuzhoufm.com/episode/6b1e8f781cf81347ed8fffa7 "「全球最大咖喱连锁」壹番屋易主，咖喱饭生意为何越来越难做？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nuGABQ0ZBN3voC5V8HPtOzE1fmzZ.m4a) | 17分钟 | 未做 |
+| 2026-12-14 | 十字路口Crossing | [戴嘉润：AI 攻防、安全评测与创业机会](https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960 "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nvRE9nH0B9IaTwAucdRnZS0cwGro.m4a) | 1小时4分 | [阅读报告](./reports/2026-12-14_crossing_dai-jiarun-ai-security.md) |
+| 2026-12-14 | 三五环 | [236｜少楠：AI 带来的效率与轻松感](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9 "No.236 少楠：AI 让我们更轻松了吗？") · [音频](https://media.xyzcdn.net/5e280fab418a84a0461faa3c/nvvYsHX6pWQJL1ukBAfbr3wAgENX.m4a) | 57分钟 | 未做 |
+| 2026-12-12 | 高能量 | [247｜宏观漫谈：对 2027 年经济政策信号的解读](https://www.xiaoyuzhoufm.com/episode/6b1d1c3f8b841ef58e6137d3 "Vol.247 宏观漫谈115｜从中央政治局会议，看2027年中国经济政策信号（12.9录制）") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/npb0lD_2Ah5Imzcw_5vRKYYk8HlX.m4a) | 1小时1分 | 未做 |
+| 2026-12-12 | 乱翻书 | [291｜潘乱：互联网时代的个人经历与职业选择](https://www.xiaoyuzhoufm.com/episode/6b1d0ad71cf81347ed8e65c2 "291.赶上一个大时代，然后呢？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nkovHJ3Wx5WuebaqGBwmxcwrlVmU.m4a) | 1小时18分 | 未做 |
+| 2026-12-12 | 42章经 | [沈爱翔：SaaS 十年变化与 AI 时代的机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a "那些年的 SaaS 创业者，今天怎么样了？ &#124; 对谈订单来了创始人爱翔") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/nh-AxbxYRqzGY64yReAH2-WYVRWu.m4a) | 49分钟 | 未做 |
+| 2026-12-11 | 说医解药 | [97｜女子赛事资格：睾酮、基因与公平讨论](https://www.xiaoyuzhoufm.com/episode/6b1a0a3d1cf81347ed8ac78f "睾酮真的是天然兴奋剂吗？从测睾酮到测基因，女子赛事资格之争 Vol.97") · [音频](https://media.xyzcdn.net/675fed6284447b1bd047dc1b/nsdhtoO5A-k9Un_WAyU9AP3pF2N7.m4a) | 43分钟 | 未做 |
+| 2026-12-11 | 知行小酒馆 | [E262｜全职投资：离开工作后，钱生钱可行吗](https://www.xiaoyuzhoufm.com/episode/6b1a482a8b841ef58e5df0c1 "E262 不想上班了，想全职在家研究钱生钱，可行吗？") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/npAKHgqy6uM0ujQjWLTFcc0zSglR.m4a) | 1小时8分 | 未做 |
+| 2026-12-11 | 温柔一刀 | [153｜中国品牌出海：营销与经营安全感](https://www.xiaoyuzhoufm.com/episode/6b1ab3f51cf81347ed8bea85 "中国品牌出海，卖得越好越没底？安全感到底从哪来？&#124; Vol.153 和蓝标聊聊出海营销新解法") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/np12cVD2uE5c2LMdkUH7U-on7DhW.m4a) | 56分钟 | 未做 |
+| 2026-12-11 | 忽左忽右 | [523｜刘歆益：青铜时代崩溃与地中海历史](https://www.xiaoyuzhoufm.com/episode/6b1bb70e1cf81347ed8d0d36 "523 考古学家刘歆益谈青铜时代大崩溃与「第一地中海」的覆亡") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nsv1g_VLR1ZXfax2ijtFM31DQJrl.m4a) | 1小时5分 | 未做 |
+| 2026-12-11 | 张小珺Jùn｜商业访谈录 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | 未做 |
+| 2026-12-11 | 开始连接 LinkStart | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | 未做 |
+| 2026-12-11 | 声动早咖啡 | [咖啡豆｜麻辣烫为什么在日本受到欢迎](https://www.xiaoyuzhoufm.com/episode/6b1aba6c1cf81347ed8bf5f2 "咖啡豆｜「杨国福们」在东京大阪排起长队，麻辣烫为什么在日本火了起来？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/npXUV9JlHB5aAwXKlD7mO4WALQ0_.m4a) | 16分钟 | 未做 |
+| 2026-12-11 | 商业就是这样 | [特番｜豆包上车：汽车里的 AI 应用](https://www.ximalaya.com/sound/1040067961 "特番｜把豆包放进车里，拢共分几步？") | 50分钟 | 未做 |
+| 2026-12-11 | 全嘻嘻 | [视频｜桌面整理与工作效率](https://www.xiaoyuzhoufm.com/episode/6b1bd0431cf81347ed8d385e "【视频】价值5000元的「桌面整理术」，工作效率提升50%") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/noqBk0rXpzqb4Ar3Qlrx6eUao4UO.m4a) | 17分钟 | 未做 |
+| 2026-12-11 | 二的三次方 | [170｜出名：被看见之后的经历与感受](https://www.xiaoyuzhoufm.com/episode/6b1a7ec38b841ef58e5e5915 "vol:170 “噫，好，我中了！”——聊聊出名") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/nhKuVruvfBAOfJW-D7iXFpyNQlZc.m4a) | 1小时21分 | 未做 |
+| 2026-12-10 | 声动早咖啡 | [Lululemon 鞋类业务调整与新茶饮促销](https://www.xiaoyuzhoufm.com/episode/6b194f8d1cf81347ed8a19aa "Lululemon 砍掉鞋类业务，新茶饮年末密集进行促销") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nl2SwBjSsN3plUd_d2l2uReXelyr.m4a) | 11分钟 | 未做 |
+| 2026-12-10 | 商业就是这样 | [285｜资生堂与奥乐齐：「平替」的商业争议](https://www.ximalaya.com/sound/1039758730 "Vol.285 资生堂起诉奥乐齐，“平替”带来的争议") | 48分钟 | 未做 |
+| 2026-12-10 | 卫诗婕｜漫谈Light the Star | [97｜李楠：AI 对硬件成本、产品与商业的影响](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8 "97.2026 年终复盘系列【1】：消失的中间层：AI 正在改写的硬件与商业世界｜对话怒喵李楠") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/nigjTaL3cFMXFh9_zqRlNpWG_Utu.m4a) | 1小时36分 | 未做 |
+| 2026-12-10 | 乱翻书 | [290｜字节组织调整：算力分配与 AI 业务取舍](https://www.xiaoyuzhoufm.com/episode/6b1a8afb8b841ef58e5e6d18 "290.如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nivz6KN9LcBySqtqvT_MnYEZ_wEL.m4a) | 2小时4分 | 未做 |
+| 2026-12-09 | 声动早咖啡 | [Olive Young：韩国美妆集合店的消费吸引力](https://www.xiaoyuzhoufm.com/episode/6b18009c1cf81347ed8864c5 "美妆集合店成「韩国必逛」，Olive Young 为何能吸引全球消费者？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nqEK4TVKZQv_oAexmbVGm0vDc3Vi.m4a) | 18分钟 | 未做 |
+| 2026-12-09 | 半拿铁｜商业沉浮录 | [230｜安利：纽崔莱、直销与财富叙事的百年历史](https://www.xiaoyuzhoufm.com/episode/6b114a711cf81347ed800157 "No.230 🧴 安利一个安利：纽崔莱、直销、成功学与财富梦的百年往事") · [音频](https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/np2fRrKalJyjuxqkCrgrbAPzLPCY.m4a) | 2小时34分 | 未做 |
+| 2026-12-09 | 乱翻书 | [281｜汽车内容创作：商业合作与行业变化](https://www.xiaoyuzhoufm.com/episode/6b1821a48b841ef58e5b67cb "281.都2027年了，汽车博主还好做吗？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nhegU4sd-NUARj8feiynsqtyOvhh.m4a) | 35分钟 | 未做 |
+| 2026-12-09 | Ready Go | [EP037｜伯克希尔：巴菲特在投资之外的成就](https://www.ximalaya.com/sound/1039658044 "EP037 伯克希尔：巴菲特最了不起的成就，可能不是投资") | 1小时31分 | 未做 |
 
 </details>
 
@@ -107,12 +98,13 @@
 <a id="show-zhangxiaojun"></a>
 
 <details>
-<summary><strong>张小珺Jùn｜商业访谈录 · 7 条 · 5 条有报告</strong></summary>
+<summary><strong>张小珺Jùn｜商业访谈录 · 8 条 · 5 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/dk4yh3pkpjp3) · [更早单集索引](./wiki/show-indexes/zhangxiaojun.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [160｜齐俊元：再次创业、Personal Agent 与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) | 4小时32分 | 未做 |
 | 2026-11-30 | [159｜邓煜：数学研究、AI 与人类的问题选择](https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1 "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a) | 3小时17分 | [阅读报告](./reports/2026-12-01_张小珺_159_AI数学与研究价值.md) |
 | 2026-11-25 | [158｜沈驿康：xAI、RSI、持续学习与硅谷创业](https://www.xiaoyuzhoufm.com/episode/6b05746801b0ab432eddab62 "158.【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/lo59f0zXlNXrDkwHxIAtSKKZ8KF0.m4a) | 3小时23分 | [阅读报告](./reports/2026-11-25_zhangxiaojun_158-rsi-pretraining.md) |
 | 2026-11-18 | [157｜蔡伟：Personal Agent 的需求、入口与产品竞争](https://www.xiaoyuzhoufm.com/episode/6afd12c6a4a79edf137afd61 "157. 复盘Personal Agent集体诞生背后：和蔡伟聊AI产品史、需求真伪、入口与未来想象") · [音频](https://dts-api.xiaoyuzhoufm.com/track/626b46ea9cbbf0451cf5a962/6afd12c6a4a79edf137afd61/media.xyzcdn.net/626b46ea9cbbf0451cf5a962/ltU-y2wl0s2fvaEJBluGHouM2hO0.m4a) | 2小时44分 | 未做 |
@@ -126,12 +118,13 @@
 <a id="show-crossing"></a>
 
 <details>
-<summary><strong>十字路口Crossing · 15 条 · 13 条有报告</strong></summary>
+<summary><strong>十字路口Crossing · 16 条 · 14 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/68fyjknth9hj) · [更早单集索引](./wiki/show-indexes/crossing.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-14 | [戴嘉润：AI 攻防、安全评测与创业机会](https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960 "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nvRE9nH0B9IaTwAucdRnZS0cwGro.m4a) | 1小时4分 | [阅读报告](./reports/2026-12-14_crossing_dai-jiarun-ai-security.md) |
 | 2026-12-03 | [年终复盘④｜卡兹克谈做 AI 工具与产品的十个瞬间](https://www.xiaoyuzhoufm.com/episode/6b1105341cf81347ed7f857a "【年终复盘④】对话卡兹克：伟大的乐趣、惊魂的三天、特别的十个瞬间") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nl0XSpug2FokNAOKs5r9mqSggIoQ.m4a) | 1小时3分 | 未做 |
 | 2026-11-25 | [曾晓东：原生端侧模型、推理引擎与商业化](https://www.xiaoyuzhoufm.com/episode/6b05b60544e24a385c034004 "端侧AI正在迎来历史性拐点？｜对话曾晓东：无界方舟创始人/CEO") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/lpv1F97EgFvfFn9oQ4R7uFBLcThr.m4a) | 1小时8分 | [阅读报告](./reports/2026-11-25_crossing_zeng-xiaodong-edge0.md) |
 | 2026-11-16 | [年终复盘③｜赵晨阳：RSI、评测与 AI Infra](https://www.xiaoyuzhoufm.com/episode/6af936ea14d01a26f8a9fd94 "【年终复盘③】用 Kimi 加速 Kimi：RSI前夜，一个AI infra人的10个Aha Moments｜对话赵晨阳") · [音频](https://dts-api.xiaoyuzhoufm.com/track/60502e253c92d4f62c2a9577/6af936ea14d01a26f8a9fd94/media.xyzcdn.net/60502e253c92d4f62c2a9577/lhHxptqOANRsmGIh0htFeLq-znBg.m4a) | 1小时6分 | [阅读报告](./reports/2026-11-16_crossing_zhao-chenyang-rsi-eval-interactive-ai.md) |
@@ -206,12 +199,14 @@
 <a id="show-linkstart"></a>
 
 <details>
-<summary><strong>开始连接 LinkStart · 12 条 · 6 条有报告</strong></summary>
+<summary><strong>开始连接 LinkStart · 14 条 · 6 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/q9a6lueucj6a) · [更早单集索引](./wiki/show-indexes/linkstart.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-14 | [142｜刘靖康、Tim：AI 影像与日常记录](https://www.xiaoyuzhoufm.com/episode/6b1bcb848b841ef58e5ff307 "Vol.142｜刘靖康对话 Tim：AI 影像时代，我们如何留住正在消失的日常？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nhZaZXq7JhsPiaJCwBTbuwRB72sB.m4a) | 51分钟 | 未做 |
+| 2026-12-11 | [141｜Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) | 45分钟 | 未做 |
 | 2026-12-06 | [140｜张宏江、苏煜：更强模型之后，AI 如何持续学习](https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76 "Vol.140｜张宏江苏煜硅谷对谈：AI 有了更强的模型，还需要持续学习吗？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/ntV8sWbTd37_f41nHw4M3jxL4_bq.m4a) | 37分钟 | 未做 |
 | 2026-12-03 | [139｜小团队做机器人：NVIDIA 工具链、开源硬件与深圳供应链](https://www.xiaoyuzhoufm.com/episode/6b0fde1e8b841ef58e50ea20 "Vol.139｜从 NVIDIA 工具链到开源硬件再到深圳供应链：小团队怎么做机器人？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nqfQpAGc3a_wqZpMsVzU_WAdBmDA.m4a) | 1小时7分 | 未做 |
 | 2026-11-17 | [Vol.138｜五位 AI Native 创业者：一人公司的实践与边界](https://www.xiaoyuzhoufm.com/episode/6afb9f76fe62f8f52c4c4399 "Vol.138｜对话 5 位 AI Native 创业者：创业复兴，一人公司能走多远？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/63ff0da51b1faf8a0b70b337/6afb9f76fe62f8f52c4c4399/media.xyzcdn.net/63ff0da51b1faf8a0b70b337/lhF-oh45cuEcFwnESn5isvCLPgLh.m4a) | 1小时1分 | [阅读报告](./reports/2026-11-17_开始连接_138_ai-native-opc.md) |
@@ -257,12 +252,13 @@
 <a id="show-42zhangjing"></a>
 
 <details>
-<summary><strong>42章经 · 7 条 · 7 条有报告</strong></summary>
+<summary><strong>42章经 · 8 条 · 7 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/evgg6xle9rdc) · [更早单集索引](./wiki/show-indexes/42zhangjing.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-12 | [沈爱翔：SaaS 十年变化与 AI 时代的机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a "那些年的 SaaS 创业者，今天怎么样了？ &#124; 对谈订单来了创始人爱翔") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/nh-AxbxYRqzGY64yReAH2-WYVRWu.m4a) | 49分钟 | 未做 |
 | 2026-11-28 | [刘小排：产品需求、PMF、增长与商业化](https://www.xiaoyuzhoufm.com/episode/6b07e403d234c4df1007d91e "佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/lj98H-TyiqjqYqpmJi6M_K1yKkp7.m4a) | 1小时12分 | [阅读报告](./reports/2026-12-01_42章经_刘小排_AI产品需求与PMF.md) |
 | 2026-11-14 | [贺嘉琛：2C、2B Agent 与企业持续学习](https://www.xiaoyuzhoufm.com/episode/6af6678d14d01a26f8a916f6 "复盘 2C 和 2B Agent 发展脉络｜对谈 Afk.surf 创始人嘉琛") · [音频](https://dts-api.xiaoyuzhoufm.com/track/648b0b641c48983391a63f98/6af6678d14d01a26f8a916f6/media.xyzcdn.net/648b0b641c48983391a63f98/ljFjTMoAfZYwI_agBwi1wZPgHCax.m4a) | 50分钟 | [阅读报告](./reports/2026-11-14_42zhangjing_jiachen-enterprise-agent.md) |
 | 2026-11-07 | [马骁腾：国产模型、Neo Lab 与 RLaaS](https://www.xiaoyuzhoufm.com/episode/6aec6bc06381f0f964c45068 "锐评国模与 Neo Lab，畅谈 RL 人生与 RLaaS &#124; 对谈 Mind Lab 首席科学家骁腾") · [音频](https://dts-api.xiaoyuzhoufm.com/track/648b0b641c48983391a63f98/6aec6bc06381f0f964c45068/media.xyzcdn.net/648b0b641c48983391a63f98/lglxSZWHG-HfxflKgavxCpsZm0Ep.m4a) | 1小时3分 | [阅读报告](./reports/2026-11-07_xiaoyuzhou-42zhangjing_xiaoteng-rl-rlaas.md) |
@@ -290,12 +286,13 @@
 <a id="show-guigu101"></a>
 
 <details>
-<summary><strong>硅谷101 · 14 条 · 10 条有报告</strong></summary>
+<summary><strong>硅谷101 · 15 条 · 10 条有报告</strong></summary>
 
 [公开订阅](https://feeds.fireside.fm/sv101/rss) · [更早单集索引](./wiki/show-indexes/guigu101.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-08 | [E264｜AI 安全：密码学、认知影响与人机共存](https://sv101.fireside.fm/278 "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来") | 1小时40分 | 未做 |
 | 2026-12-02 | [E263｜OceanBase 杨传辉：Agent 怎样改变数据库设计](https://sv101.fireside.fm/277 "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉") | 56分钟 | 未做 |
 | 2026-11-30 | [E262｜AI 数学、Lean 验证与人类理解](https://sv101.fireside.fm/276 "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美") | 1小时49分 | [阅读报告](./reports/2026-12-01_硅谷101_E262_数学证明与理解.md) |
 | 2026-11-27 | [E261｜韩国美妆的品牌营销与产业链出海](https://sv101.fireside.fm/275 "E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？") | 1小时30分 | 未做 |
@@ -372,12 +369,13 @@
 <a id="show-gaonengliang"></a>
 
 <details>
-<summary><strong>高能量 · 14 条 · 5 条有报告</strong></summary>
+<summary><strong>高能量 · 15 条 · 5 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/jhfuba3dahq8) · [更早单集索引](./wiki/show-indexes/gaonengliang.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-12 | [247｜宏观漫谈：对 2027 年经济政策信号的解读](https://www.xiaoyuzhoufm.com/episode/6b1d1c3f8b841ef58e6137d3 "Vol.247 宏观漫谈115｜从中央政治局会议，看2027年中国经济政策信号（12.9录制）") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/npb0lD_2Ah5Imzcw_5vRKYYk8HlX.m4a) | 1小时1分 | 未做 |
 | 2026-11-28 | [246｜李智强：硬科技创业的方向与取舍](https://www.xiaoyuzhoufm.com/episode/6b085792640854f0e60801bd "Vol.246 刹车或油门：一个硬科技创业者的抉择与蜕变") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/lu7Ro9Spg16HYau72aDSBmpGa0Q4.m4a) | 1小时15分 | 未做 |
 | 2026-11-27 | [245｜阎焱、李智强：具身投资与业务现金流](https://www.xiaoyuzhoufm.com/episode/6b08459dd234c4df10087d02 "Vol.245 风投教父与具身黑马：如果泡沫破裂，你还能睡得着吗") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/lk5BCAmk4WiwgWWyEpdVGFecE-mF.m4a) | 2小时3分 | 未做 |
 | 2026-11-23 | [244｜AI 投资、市场波动与流动性周期](https://www.xiaoyuzhoufm.com/episode/6b04203d4ecad672d41056aa "Vol.244 宏观漫谈114｜这一轮AI泡沫已经在破裂了吗（11.20录制）") · [音频](https://media.xyzcdn.net/62c6ae08c4eaa82b112b9c84/llIorZ28mkS-Gm0--ambph1iBFyp.m4a) | 1小时34分 | [阅读报告](./reports/2026-11-25_gaonengliang_244-ai-liquidity.md) |
@@ -398,12 +396,13 @@
 <a id="show-kedaibiao-lizheng"></a>
 
 <details>
-<summary><strong>课代表立正 · 29 条 · 8 条有报告</strong></summary>
+<summary><strong>课代表立正 · 30 条 · 8 条有报告</strong></summary>
 
 [公开订阅](https://feeds.transistor.fm/kedaibiao) · [更早单集索引](./wiki/show-indexes/kedaibiao-lizheng.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-08 | [立正说 238｜程序员用 AI 工作之后的焦虑](https://share.transistor.fm/s/839ed30d "立正说 238｜用AI取代自己工作的程序员，如何做到发自内心不焦虑？") | 24分钟 | 未做 |
 | 2026-12-02 | [237｜从不婚到育儿：一个 AI 从业者的家庭选择（限时公开）](https://share.transistor.fm/s/c34e3b56 "立正说 237｜（限时公开）从不婚主义到两年半生俩娃：AI时代的终极焦虑解药") | 24分钟 | 未做 |
 | 2026-12-02 | [236｜怎样估算财富自由所需的开支，并维持这种生活](https://share.transistor.fm/s/f624fce7 "立正说 236｜如何获得和保持财富自由?") | 14分钟 | 未做 |
 | 2026-11-29 | [立正说235｜公开做产品：关注度与长期使用](https://share.transistor.fm/s/b4fe7d7f "立正说 235｜满屏都是AI做的垃圾，还要不要 build in public？") | 9分钟 | [阅读报告](./reports/2026-11-29_课代表立正_235_build-in-public.md) |
@@ -439,12 +438,13 @@
 <a id="show-weishijie"></a>
 
 <details>
-<summary><strong>卫诗婕｜漫谈Light the Star · 11 条 · 2 条有报告</strong></summary>
+<summary><strong>卫诗婕｜漫谈Light the Star · 12 条 · 2 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/4jjdlpq3khc9) · [更早单集索引](./wiki/show-indexes/weishijie.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-10 | [97｜李楠：AI 对硬件成本、产品与商业的影响](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8 "97.2026 年终复盘系列【1】：消失的中间层：AI 正在改写的硬件与商业世界｜对话怒喵李楠") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/nigjTaL3cFMXFh9_zqRlNpWG_Utu.m4a) | 1小时36分 | 未做 |
 | 2026-11-23 | [96｜卫哲：Agent 怎样改变购物入口与电商生意](https://www.xiaoyuzhoufm.com/episode/6b0153ef77e5b18a3330994c "96.这次不聊双 11，和卫哲聊聊 Agent 背后颠覆式的购物革命｜2026 双 11 特辑") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/lhNEcjdubAS7kg26I0Bxsw-TaEwu.m4a) | 1小时26分 | [阅读报告](./reports/2026-11-23_mantan_96_weizhe-agent-commerce.md) |
 | 2026-11-20 | [95｜Anthropic 上市与下一轮模型竞争的行业解读](https://www.xiaoyuzhoufm.com/episode/6afffc3efe62f8f52c4e1573 "95.Anthropic 上市，看懂超级智能第一股 ：大模型的「大结果」、乘法因子，与下一场模型竞赛") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/lo0bIWvMS-CIpdAyaYcYXht3ZJsq.m4a) | 1小时34分 | 未做 |
 | 2026-11-17 | [94｜林达华：中国 AI 从追赶走向原创](https://www.xiaoyuzhoufm.com/episode/6afb4152a4a79edf137a54ad "94.中国 AI 从追赶到原创，真正的难题是什么？｜与商汤林达华的 3 小时访谈") · [音频](https://dts-api.xiaoyuzhoufm.com/track/6627fda4b56459544087d86a/6afb4152a4a79edf137a54ad/media.xyzcdn.net/6627fda4b56459544087d86a/lswDmPTXOz2kbqbYqHniHpJVs8JT.m4a) | 2小时34分 | 未做 |
@@ -491,12 +491,13 @@
 <a id="show-fengtouquan"></a>
 
 <details>
-<summary><strong>疯投圈 · 7 条</strong></summary>
+<summary><strong>疯投圈 · 8 条</strong></summary>
 
 [公开订阅](https://crazy.capital/feed) · [更早单集索引](./wiki/show-indexes/fengtouquan.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [154｜城市商业新机遇](https://crazy.capital/154 "154 ✪ 城市商业新机遇") | 1小时20分 | 未做 |
 | 2026-11-28 | [153｜新氧金星：从互联网平台到医美连锁](https://crazy.capital/153 "153 ✪ 从互联网到线下连锁：一家上市公司的二次创业——用信任破局复杂服务") | 1小时40分 | 未做 |
 | 2026-11-18 | [152｜韩国考察：文化与消费品牌](https://crazy.capital/152 "152 ✪ 韩国考察回顾：文化乘数赋能消费品牌") | 1小时12分 | 未做 |
 | 2026-11-10 | [151｜国产时尚品牌如何从功能走向品牌价值](https://crazy.capital/151 "151 ✪ 从「需要」到「想要」：中国时尚品牌集体向上") | 1小时34分 | 未做 |
@@ -510,12 +511,13 @@
 <a id="show-zhixing-xiaojiuguan"></a>
 
 <details>
-<summary><strong>知行小酒馆 · 12 条 · 3 条有报告</strong></summary>
+<summary><strong>知行小酒馆 · 13 条 · 3 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/j8yp8gxkmgqr) · [更早单集索引](./wiki/show-indexes/zhixing-xiaojiuguan.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [E262｜全职投资：离开工作后，钱生钱可行吗](https://www.xiaoyuzhoufm.com/episode/6b1a482a8b841ef58e5df0c1 "E262 不想上班了，想全职在家研究钱生钱，可行吗？") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/npAKHgqy6uM0ujQjWLTFcc0zSglR.m4a) | 1小时8分 | 未做 |
 | 2026-12-02 | [E261｜重听巴菲特：投资收益背后的模型、系统与选择](https://www.xiaoyuzhoufm.com/episode/6b10050a8b841ef58e5127c2 "E261 在今天，重听巴菲特：传奇收益背后的模型、系统与选择") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/nmfsiO9i7Ht-dfOdKg-9XlREbo0O.m4a) | 1小时50分 | 未做 |
 | 2026-11-27 | [E260｜巫鸿：美术史与观看世界的方法](https://www.xiaoyuzhoufm.com/episode/6b0922a58006ecbdc5f9aaa4 "E260 对话美术史家巫鸿：我们以为熟悉的世界，还有多少没被看见？") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/ll78cotunnI-xq-G2k2K9rk9dNJI.m4a) | 1小时7分 | 未做 |
 | 2026-11-20 | [E259｜陈鹏、永靖：市场波动、分散配置与投资心态](https://www.xiaoyuzhoufm.com/episode/6affef42a4a79edf137c2a66 "E259 投资茶话会：今年的市场，为什么让我们这么心累？") · [音频](https://media.xyzcdn.net/6013f9f58e2f7ee375cf4216/lgV0ODLVSu82_FS0vh-DMYiEgt5v.m4a) | 1小时14分 | 未做 · [共创](#shared-episode) |
@@ -534,12 +536,13 @@
 <a id="show-bannatie"></a>
 
 <details>
-<summary><strong>半拿铁｜商业沉浮录 · 14 条 · 1 条有报告</strong></summary>
+<summary><strong>半拿铁｜商业沉浮录 · 15 条 · 1 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/tcettvc3x689) · [更早单集索引](./wiki/show-indexes/bannatie.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-09 | [230｜安利：纽崔莱、直销与财富叙事的百年历史](https://www.xiaoyuzhoufm.com/episode/6b114a711cf81347ed800157 "No.230 🧴 安利一个安利：纽崔莱、直销、成功学与财富梦的百年往事") · [音频](https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/np2fRrKalJyjuxqkCrgrbAPzLPCY.m4a) | 2小时34分 | 未做 |
 | 2026-12-02 | [229｜中国相机简史：从海鸥相机到自动跟拍](https://www.xiaoyuzhoufm.com/episode/6b0fb1511cf81347ed7dcfba "No.229 📷 中国相机简史：从排队买海鸥，到镜头跟人走") · [音频](https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/nqbo4MVszm26a2tqG0Y9I6ZFi8pT.m4a) | 2小时19分 | 未做 |
 | 2026-11-25 | [No.228｜马拉松的历史、商业与大众跑步](https://www.xiaoyuzhoufm.com/episode/6b05be2f01b0ab432eddeff4 "No.228 🏃🏻 马拉松：跑步大时代") · [音频](https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/lrwfR0haJ7GTtjQoOMpJEFFth0GN.m4a) | 2小时40分 | 未做 |
 | 2026-11-18 | [No.227｜长虹：从彩电大王到新业务探索](https://www.xiaoyuzhoufm.com/episode/6afb0d32fe62f8f52c4c284f "No.227 📺 长虹往事：彩电大王今何在") · [音频](https://dts-api.xiaoyuzhoufm.com/track/62382c1103bea1ebfffa1c00/6afb0d32fe62f8f52c4c284f/media.xyzcdn.net/62382c1103bea1ebfffa1c00/lp9uZysxutAoplk8SqYbXp5ZD7Ug.m4a) | 1小时55分 | 未做 |
@@ -581,12 +584,14 @@
 <a id="show-shangye-jiushi-zheyang"></a>
 
 <details>
-<summary><strong>商业就是这样 · 25 条</strong></summary>
+<summary><strong>商业就是这样 · 27 条</strong></summary>
 
 [公开订阅](http://www.ximalaya.com/album/46587439.xml) · [更早单集索引](./wiki/show-indexes/shangye-jiushi-zheyang.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [特番｜豆包上车：汽车里的 AI 应用](https://www.ximalaya.com/sound/1040067961 "特番｜把豆包放进车里，拢共分几步？") | 50分钟 | 未做 |
+| 2026-12-10 | [285｜资生堂与奥乐齐：「平替」的商业争议](https://www.ximalaya.com/sound/1039758730 "Vol.285 资生堂起诉奥乐齐，“平替”带来的争议") | 48分钟 | 未做 |
 | 2026-12-04 | [特番｜海信视像李炜谈电视与新型显示技术](https://www.ximalaya.com/sound/1038016820 "特番｜当屏幕不只是电视，新型显示技术已经走到哪里了？") | 50分钟 | 未做 |
 | 2026-12-03 | [284｜佳明怎样从导航仪走进运动、航海与汽车市场](https://www.ximalaya.com/sound/1037662492 "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达和马用心率监测器？") | 38分钟 | 未做 |
 | 2026-11-27 | [特番｜张影：蛋白质设计与生物技术创业](https://www.ximalaya.com/sound/1035834278 "特番｜蛋白质的世界，比宇宙更大") | 57分钟 | 未做 |
@@ -618,12 +623,13 @@
 <a id="show-qizhulou"></a>
 
 <details>
-<summary><strong>起朱楼宴宾客 · 12 条 · 3 条有报告</strong></summary>
+<summary><strong>起朱楼宴宾客 · 13 条 · 3 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/ahng8d9qlywl) · [更早单集索引](./wiki/show-indexes/qizhulou.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-08 | [192｜昌明：AI 信贷与家庭借贷](https://www.xiaoyuzhoufm.com/episode/6b16cbc11cf81347ed86f179 "192.AI信贷：当“六个钱包”枯竭之后｜对话昌明") · [音频](https://media.xyzcdn.net/61dd99a47b29652ff572257b/nvgv3juPqk-0Vx2S3GzI-e22QAZ8.m4a) | 1小时59分 | 未做 |
 | 2026-12-01 | [191｜从百年抗癌史看创新药研发](https://www.xiaoyuzhoufm.com/episode/6b0c14344f8498e1dc5926a4 "191.想理解今日创新药，得先读懂百年抗癌史") · [音频](https://media.xyzcdn.net/61dd99a47b29652ff572257b/lsfyezfcRvi6SckGR8tcaNPAiIYL.m4a) | 1小时27分 | 未做 |
 | 2026-11-24 | [190｜人生攻略与算法时代的信息选择](https://www.xiaoyuzhoufm.com/episode/6afef1cfa4a79edf137bd588 "190.人生攻略为什么让人既受益又疲惫｜85后提问95后之算法纪特辑") · [音频](https://media.xyzcdn.net/61dd99a47b29652ff572257b/lmz2Gh-j1yRsTm6yWFUbqkEAdqKa.m4a) | 1小时12分 | 未做 |
 | 2026-11-17 | [189｜中尾武彦：日元、加息与日本企业出海](https://www.xiaoyuzhoufm.com/episode/6aea9c0d97726cd4675c7317 "189.日元、加息与日本企业的出海经验｜专访亚洲开发银行前行长中尾武彦") · [音频](https://dts-api.xiaoyuzhoufm.com/track/61dd99a47b29652ff572257b/6aea9c0d97726cd4675c7317/media.xyzcdn.net/61dd99a47b29652ff572257b/lowv9Gi-PCC-KnBWwWK1mhJXAbzw.m4a) | 1小时2分 | 未做 |
@@ -660,12 +666,13 @@
 <a id="show-erde-sancifang"></a>
 
 <details>
-<summary><strong>二的三次方 · 14 条</strong></summary>
+<summary><strong>二的三次方 · 15 条</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/8mwdbxbr4kck) · [更早单集索引](./wiki/show-indexes/erde-sancifang.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [170｜出名：被看见之后的经历与感受](https://www.xiaoyuzhoufm.com/episode/6b1a7ec38b841ef58e5e5915 "vol:170 “噫，好，我中了！”——聊聊出名") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/nhKuVruvfBAOfJW-D7iXFpyNQlZc.m4a) | 1小时21分 | 未做 |
 | 2026-12-05 | [169｜钝感与敏感：两种性格如何相处](https://www.xiaoyuzhoufm.com/episode/6b129f7d1cf81347ed81c29c "vol:169 钝感vs敏感 没头脑和不高兴") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/njtUUzAyY-jpziqhw358VNjljgje.m4a) | 1小时17分 | 未做 |
 | 2026-11-27 | [168｜喜剧演员的经历与彼此鼓励](https://www.xiaoyuzhoufm.com/episode/6b07fddfd234c4df10080965 "vol:168 嘿朋友！你也要加油啊！") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/lms_vkPDifrtdST_eGyRu008dTf2.m4a) | 2小时7分 | 未做 |
 | 2026-11-20 | [167｜自洽：怎样面对别人的评价与自己的怀疑](https://www.xiaoyuzhoufm.com/episode/6afec7ada4a79edf137bbf03 "vol:167 “感谢你的评价，但这跟我有什么关系呢？”——聊聊自洽") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/lmrB3jCHS2gKF8wXR7ZEek2mcuJi.m4a) | 1小时30分 | 未做 |
@@ -711,12 +718,14 @@
 <a id="show-tingdong-zhangsheng"></a>
 
 <details>
-<summary><strong>听懂涨声 · 12 条 · 1 条有报告</strong></summary>
+<summary><strong>听懂涨声 · 14 条 · 1 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/lulbgftcj6vw) · [更早单集索引](./wiki/show-indexes/tingdong-zhangsheng.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [市场回撤：全球投资者怎样面对波动](https://www.xiaoyuzhoufm.com/episode/6b202b128b841ef58e650b33 "比特币暴跌、AI退潮、美股回撤：四处挨打的全球投资者如何自处？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/nsmp96OaDd2zqRe_HArWIYOyOeLx.m4a) | 41分钟 | 未做 |
+| 2026-12-08 | [猫草：家庭生活与幸福感](https://www.xiaoyuzhoufm.com/episode/6b16dc9a1cf81347ed870a01 "对话猫草：当代家庭的幸福感消失了吗？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/nh58-AkYD_Y1L5ZBJNeTY2vGJJno.m4a) | 1小时18分 | 未做 |
 | 2026-11-30 | [生活与投资：时间安排和从容的底气](https://www.xiaoyuzhoufm.com/episode/6b0c0d858006ecbdc5fd387a "人生自在处：如果明天不用上班，你知道自己想做什么吗？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/ljnb6zoYKteZGXrJw68WQtsB9_n0.m4a) | 59分钟 | 未做 |
 | 2026-11-26 | [刘擎、携隐、香帅：金钱、自由与家庭责任](https://www.xiaoyuzhoufm.com/episode/6b0747fad234c4df10071d7a "钱给了我们多少自由，又留下了哪些难题？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/lmTPIatoTWFRB4AXNNpSlh6oY8-B.m4a) | 1小时6分 | 未做 |
 | 2026-11-19 | [Anthropic IPO：商业模式、资本预期与算力投资](https://www.xiaoyuzhoufm.com/episode/6afe7ee1a4a79edf137b90ca "Anthropic万亿IPO：一场AI狂欢，还是泡沫破裂前的最后盛宴？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/lriTgtWz8wN2csaGp-eXjpbmi3tw.m4a) | 1小时13分 | 未做 |
@@ -735,12 +744,13 @@
 <a id="show-liangjiangjun"></a>
 
 <details>
-<summary><strong>梁将军商业内参 · 2 条</strong></summary>
+<summary><strong>梁将军商业内参 · 3 条</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/xquy9a67l9vy) · [更早单集索引](./wiki/show-indexes/liangjiangjun.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [32｜绿的谐波：具身智能产业中的公司观察](https://www.xiaoyuzhoufm.com/episode/6b1fbfe08b841ef58e645ca9 "32 期｜中国具身智能最贵公司——绿的谐波") · [音频](https://media.xyzcdn.net/65814c66991e2ee608035f29/nusGBCl7J5y6-go6mEvnoXyTuW9z.m4a) | 15分钟 | 未做 |
 | 2026-11-10 | [31 期｜投资人为什么看不起小米](https://www.xiaoyuzhoufm.com/episode/6af19e2a5b7c4709bfe375ec "31 期｜为什么投资人看不起小米？那些你对小米最经典的误会") · [音频](https://dts-api.xiaoyuzhoufm.com/track/65814c66991e2ee608035f29/6af19e2a5b7c4709bfe375ec/media.xyzcdn.net/65814c66991e2ee608035f29/lg76I4BTrW8F1ZqW9LyPaM8dmc3-.m4a) | 15分钟 | 未做 |
 | 2026-09-22 | [Penny：品牌如何做好明星代言与娱乐营销](https://www.xiaoyuzhoufm.com/episode/6aae8f610916f6f8b445d5f0 "和赞意风犬娱乐创始人 Penny 聊聊，CMO 不可错过的娱乐八卦") · [音频](https://media.xyzcdn.net/65814c66991e2ee608035f29/ljSHfjrfpIcSA8ionnR09y6h610b.m4a) | 53分钟 | 未做 |
 
@@ -749,12 +759,16 @@
 <a id="show-luanfanshu"></a>
 
 <details>
-<summary><strong>乱翻书 · 9 条 · 3 条有报告</strong></summary>
+<summary><strong>乱翻书 · 13 条 · 3 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/yxuruh3f9mc4) · [更早单集索引](./wiki/show-indexes/luanfanshu.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [292｜即梦 AI：短剧、内容定制与创作者的新机会](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/noKh8g1tvAb2rds-3CNm5HtWaeG5.m4a) | 40分钟 | 未做 |
+| 2026-12-12 | [291｜潘乱：互联网时代的个人经历与职业选择](https://www.xiaoyuzhoufm.com/episode/6b1d0ad71cf81347ed8e65c2 "291.赶上一个大时代，然后呢？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nkovHJ3Wx5WuebaqGBwmxcwrlVmU.m4a) | 1小时18分 | 未做 |
+| 2026-12-10 | [290｜字节组织调整：算力分配与 AI 业务取舍](https://www.xiaoyuzhoufm.com/episode/6b1a8afb8b841ef58e5e6d18 "290.如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nivz6KN9LcBySqtqvT_MnYEZ_wEL.m4a) | 2小时4分 | 未做 |
+| 2026-12-09 | [281｜汽车内容创作：商业合作与行业变化](https://www.xiaoyuzhoufm.com/episode/6b1821a48b841ef58e5b67cb "281.都2027年了，汽车博主还好做吗？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nhegU4sd-NUARj8feiynsqtyOvhh.m4a) | 35分钟 | 未做 |
 | 2026-12-07 | [280｜AI Native 组织：个人提效怎样变成团队效率](https://www.xiaoyuzhoufm.com/episode/6b167afa1cf81347ed8659b6 "280.AI Native 时代，什么样的组织能跑得更快，什么样的打工人不会被落下？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nlj3lHh5c4g3CTwRfCXE3WSi8Nko.m4a) | 1小时11分 | 未做 |
 | 2026-12-02 | [279｜从张楠卸任剪映负责人谈字节的用人与调动](https://www.xiaoyuzhoufm.com/episode/6b101de78b841ef58e5151b6 "279.要有阵地意识，不要有领地意识丨从张楠卸任聊起") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/ni_qS3ZhJdU114HWCWsd9kIGjP8p.m4a) | 51分钟 | 未做 |
 | 2026-11-10 | [278｜红果 AI 漫剧：一个人、16 亿播放、七位数收入](https://www.xiaoyuzhoufm.com/episode/6af316b6b4a4e20202f7cbd2 "278.在红果做AI漫剧的人，是骆驼祥子吗？一个人、16亿播放、七位数收入") · [音频](https://dts-api.xiaoyuzhoufm.com/track/61358d971c5d56efe5bcb5d2/6af316b6b4a4e20202f7cbd2/media.xyzcdn.net/61358d971c5d56efe5bcb5d2/lhHrwpWMn7E-UNjT7WpXDixLlxGS.m4a) | 1小时8分 | [阅读报告](./reports/2026-11-10_luanfanshu_278-ai-comics.md) |
@@ -770,12 +784,13 @@
 <a id="show-wenrou-yidao"></a>
 
 <details>
-<summary><strong>温柔一刀 · 6 条</strong></summary>
+<summary><strong>温柔一刀 · 7 条</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/vmpr88xy7qqg) · [更早单集索引](./wiki/show-indexes/wenrou-yidao.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [153｜中国品牌出海：营销与经营安全感](https://www.xiaoyuzhoufm.com/episode/6b1ab3f51cf81347ed8bea85 "中国品牌出海，卖得越好越没底？安全感到底从哪来？&#124; Vol.153 和蓝标聊聊出海营销新解法") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/np12cVD2uE5c2LMdkUH7U-on7DhW.m4a) | 56分钟 | 未做 |
 | 2026-12-04 | [152｜SIINSIIN 林雅琳：从鲨鱼裤到多品类和线下门店](https://www.xiaoyuzhoufm.com/episode/6b1179a58b841ef58e53104b "哭都哭了，痛都痛了，还是想拿第一丨Vol.152 对话SIINSIIN联创林雅琳") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/ntI_vhTMb46OLq1z8cYN6v99QNsG.m4a) | 1小时8分 | 未做 |
 | 2026-11-26 | [151｜俊平：护肤品牌创业与用户信任](https://www.xiaoyuzhoufm.com/episode/6b06abaaa9729368a41aadc4 "千万粉丝博主俊平：我创业20年，基本上都是靠女人丨Vol.151 对谈俊平大魔王") · [音频](https://media.xyzcdn.net/61e795844675a08411f51310/lubKkicE6qNR4P9ZtBJJ_1jdz_2l.m4a) | 1小时31分 | 未做 |
 | 2026-11-13 | [Vol.150｜东阿阿胶与乐品乐茶：两个品牌争的同一件事](https://www.xiaoyuzhoufm.com/episode/6af5c68614d01a26f8a8f5b1 "八竿子打不着的两个品牌，争的其实是同一件事｜Vol.150 对话东阿阿胶、乐品乐茶") · [音频](https://dts-api.xiaoyuzhoufm.com/track/61e795844675a08411f51310/6af5c68614d01a26f8a8f5b1/media.xyzcdn.net/61e795844675a08411f51310/lhBiLmd92-vD2AvwDshVrUf6JCPc.m4a) | 1小时10分 | 未做 |
@@ -833,12 +848,13 @@
 <a id="show-quanxixi"></a>
 
 <details>
-<summary><strong>全嘻嘻 · 14 条</strong></summary>
+<summary><strong>全嘻嘻 · 15 条</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/ptewvlwcgb8n) · [更早单集索引](./wiki/show-indexes/quanxixi.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [视频｜桌面整理与工作效率](https://www.xiaoyuzhoufm.com/episode/6b1bd0431cf81347ed8d385e "【视频】价值5000元的「桌面整理术」，工作效率提升50%") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/noqBk0rXpzqb4Ar3Qlrx6eUao4UO.m4a) | 17分钟 | 未做 |
 | 2026-12-04 | [全嘻嘻记录阿娇胃部手术后的一天（视频）](https://www.xiaoyuzhoufm.com/episode/6b128d2e8b841ef58e545d4b "【视频】我，切掉胃，每天吃零食喝奶茶，全职生活") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/npbB9cCOK8ZP5cUIieHZiSuCTr6q.m4a) | 35分钟 | 未做 |
 | 2026-11-27 | [老刘的故事：农村女孩的求学与人生选择](https://www.xiaoyuzhoufm.com/episode/6b07964d640854f0e606c3d7 "【视频】我妈老刘的故事：80年代的乡状元，有一个学霸妈妈是怎样的体验") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/ltffHhEarxGFAN5K_zPKBKmfWux1.m4a) | 27分钟 | 未做 |
 | 2026-11-20 | [视频｜全职外公在北京做网约车司机的一天](https://www.xiaoyuzhoufm.com/episode/6afa858aa4a79edf1379f353 "【视频】我爸辞职来给我当全职外公，结果在北京当网约车司机了") · [音频](https://media.xyzcdn.net/60bd90dc2e2eec1ef1ca26bc/lr1whuqvj_7kmkBNhw4fTlPPEsEX.m4a) | 17分钟 | 未做 |
@@ -880,12 +896,13 @@
 <a id="show-sanwuhuan"></a>
 
 <details>
-<summary><strong>三五环 · 3 条</strong></summary>
+<summary><strong>三五环 · 4 条</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/m3dda867gh7j) · [更早单集索引](./wiki/show-indexes/sanwuhuan.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-14 | [236｜少楠：AI 带来的效率与轻松感](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9 "No.236 少楠：AI 让我们更轻松了吗？") · [音频](https://media.xyzcdn.net/5e280fab418a84a0461faa3c/nvvYsHX6pWQJL1ukBAfbr3wAgENX.m4a) | 57分钟 | 未做 |
 | 2026-11-27 | [No.235｜思文、姥爷：中年家庭的钱与照护](https://www.xiaoyuzhoufm.com/episode/6b084f9bd234c4df10088df2 "No.235 x 思文&amp;姥爷 ｜ 人到中年，家里的钱怎样安排才让人更心安？") · [音频](https://media.xyzcdn.net/5e280fab418a84a0461faa3c/lvEXWgAiFf_LBR8nz1qtsBwtR56i.m4a) | 1小时9分 | 未做 |
 | 2026-11-03 | [No.234｜捷克游记：城堡、银矿与酒馆](https://www.xiaoyuzhoufm.com/episode/6ae8bb1097726cd4675bbd9d "No.234 捷克游记：属于城堡、银矿与酒馆的波西米亚地图") · [音频](https://dts-api.xiaoyuzhoufm.com/track/5e280fab418a84a0461faa3c/6ae8bb1097726cd4675bbd9d/media.xyzcdn.net/5e280fab418a84a0461faa3c/lmCKv_XOcbjfcVCD5wbYTBAMuKwf.m4a) | 2小时9分 | 未做 |
 | 2026-09-11 | [No.233｜手机为什么折叠，苹果为什么跟进？](https://www.xiaoyuzhoufm.com/episode/6aa41efc492687f6aad88f7f "No.233 单口｜手机为什么要折叠？Apple 为什么要「跟风」？") · [音频](https://media.xyzcdn.net/5e280fab418a84a0461faa3c/llkUoSB_R2vQcWbB9AKiGl1dRpkS.m4a) | 1小时18分 | 未做 |
@@ -918,12 +935,14 @@
 <a id="show-huzuo-huyou"></a>
 
 <details>
-<summary><strong>忽左忽右 · 26 条 · 1 条有报告</strong></summary>
+<summary><strong>忽左忽右 · 28 条 · 1 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/cv4bkgpuglwp) · [更早单集索引](./wiki/show-indexes/huzuo-huyou.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [523｜刘歆益：青铜时代崩溃与地中海历史](https://www.xiaoyuzhoufm.com/episode/6b1bb70e1cf81347ed8d0d36 "523 考古学家刘歆益谈青铜时代大崩溃与「第一地中海」的覆亡") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nsv1g_VLR1ZXfax2ijtFM31DQJrl.m4a) | 1小时5分 | 未做 |
+| 2026-12-08 | [许振华：印尼与东南亚的音乐政治](https://www.xiaoyuzhoufm.com/episode/6b17bf158b841ef58e5ac5f8 "特辑｜群岛永不停息：许振华漫谈印尼与东南亚的音乐政治") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nuJiK0qXEf8OpHf9VJMQSl4YQKlG.m4a) | 1小时30分 | 未做 |
 | 2026-12-04 | [522｜曲柄睿谈班固家族、《汉书》与两汉豪族](https://www.xiaoyuzhoufm.com/episode/6b1277241cf81347ed8177a5 "522 曲柄睿谈班固家族的两汉沉浮：外戚、《汉书》与东汉豪族生态") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nn1zBEG9iArmLdTsVKR0fRQ_unsq.m4a) | 1小时44分 | 未做 |
 | 2026-12-01 | [521｜刘诗古谈鄱阳湖与长江中游的水上社会](https://www.xiaoyuzhoufm.com/episode/6b0e88341cf81347ed7c60b3 "521 码头争夺与开垦沙洲：刘诗古谈鄱阳湖与长江中游的水上社会") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/ntWIqn0axqf1OgHgwQHT5_lal50D.m4a) | 1小时23分 | 未做 |
 | 2026-11-27 | [520｜刘子超：旅行、阅读与地方经验](https://www.xiaoyuzhoufm.com/episode/6b092fcf8006ecbdc5f9bf9d "520 从「鬣狗之城」到「垮掉的一代」：与刘子超漫谈旅行与阅读") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/lrhH9ylKScwQC03nd9ASyJePKx_C.m4a) | 1小时12分 | 未做 |
@@ -956,12 +975,18 @@
 <a id="show-shengdong-zaokafei"></a>
 
 <details>
-<summary><strong>声动早咖啡 · 63 条</strong></summary>
+<summary><strong>声动早咖啡 · 69 条</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/q88qwmydeuw8) · [更早单集索引](./wiki/show-indexes/shengdong-zaokafei.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [山姆烘焙供应商开店与谷子市场变化](https://www.xiaoyuzhoufm.com/episode/6b1fd89e1cf81347ed91cafc "山姆烘焙供应商开店，国内谷子市场持续降温") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nkIjEnzS3DGbtj7mY5JE-vRfCgui.m4a) | 11分钟 | 未做 |
+| 2026-12-14 | [壹番屋易主：咖喱连锁的经营挑战](https://www.xiaoyuzhoufm.com/episode/6b1e8f781cf81347ed8fffa7 "「全球最大咖喱连锁」壹番屋易主，咖喱饭生意为何越来越难做？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nuGABQ0ZBN3voC5V8HPtOzE1fmzZ.m4a) | 17分钟 | 未做 |
+| 2026-12-11 | [咖啡豆｜麻辣烫为什么在日本受到欢迎](https://www.xiaoyuzhoufm.com/episode/6b1aba6c1cf81347ed8bf5f2 "咖啡豆｜「杨国福们」在东京大阪排起长队，麻辣烫为什么在日本火了起来？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/npXUV9JlHB5aAwXKlD7mO4WALQ0_.m4a) | 16分钟 | 未做 |
+| 2026-12-10 | [Lululemon 鞋类业务调整与新茶饮促销](https://www.xiaoyuzhoufm.com/episode/6b194f8d1cf81347ed8a19aa "Lululemon 砍掉鞋类业务，新茶饮年末密集进行促销") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nl2SwBjSsN3plUd_d2l2uReXelyr.m4a) | 11分钟 | 未做 |
+| 2026-12-09 | [Olive Young：韩国美妆集合店的消费吸引力](https://www.xiaoyuzhoufm.com/episode/6b18009c1cf81347ed8864c5 "美妆集合店成「韩国必逛」，Olive Young 为何能吸引全球消费者？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nqEK4TVKZQv_oAexmbVGm0vDc3Vi.m4a) | 18分钟 | 未做 |
+| 2026-12-08 | [烤串门店增长与耐克续约上海马拉松](https://www.xiaoyuzhoufm.com/episode/6b16b8001cf81347ed86caaf "国内烤串门店大幅增长，耐克与上海马拉松续约五年") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nneTjXbkvFqlsB40CWIy_I3qPoJn.m4a) | 10分钟 | 未做 |
 | 2026-12-07 | [Letterboxd：电影评分平台如何吸引新一代观众](https://www.xiaoyuzhoufm.com/episode/6b1562191cf81347ed8474bb "明星扎堆打卡「海外版豆瓣」，Letterboxd 如何从老牌影评网站中突围？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/noH58fvIS-gH6XW6V7delPAiLl0d.m4a) | 19分钟 | 未做 |
 | 2026-12-04 | [咖啡豆｜驾校降价，为什么学员没有增多](https://www.xiaoyuzhoufm.com/episode/6b1151d88b841ef58e52cb7b "咖啡豆｜驾校纷纷降价招生，为何等不来更多学员？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/njXKLXSaKIChtgT-WGoZK8O3RDJp.m4a) | 15分钟 | 未做 |
 | 2026-12-03 | [微短剧治理与首批智利车厘子的降价](https://www.xiaoyuzhoufm.com/episode/6b0ff6a41cf81347ed7e5007 "广电总局推进微短剧治理，今年首批智利车厘子价格跳水") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/np9Oz97YLgvnvQ5mJ4j7vGVQZSkV.m4a) | 12分钟 | 未做 |
@@ -1083,12 +1108,13 @@
 <a id="show-ready-go"></a>
 
 <details>
-<summary><strong>Ready Go · 3 条</strong></summary>
+<summary><strong>Ready Go · 4 条</strong></summary>
 
 [公开订阅](https://www.ximalaya.com/album/82119659.xml) · [更早单集索引](./wiki/show-indexes/ready-go.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-09 | [EP037｜伯克希尔：巴菲特在投资之外的成就](https://www.ximalaya.com/sound/1039658044 "EP037 伯克希尔：巴菲特最了不起的成就，可能不是投资") | 1小时31分 | 未做 |
 | 2026-11-30 | [EP036｜物业经济：收费、服务与商业循环](https://www.ximalaya.com/sound/1036728524 "EP036 物业经济：业主不想交，物业不想干，恶性商业螺旋有解吗？") | 1小时44分 | 未做 |
 | 2026-11-23 | [EP035｜公司控制权：股权、投票权与控制者利益](https://www.ximalaya.com/sound/1034875902 "EP035 控制权：从韩国财阀到扎克伯格，一个人可以“控制”一家公司？") | 1小时2分 | 未做 |
 | 2026-11-16 | [EP034｜HYROX：运动体验、商业模式与增长](https://www.ximalaya.com/sound/1032659244 "EP034 Hyrox：还能红多久？是资本的狂欢，还是普通人的运动KPI？") | 1小时8分 | 未做 |
@@ -1115,12 +1141,13 @@
 <a id="show-boluo-jiankang"></a>
 
 <details>
-<summary><strong>菠萝健康派 · 21 条 · 2 条有报告</strong></summary>
+<summary><strong>菠萝健康派 · 22 条 · 2 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/qe8egag9eycv) · [更早单集索引](./wiki/show-indexes/boluo-jiankang.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-14 | [145｜何继业：膝盖疼、跑步与爬山](https://www.xiaoyuzhoufm.com/episode/6b1ea0441cf81347ed902141 "何继业教授：膝盖疼就不能跑步、爬山？你可能搞反了！vol.145") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/nloLt0MqXEbMxL6HVunb3iw7asn1.m4a) | 1小时7分 | 未做 |
 | 2026-12-07 | [144｜吴拥真：耳鸣、听力与耳机使用](https://www.xiaoyuzhoufm.com/episode/6b140e481cf81347ed832fbf "吴拥真教授：耳鸣无小事，健康使用耳机记住这三点！vol.144") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/no-KMTpDyojoixCzIoWbIPTlCPfo.m4a) | 48分钟 | 未做 |
 | 2026-12-03 | [小 C 谈陪伴肺癌母亲九年的选择与告别](https://www.xiaoyuzhoufm.com/episode/6b1028dd8b841ef58e516538 "小C：「不怕死一点都不酷」，陪肺癌妈妈9年后，我对勇敢有了新理解") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/nqvCp4UrbphFDqfSlP7cNSpkBkTm.m4a) | 1小时3分 | 未做 |
 | 2026-11-30 | [142｜杨犇龙：结节的发现、判断与治疗讨论](https://www.xiaoyuzhoufm.com/episode/6b0b8d904f8498e1dc587b84 "杨犇龙教授：为什么越来越多人长结节？哪些需要切？vol.142") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/lhwPeHumDv-6U9ph5ZwMxOoCHB3D.m4a) | 1小时4分 | 未做 |
@@ -1148,12 +1175,13 @@
 <a id="show-shuoyi-jieyao"></a>
 
 <details>
-<summary><strong>说医解药 · 12 条 · 1 条有报告</strong></summary>
+<summary><strong>说医解药 · 13 条 · 1 条有报告</strong></summary>
 
 [公开订阅](https://feed.xyzfm.space/34eqplbv6ptd) · [更早单集索引](./wiki/show-indexes/shuoyi-jieyao.md)
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [97｜女子赛事资格：睾酮、基因与公平讨论](https://www.xiaoyuzhoufm.com/episode/6b1a0a3d1cf81347ed8ac78f "睾酮真的是天然兴奋剂吗？从测睾酮到测基因，女子赛事资格之争 Vol.97") · [音频](https://media.xyzcdn.net/675fed6284447b1bd047dc1b/nsdhtoO5A-k9Un_WAyU9AP3pF2N7.m4a) | 43分钟 | 未做 |
 | 2026-12-04 | [96｜血友病治疗史：从欧洲王室记录到新疗法](https://www.xiaoyuzhoufm.com/episode/6b0f418c8b841ef58e4ffab3 "血友病的150年：从欧洲皇室病到拉斯克奖突破 Vol.96") · [音频](https://media.xyzcdn.net/675fed6284447b1bd047dc1b/nkTXlCdPmTzrmH53MOzGB-AkoAVo.m4a) | 59分钟 | 未做 |
 | 2026-11-20 | [95｜小美事件调查通报：处理措施与试验监管](https://www.xiaoyuzhoufm.com/episode/6afdffdffe62f8f52c4d4e48 "小美事件调查结果公布：仇子龙被开除，哪些细节值得关注？Vol.95") · [音频](https://media.xyzcdn.net/675fed6284447b1bd047dc1b/lho-u0GBWXGRUKK0ZfyF44PRRxRK.m4a) | 32分钟 | 未做 |
 | 2026-11-13 | [Vol.94｜一位癫痫患者与 ChatGPT 的故事](https://www.xiaoyuzhoufm.com/episode/6af4712f3caef3b52f544dbc "彻底失效的安全护栏：一位癫痫患者与ChatGPT的故事 Vol.94") · [音频](https://dts-api.xiaoyuzhoufm.com/track/675fed6284447b1bd047dc1b/6af4712f3caef3b52f544dbc/media.xyzcdn.net/675fed6284447b1bd047dc1b/lpDmpYb1l4LAngNtt30BS_coQIXA.m4a) | 38分钟 | 未做 |
@@ -1175,9 +1203,11 @@
 
 ## 获取情况
 
-2026-12-07 按北京时间复查全部 57 档节目。13 档读取官方 RSS，42 档的订阅入口返回访问限制页后转到官方节目页，另有 2 档仅提供公开节目页。按单集 URL、归属节目、绝对发布日期和原始时长核对，保留以往历史记录。
+2026-12-15 按北京时间检查全部 57 档节目，均取得可用资料。13 档从官方 RSS 读取，42 档在 RSS 返回访问限制页后转到官方节目页，另有 2 档仅提供公开节目页。疯投圈原 HTTPS 入口首次超时，改从同站 HTTP 入口请求并重定向回原 RSS 后恢复。按单集 URL、归属节目、绝对发布日期和原始时长合并，保留以往历史记录。
 
-本次补入 8 期，8 个小宇宙音频入口都来自本期 enclosure，并以 HEAD 核实为 HTTP 200、audio/mp4。最近一周按北京时间覆盖 12 月 1—7 日。
+eacli 原文读取在本轮遇到服务配额不足，因此使用同一官方来源的只读 HTTP 备用方式；未打开浏览器或播放器。本次从上次检查前两天（12 月 5 日）补查至 12 月 15 日，新增 37 期；最近一周按北京时间覆盖 12 月 9—15 日。
+
+新增 31 个小宇宙音频入口均来自本期 enclosure，以 HEAD 核实为 HTTP 200、audio/mp4；没有下载完整音频。节目主题依据标题和官方说明概括，尚未收听的新条目不作为已核验结论。已有报告按 source_url/source_urls 与完成状态复核；两期 AI炼金术补齐了已确认同步发布的喜马拉雅来源元数据。
 
 ### 本时段未取得新单集的节目
 
@@ -1233,9 +1263,9 @@
 
 - 单集日期统一换算为北京时间，可能与旧索引或报告文件名相差一天；上面注明的历史保留项沿用旧索引日期。
 - 时长来自订阅或公开节目页，四舍五入到分钟；不足 5 分钟保留到秒。这里收录的是节目发布记录，包含串台、短节目和通知。
-- 「音频」来自同一期的官方公开资料。**2026-12-07** 对本轮新增的 **8 个**小宇宙音频入口进行了 HEAD 核验，均返回 HTTP 200 与 audio/mp4；地址取自本期页面的 enclosure，未下载完整音频。其余旧入口沿用此前 RSS 核验记录。
+- 「音频」来自同一期的官方公开资料。**2026-12-15** 对本轮新增的 **31 个**小宇宙音频入口进行了 HEAD 核验，均返回 HTTP 200 与 audio/mp4；地址取自本期页面的 enclosure，未下载完整音频。其余旧入口沿用此前核验记录。
 - 首次补录从 2026-09-02 开始；更早的单集继续查[详细索引](./wiki/show-indexes/)。以后查询会追加新条目、补报告链接，旧条目继续保留。
 - 获取失败的节目留到下次继续检查；拿到新数据后补齐条目和来源说明。
-- RSS 和备用节目页先通过 eacli 读取原文；读取中断时才解析同一官方来源。42 档 RSS 的访问缺口如上说明，页面日期取绝对 pubDate，不采用相对时间。
+- RSS 和备用节目页优先通过 eacli 读取原文；配额、截断或访问失败时解析同一官方来源。本轮 42 档 RSS 的访问缺口由官方节目页补齐，页面日期取绝对 pubDate，不采用相对时间。
 
 [查看精选节目与更新规则](./wiki/curated-podcasts.md#查看近期更新) · [回到顶部](#小宇宙精选播客历史速看表)

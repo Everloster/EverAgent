@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "podcast-worker-coverage-review",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960",
+  "producer": "eacli transcription remote silent worker",
+  "client_version": "12.1.72",
+  "backend": "mlx-qwen3-asr",
+  "audio_playback": false,
+  "interactive_browser": false,
+  "media_bytes": 61766828,
+  "media_sha256": "94cac6ef9a0c70406d8329b25f53292f7de7d274b29bd7a80c98de4f4cea32dc",
+  "original_transcript_ref": "sha256:71ab78b2464b1786acc5d04c37cc089363fdba169d4c2723d2429bfe306087df",
+  "original_transcript_bytes": 65146,
+  "format_copy_ref": "sha256:1122c55b4cf8142d8065910ccb2470fc2364179c53845628b03912a025e39662",
+  "polished_ref": "sha256:8094a0e640b0d73337df9c1b886b7ffcc92d67e9f8417705f76f96f4ab9da9f0",
+  "polished_bytes": 65110,
+  "quality": {
+    "audio_duration_seconds": 3815.573,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 13,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 3815.404,
+    "max_consecutive_identical": 2,
+    "max_gap_seconds": 6,
+    "max_overlap_seconds": 0,
+    "overlapping_segments": 0,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 0.169,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "zero-duration-segments-review-required"
+    ],
+    "zero_duration_segments": 1083
+  },
+  "aligned_segments": 19253,
+  "review": {
+    "full_text_read": true,
+    "all_chunk_boundaries_read": true,
+    "head_and_tail_read": true,
+    "zero_duration_max_contiguous": 3,
+    "interpretation": "zero-duration word/character alignments remain; surrounding text readable; no claim of word-level accuracy",
+    "format_copy_scope": "only input-chunk timestamp syntax changed; original text preserved",
+    "polish_scope": "full-text conservative corrections and sentence paragraphs; unresolved terms marked [?]",
+    "service_status_preserved": "needs_review"
+  }
+}

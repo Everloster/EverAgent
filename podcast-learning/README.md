@@ -5,6 +5,7 @@
 ## 阅读与订阅
 
 - [小宇宙精选播客](./PODCAST_UPDATES.md)按节目列出近期各期的主题、时长和学习报告。
+- [顶尖技术播客](./TECH_PODCAST_UPDATES.md)按技术深挖、前沿信号和其它相关更新查看中英文 AI 节目。
 - [主题 Wiki](./wiki/index.md)串联报告、概念和人物，[节目索引](./wiki/show-indexes/)适合按节目回看。
 - [精选节目与订阅源](./wiki/curated-podcasts.md)记录节目介绍和订阅入口。技术播客渠道由[技术播客雷达](./skills/ai-tech-podcast-radar/SKILL.md)维护。
 
