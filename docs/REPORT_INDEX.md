@@ -18,6 +18,7 @@
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | podcast-learning |
+| 2026-12-15 | [ATOMesh：编码 Agent 的缓存容量与预填充／解码分离](../ai-learning/reports/knowledge_reports/ATOMesh_%E7%BC%93%E5%AD%98%E5%AE%B9%E9%87%8F%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%B9%B6%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | ai-learning |
 | 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | ai-learning |
@@ -31,9 +32,8 @@
 | 2026-12-04 | [MiniMax M4：在算力约束下把智能往前推，78 页技术报告实际写了什么](../ai-learning/reports/knowledge_reports/MiniMax_M4_%E7%AE%97%E5%8A%9B%E7%BA%A6%E6%9D%9F%E4%B8%8B%E7%9A%84%E6%99%BA%E8%83%BD%E5%89%8D%E6%B2%BF_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261204.md) | ai-learning |
 | 2026-12-04 | [AI 行业日报 · 2026-12-04](../web-surfing/reports/ai-news-daily-2026-12-04.md) | web-surfing |
 | 2026-12-03 | [AI 行业日报 · 2026-12-03](../web-surfing/reports/ai-news-daily-2026-12-03.md) | web-surfing |
-| 2026-12-02 | [顾全全谈 AI 制药：scaling 怎样从训练规律走到实验闭环](../podcast-learning/reports/2026-11-19_%E6%99%9A%E7%82%B9%E8%81%8A_189_ai-drug-scaling.md) | podcast-learning |
 
-## 🤖 AI Learning（279 篇）
+## 🤖 AI Learning（280 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
@@ -45,6 +45,7 @@
 | 2026-12-15 | [FastFrames：响应延迟、像素解码与 KV 修复](../ai-learning/reports/knowledge_reports/FastFrames_%E5%93%8D%E5%BA%94%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%8E%A8%E7%90%86%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `fastframes`, `video-diffusion`, `interactive-latency`, `kv-cache`, `vae`, `context-parallelism` |
 | 2026-12-15 | [Chronos-3：文本条件、概率聚合与预测证据](../ai-learning/reports/knowledge_reports/Chronos3_%E6%96%87%E6%9C%AC%E6%9D%A1%E4%BB%B6%E4%B8%8E%E8%81%9A%E5%90%88%E9%A2%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `chronos-3`, `time-series`, `forecast-steering`, `quantile`, `data-leakage` |
 | 2026-12-15 | [CUGA 的 Harness 配置：工具筛选、逐步执行与评测边界](../ai-learning/reports/knowledge_reports/CUGA_%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE%E4%B8%8E%E9%80%90%E6%AD%A5%E6%89%A7%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `cuga`, `harness-engineering`, `tool-selection`, `function-calling`, `vakra`, `grounding` |
+| 2026-12-15 | [ATOMesh：编码 Agent 的缓存容量与预填充／解码分离](../ai-learning/reports/knowledge_reports/ATOMesh_%E7%BC%93%E5%AD%98%E5%AE%B9%E9%87%8F%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%B9%B6%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `atomesh`, `prefill-decode`, `coding-agent`, `kv-cache`, `context-parallel`, `benchmark` |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | `minimax-code`, `agent-harness`, `token-efficiency`, `attention-efficiency`, `leverage-efficiency`, `tool-search` |
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | `perplexity`, `cross-entropy`, `compression`, `scaling-laws`, `emergent-capabilities`, `research-acceleration` |
 | 2026-12-07 | [/goal 深度解析：Claude Code 与 Codex 的持续执行、完成判定与恢复机制](../ai-learning/reports/knowledge_reports/Goal%E5%91%BD%E4%BB%A4_Claude_Code%E4%B8%8ECodex_%E6%8C%81%E7%BB%AD%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%AE%8C%E6%88%90%E5%88%A4%E5%AE%9A_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261207.md) | `goal_mode`, `agent_harness`, `claude_code`, `codex`, `agent_evaluation`, `long_running_tasks` |
