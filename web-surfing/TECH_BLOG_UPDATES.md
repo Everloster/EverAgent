@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**92 篇已学习**，**11 篇有相关报告**，**605 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**93 篇已学习**，**11 篇有相关报告**，**604 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 6 篇 |
+| [2026-12](#m202612) | 65 篇 | 7 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -174,9 +174,9 @@
 </details>
 
 <details>
-<summary><strong>Google DeepMind · 2 篇</strong></summary>
+<summary><strong>Google DeepMind · 2 篇 · 1 篇已学习</strong></summary>
 
-- **12-01** [让科研 Agent 整理数据，并逐条核对引用是否支持论点](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity "Accurate scientific data curation and citation verification with Google Antigravity") · 未做
+- **12-01** [让科研 Agent 整理数据，并逐条核对引用是否支持论点](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity "Accurate scientific data curation and citation verification with Google Antigravity") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/科研数据整理_来源定位与引用蕴含_深度解析_20261215.md)
 
   DeepMind 以 Dataset Curator 和 Citation Checker 两项工具演示，一条用于整理文献中的数据，另一条把文稿中的主张与所引证据逐项对照。
 
