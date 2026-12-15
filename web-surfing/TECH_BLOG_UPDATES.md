@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**88 篇已学习**，**11 篇有相关报告**，**609 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**89 篇已学习**，**11 篇有相关报告**，**608 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 2 篇 |
+| [2026-12](#m202612) | 65 篇 | 3 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -157,9 +157,9 @@
 </details>
 
 <details>
-<summary><strong>Anthropic · 3 篇</strong></summary>
+<summary><strong>Anthropic · 3 篇 · 1 篇已学习</strong></summary>
 
-- **12-04** [Anthropic 公布预训练损失曲线，讨论怎样衡量前沿能力](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier "Measuring model capabilities for pacing the frontier") · 未做
+- **12-04** [Anthropic 公布预训练损失曲线，讨论怎样衡量前沿能力](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier "Measuring model capabilities for pacing the frontier") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/前沿开发节奏_损失指标与激励偏移_深度解析_20261215.md)
 
   Jared Kaplan 回应用预训练损失衡量模型进展的提议，分析这种指标能反映什么，以及它在后训练、可监测性和安全判断上仍缺少哪些信息。
 

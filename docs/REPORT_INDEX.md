@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-15 | [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](../ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | ai-learning |
 | 2026-12-11 | [AI 行业日报 · 2026-12-11](../web-surfing/reports/ai-news-daily-2026-12-11.md) | web-surfing |
@@ -31,12 +32,12 @@
 | 2026-12-02 | [Olmicro：用小模型研究训练规律，怎样读懂混合架构与开放复现](../ai-learning/reports/knowledge_reports/Olmicro_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [Namazu Small：30B 模型超过 120B 平均分，究竟赢在哪里](../ai-learning/reports/knowledge_reports/Namazu_Small_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 | 2026-12-02 | [Mass Spec Skills：科学 Agent 怎样把工具分数变成可审查的化学证据](../ai-learning/reports/knowledge_reports/Mass_Spec_Skills_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
-| 2026-12-02 | [Granite Docling V2：让文档结构进入生成目标，怎样读懂精度与速度](../ai-learning/reports/knowledge_reports/Granite_Docling_V2_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261202.md) | ai-learning |
 
-## 🤖 AI Learning（272 篇）
+## 🤖 AI Learning（273 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-15 | [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](../ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `pretraining`, `perplexity`, `reinforcement-learning`, `capability-evaluation`, `frontier-governance`, `monitorability` |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | `alignment`, `evaluation`, `eval-awareness`, `deployment-simulation`, `adversarial-auditing`, `monitoring` |
 | 2026-12-12 | [MiniMax Code 的三层效率：完成任务以后，还要算哪些成本](../ai-learning/reports/knowledge_reports/MiniMax_Code_Harness%E4%B8%89%E5%B1%82%E6%95%88%E7%8E%87_%E8%A7%86%E9%A2%91%E4%B8%8E%E8%AE%BA%E6%96%87%E5%AD%A6%E4%B9%A0_20261212.md) | `minimax-code`, `agent-harness`, `token-efficiency`, `attention-efficiency`, `leverage-efficiency`, `tool-search` |
 | 2026-12-10 | [困惑度与智能：从预训练损失到能力跃迁与安全上限](../ai-learning/reports/knowledge_reports/%E6%8B%86%E4%B9%A6_%E5%9B%B0%E6%83%91%E5%BA%A6%E4%B8%8E%E6%99%BA%E8%83%BD_20261210.md) | `perplexity`, `cross-entropy`, `compression`, `scaling-laws`, `emergent-capabilities`, `research-acceleration` |
