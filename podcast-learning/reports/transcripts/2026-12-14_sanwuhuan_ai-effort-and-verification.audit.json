@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9",
+  "source_ref": "sha256:6bbc8510dc5191fb3cc18153acbde1ed23317a8660dd0dd15aefb46e48d60c91",
+  "polished_source_ref": "sha256:ff07e2c0dcb0f5295b61b8c350b6cb29827b4766442771fdb540139cf07e31ff",
+  "audit": {
+    "scope": "combined-input-coverage-not-word-accuracy",
+    "full_input_coverage": true,
+    "duration_seconds": 3448.277313,
+    "input_ranges": 52,
+    "input_gaps": [],
+    "original_status": "failed",
+    "repair_statuses": [
+      "completed",
+      "needs_review",
+      "completed",
+      "needs_review",
+      "completed",
+      "needs_review",
+      "needs_review",
+      "completed",
+      "needs_review",
+      "needs_review",
+      "completed",
+      "needs_review",
+      "needs_review"
+    ],
+    "aligned_segments": 19350,
+    "zero_duration_segments": 1051,
+    "tail_gap_seconds": 2.667312999999922,
+    "word_accuracy": "unverified",
+    "empty_initial_text_seconds": 26.6,
+    "input_rounding_tolerance_seconds": 0.001,
+    "max_positive_input_boundary_gap_seconds": 0.0004166666666947094,
+    "last_input_end_to_media_end_seconds": 0.00031300000000555883
+  },
+  "native_source_refs": {
+    "p05.transcript.txt": "369b1a4d7e300c970138b8e4a70e730d71bb3d91365717493dae922700d3571f",
+    "p05.segments.json": "2f913c0e32b3f43c947c596060c50aed162bdc8fff361b4a7c3f96f7b6005e55",
+    "p05.collected-all.json": "7c5509a9bc877214ca74e4a6181819e51ad71eaa12c371364b1badb951cbfb2b"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:ff07e2c0dcb0f5295b61b8c350b6cb29827b4766442771fdb540139cf07e31ff",
+    "initial_difference_groups": 45,
+    "difference_scope": "All body differences reviewed: source-supported names, recognizable ASR terms and uncertainty markers; no narrative abridgment or changes to source negations, personal estimates or native failure status.",
+    "final_difference_groups": 45,
+    "difference_count_method": "Sum of per-input-chunk character-level non-equal SequenceMatcher opcodes after removing whitespace; autojunk=false; excludes editorial preface, navigation headings and empty-source marker."
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "reviewer": "independent_subagent",
+    "scope": "Report fidelity, attribution, research boundaries, full combined transcript reading, all polished body differences and native evidence preservation; not word-level audio verification.",
+    "reviewed_source_urls": [
+      "https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9",
+      "https://addyosmani.com/blog/cognitive-surrender/",
+      "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "https://metr.org/blog/2026-02-24-uplift-update/"
+    ],
+    "checks": {
+      "raw_to_normalized_all_52_bodies_equal_ignoring_whitespace": true,
+      "all_52_polished_navigation_headers_match_normalized": true,
+      "empty_initial_text_preserved_without_fabrication": true,
+      "all_polished_body_difference_groups_reviewed": 45,
+      "immutable_native_hashes_unchanged": true,
+      "aligned_segments_and_native_statuses_preserved": true
+    },
+    "changes": [
+      "Attributed the episode three-part framing to the host; distinguished Addy Osmani offloading/surrender discussion and its attribution to Shaw and Nave.",
+      "Replaced the shownotes-only whiteboard example with the transcript-supported mockup/demo workflow; retained the unlocated shownotes example as a source limitation.",
+      "Corrected the information and personal-note navigation to 40–45 minutes; marked METR as supplementary research and preserved historical and selection-bias limits.",
+      "Added uncertainty markers to two Fable mentions and one Grokbot mention; did not identify them as verified products.",
+      "Added an author-distilled thesis and completed status after independent source review; clarified millisecond input-range rounding tolerance."
+    ],
+    "remaining_limits": [
+      "Original job remains failed; native recovery needs_review warnings and discarded attempts are preserved.",
+      "First 26.6 seconds have empty native text; word accuracy, joins, uncertain terms and lyrics have not been checked by full audio replay.",
+      "Input coverage within 1 ms rounding tolerance does not establish word accuracy; 1051 of 19350 aligned segments have zero duration and the aligned tail gap is about 2.667313 seconds.",
+      "Company outcomes, disputed illustrations and game assets are not independently verified; eight branches and 90% verification time are individual examples.",
+      "AI-assisted shownotes reach 59:40 while measured media is about 57:28; the whiteboard example was not located in the combined transcript, and these discrepancies remain unresolved.",
+      "Referenced original cognitive-reasoning papers and METR datasets were not fully read or reanalyzed; the 2025 study is historical and the 2026 update is not a reliable current uplift estimate."
+    ]
+  }
+}
