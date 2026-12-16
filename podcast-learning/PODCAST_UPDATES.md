@@ -88,7 +88,7 @@
 | 2026-12-11 | 二的三次方 | [170｜出名：被看见之后的经历与感受](https://www.xiaoyuzhoufm.com/episode/6b1a7ec38b841ef58e5e5915 "vol:170 “噫，好，我中了！”——聊聊出名") · [音频](https://media.xyzcdn.net/64bf965274d8c90965c62fff/nhKuVruvfBAOfJW-D7iXFpyNQlZc.m4a) | 1小时21分 | 未做 |
 | 2026-12-10 | 声动早咖啡 | [Lululemon 鞋类业务调整与新茶饮促销](https://www.xiaoyuzhoufm.com/episode/6b194f8d1cf81347ed8a19aa "Lululemon 砍掉鞋类业务，新茶饮年末密集进行促销") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nl2SwBjSsN3plUd_d2l2uReXelyr.m4a) | 11分钟 | 未做 |
 | 2026-12-10 | 商业就是这样 | [285｜资生堂与奥乐齐：「平替」的商业争议](https://www.ximalaya.com/sound/1039758730 "Vol.285 资生堂起诉奥乐齐，“平替”带来的争议") | 48分钟 | 未做 |
-| 2026-12-10 | 卫诗婕｜漫谈Light the Star | [97｜李楠：AI 对硬件成本、产品与商业的影响](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8 "97.2026 年终复盘系列【1】：消失的中间层：AI 正在改写的硬件与商业世界｜对话怒喵李楠") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/nigjTaL3cFMXFh9_zqRlNpWG_Utu.m4a) | 1小时36分 | 未做 |
+| 2026-12-10 | 卫诗婕｜漫谈Light the Star | [97｜李楠：AI 对硬件成本、产品与商业的影响](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8 "97.2026 年终复盘系列【1】：消失的中间层：AI 正在改写的硬件与商业世界｜对话怒喵李楠") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/nigjTaL3cFMXFh9_zqRlNpWG_Utu.m4a) | 1小时36分 | [阅读报告](./reports/2026-12-10_mantan_ai-hardware-and-middle-layers.md) |
 | 2026-12-10 | 乱翻书 | [290｜字节组织调整：算力分配与 AI 业务取舍](https://www.xiaoyuzhoufm.com/episode/6b1a8afb8b841ef58e5e6d18 "290.如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nivz6KN9LcBySqtqvT_MnYEZ_wEL.m4a) | 2小时4分 | 未做 |
 
 </details>
@@ -449,7 +449,7 @@
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-12-10 | [97｜李楠：AI 对硬件成本、产品与商业的影响](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8 "97.2026 年终复盘系列【1】：消失的中间层：AI 正在改写的硬件与商业世界｜对话怒喵李楠") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/nigjTaL3cFMXFh9_zqRlNpWG_Utu.m4a) | 1小时36分 | 未做 |
+| 2026-12-10 | [97｜李楠：AI 对硬件成本、产品与商业的影响](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8 "97.2026 年终复盘系列【1】：消失的中间层：AI 正在改写的硬件与商业世界｜对话怒喵李楠") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/nigjTaL3cFMXFh9_zqRlNpWG_Utu.m4a) | 1小时36分 | [阅读报告](./reports/2026-12-10_mantan_ai-hardware-and-middle-layers.md) |
 | 2026-11-23 | [96｜卫哲：Agent 怎样改变购物入口与电商生意](https://www.xiaoyuzhoufm.com/episode/6b0153ef77e5b18a3330994c "96.这次不聊双 11，和卫哲聊聊 Agent 背后颠覆式的购物革命｜2026 双 11 特辑") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/lhNEcjdubAS7kg26I0Bxsw-TaEwu.m4a) | 1小时26分 | [阅读报告](./reports/2026-11-23_mantan_96_weizhe-agent-commerce.md) |
 | 2026-11-20 | [95｜Anthropic 上市与下一轮模型竞争的行业解读](https://www.xiaoyuzhoufm.com/episode/6afffc3efe62f8f52c4e1573 "95.Anthropic 上市，看懂超级智能第一股 ：大模型的「大结果」、乘法因子，与下一场模型竞赛") · [音频](https://media.xyzcdn.net/6627fda4b56459544087d86a/lo0bIWvMS-CIpdAyaYcYXht3ZJsq.m4a) | 1小时34分 | 未做 |
 | 2026-11-17 | [94｜林达华：中国 AI 从追赶走向原创](https://www.xiaoyuzhoufm.com/episode/6afb4152a4a79edf137a54ad "94.中国 AI 从追赶到原创，真正的难题是什么？｜与商汤林达华的 3 小时访谈") · [音频](https://dts-api.xiaoyuzhoufm.com/track/6627fda4b56459544087d86a/6afb4152a4a79edf137a54ad/media.xyzcdn.net/6627fda4b56459544087d86a/lswDmPTXOz2kbqbYqHniHpJVs8JT.m4a) | 2小时34分 | 未做 |

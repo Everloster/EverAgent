@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8",
+  "source_ref": "sha256:30d344a279ab02236e05e00c745d6d91b7c29b1471770d8531baeab7f193fd71",
+  "polished_source_ref": "sha256:07a3fd9dd3bc8ddc5b4fee2fdf38db787288475aab24f2116a40748338acddf8",
+  "audit": {
+    "audio_duration_seconds": 5755.879,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 20,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 5742.136,
+    "max_consecutive_identical": 5,
+    "max_gap_seconds": 4.16,
+    "max_overlap_seconds": 0,
+    "overlapping_segments": 0,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 13.742,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "tail-coverage-unverified",
+      "zero-duration-segments-review-required",
+      "consecutive-repetition"
+    ],
+    "zero_duration_segments": 1138
+  },
+  "native_source_refs": {
+    "transcript": "sha256:5b1f4c689f509d51b6a086b79d8c49e41905a9931a738466ffd29a32290d7d14",
+    "segments": "sha256:8a320759233719613ff11fa34803ab55df611531eb241288b1807b93c3c8b457"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:07a3fd9dd3bc8ddc5b4fee2fdf38db787288475aab24f2116a40748338acddf8",
+    "difference_review": "passed-for-report-fidelity-not-word-accuracy",
+    "word_accuracy": "unverified",
+    "initial_difference_groups": 95,
+    "final_difference_groups": 87,
+    "difference_count_method": "Sum of per-input-chunk character-level non-equal SequenceMatcher opcodes after removing whitespace; autojunk=false; excludes editorial preface and navigation headings.",
+    "difference_scope": "All body differences reviewed: official-note-supported names, recognizable terms, removed misplaced promise markers, and preserved uncertain entity or factual claims. Source numbers, forecasts, speaker disagreements and original native warnings remain unchanged."
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "reviewer": "independent_subagent",
+    "scope": "Full twenty-block transcript and polished differences, official episode notes, Apple technical specifications, Plaud specification/quota/privacy-consent sections, ESP-IDF getting-started document, report mechanisms and claim boundaries; no word-level audio or hardware/manufacturing reproduction.",
+    "reviewed_source_urls": [
+      "https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8",
+      "https://www.apple.com/mac-studio/specs/",
+      "https://www.plaud.ai/products/plaud-note",
+      "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/"
+    ],
+    "source_reading_scope": {
+      "episode": "Full transcript, all body differences and official main shownotes; not a word-by-word audio replay",
+      "apple": "Full Mac Studio technical specifications read; certain M5 Ultra configurations support 512GB unified memory, not all configurations or a verified business strategy",
+      "plaud": "Main Plaud Note specs, Starter quota and privacy/consent FAQ sections read; not all commercial reviews or empirical service outcomes",
+      "esp_idf": "Full v6.1.1 ESP32 getting-started document read; SDK access is not evidence of a fully open chip design",
+      "denied_product_pages": "Recorded Ray-Ban and Espressif product-page access denials are not content evidence; readable official ESP-IDF is used for its limited scope"
+    },
+    "checks": {
+      "raw_to_normalized_all_20_bodies_equal_ignoring_whitespace": true,
+      "all_20_polished_navigation_headers_match_normalized": true,
+      "input_ranges_cover_media_within_1ms_tolerance": true,
+      "last_input_end_seconds": 5755.878,
+      "last_input_end_to_media_end_seconds": 0.0010000000002037268,
+      "all_polished_body_difference_groups_reviewed": 87,
+      "misplaced_promise_markers_removed": 13,
+      "immutable_native_hashes_unchanged": true,
+      "original_native_quality_object_preserved_exactly": true,
+      "aligned_segments": 27576,
+      "zero_duration_segments": 1138,
+      "overlapping_segments": 0,
+      "maximum_identical_segment_text_run": 5,
+      "recomputed_tail_gap_from_rounded_fields_seconds": 13.742999999999483,
+      "native_tail_gap_seconds": 13.742,
+      "tail_gap_difference_seconds": 0.000999999999482526
+    },
+    "rounding_note": "The final input range ends at 5755.878s while the rounded media duration is 5755.879s. Subtracting rounded media and last-aligned-end fields gives about 13.743s, about 1ms from the original 13.742s native tail field. Original native fields and warnings are preserved; no retranscription was run.",
+    "changes": [
+      "Removed 13 misplaced markers inside promise and restored the official-note-supported barbell term; marked the native ESP32-as-company claim and uncertain incidental names without inventing speech.",
+      "Separated prototype, manufacturing and continuing service acceptance; treated USD1000 OS rewriting and 500x software efficiency as guest assumptions rather than budgets or results.",
+      "Limited the finite-output energy argument to possible reduction of autoregressive decoding; tool labels/arguments, input processing, sensors and communication still require measurement.",
+      "Specified the ideal decimal arithmetic for 35B parameters at 4 bits as 17.5 billion bytes, excluding quantization metadata, cache, activations and runtime.",
+      "Separated Plaud Note 30-hour recording, 64GB storage and 300-minute monthly Starter transcription quota, and kept Apple specifications distinct from strategy.",
+      "Preserved the hosts standardized-product social-value objection, Always On boundary question and unsupported-story challenge, with Promise/Delivery claims and numbers kept as discussion.",
+      "Explicitly labeled the middle-layer table as report analysis, kept financing/sales/manufacturing-region/tax/success-rate/time-horizon claims unverified, and added a distilled thesis and completed status."
+    ],
+    "remaining_limits": [
+      "All twenty native chunks remain needs_review; 1138 zero-duration segments, a maximum identical-text run of five, original gap/tail warnings and the original 13.742-second tail field remain unchanged. Structural coverage is not word accuracy.",
+      "The rounded input/media endpoint and tail subtraction differ by about 1ms as recorded separately; no original transcription artifact was changed or retranscription performed.",
+      "No full word-by-word audio replay was performed; uncertain product names and original numerical or future-tense claims remain marked or limited.",
+      "Company sales, development periods, monetary costs, crowdfunding amounts, Apple regional manufacturing/yield, tax/policy claims, success rates and 5–15 year forecasts were not independently verified and are not factual benchmarks.",
+      "USD1000 OS rewriting, 500x software improvement, standardized-product decline, Voice First/Always On inevitability and Promise/Delivery probabilities are interview judgments, not measured outcomes.",
+      "Fixed output does not establish whole-device energy savings. The 35B/4-bit arithmetic is an ideal weight-storage calculation, not a device or inference benchmark.",
+      "Apple memory and Plaud recording/storage/quota values are manufacturer specifications, not measured model speed, service quality or confirmed company strategy; privacy FAQ statements are not a legal judgment.",
+      "The Ray-Ban and Espressif product pages were denied and do not supply evidence. ESP-IDF documents software development, not complete chip openness.",
+      "No hardware, edge-model, firmware, manufacturing, finance, supply-chain or community-success experiment was performed; the report cost and middle-layer frameworks are analysis under stated conditions."
+    ]
+  }
+}

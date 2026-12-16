@@ -9,6 +9,7 @@
 |------|------|------|
 | 2026-12-16 | [硅谷101谈 AI 安全：密码学、Agent 权限与认知自主权](../podcast-learning/reports/2026-12-08_siliconvalley101_ai-safety-coexistence.md) | podcast-learning |
 | 2026-12-16 | [沈爱翔谈 SaaS 与 AI：从业务记录到可承担责任的经营执行](../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | podcast-learning |
+| 2026-12-16 | [李楠谈 AI 硬件：开发、制造与持续交付中的中间层](../podcast-learning/reports/2026-12-10_mantan_ai-hardware-and-middle-layers.md) | podcast-learning |
 | 2026-12-16 | [更强底座还需要持续学习吗：区分记忆、权重与可验证的经验](../podcast-learning/reports/2026-12-06_linkstart_continual-learning-and-foundation-models.md) | podcast-learning |
 | 2026-12-16 | [少楠谈 AI 与轻松：生成提速之后的验收、决策与认知责任](../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | podcast-learning |
 | 2026-12-16 | [即梦 AI 谈完整作品：模型控制、创作工作室与有效交付成本](../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | podcast-learning |
@@ -31,7 +32,6 @@
 | 2026-12-15 | [TorchCodec 1.0：媒体流水线、自动调优与完整性](../ai-learning/reports/knowledge_reports/TorchCodec_%E5%AA%92%E4%BD%93%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [NVIDIA NIM 调优：吞吐收益、延迟约束与配置证据](../ai-learning/reports/knowledge_reports/NIM_%E8%BF%90%E8%A1%8C%E6%97%B6%E8%B0%83%E4%BC%98%E4%B8%8E%E5%90%9E%E5%90%90%E7%BA%A6%E6%9D%9F_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
-| 2026-12-15 | [Jev 与可编程智能：校准决策、类型边界和单位成本的真实含义](../podcast-learning/reports/2026-12-06_cognitive-revolution_jev-calibrated-decisions.md) | podcast-learning |
 
 ## 🤖 AI Learning（285 篇）
 
@@ -448,12 +448,13 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（182 篇）
+## 🎙️ Podcast Learning（183 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-16 | [硅谷101谈 AI 安全：密码学、Agent 权限与认知自主权](../podcast-learning/reports/2026-12-08_siliconvalley101_ai-safety-coexistence.md) | `ai-safety`, `post-quantum-cryptography`, `agent-permissions`, `evaluation-awareness`, `cognitive-autonomy`, `independent-evaluation` |
 | 2026-12-16 | [沈爱翔谈 SaaS 与 AI：从业务记录到可承担责任的经营执行](../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | `vertical-saas`, `agent-workflows`, `net-revenue-retention`, `unit-economics`, `system-of-record` |
+| 2026-12-16 | [李楠谈 AI 硬件：开发、制造与持续交付中的中间层](../podcast-learning/reports/2026-12-10_mantan_ai-hardware-and-middle-layers.md) | `ai-hardware`, `edge-cloud`, `manufacturing`, `product-definition`, `community` |
 | 2026-12-16 | [更强底座还需要持续学习吗：区分记忆、权重与可验证的经验](../podcast-learning/reports/2026-12-06_linkstart_continual-learning-and-foundation-models.md) | `continual-learning`, `external-memory`, `parameter-updates`, `recursive-improvement`, `agent-evaluation` |
 | 2026-12-16 | [少楠谈 AI 与轻松：生成提速之后的验收、决策与认知责任](../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | `developer-productivity`, `cognitive-offloading`, `verification`, `attention`, `product-discovery` |
 | 2026-12-16 | [即梦 AI 谈完整作品：模型控制、创作工作室与有效交付成本](../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | `video-generation`, `creator-tools`, `reference-control`, `agent-workflows`, `unit-economics` |
