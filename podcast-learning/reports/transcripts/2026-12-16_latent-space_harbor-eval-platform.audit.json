@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://latent.space/p/harbor",
+  "source_ref": "sha256:15e81ec5c177eb39b2545e8a69da326dac65d72aa71f98814d68e569f2d733be",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 60307,
+    "sha256": "15e81ec5c177eb39b2545e8a69da326dac65d72aa71f98814d68e569f2d733be",
+    "lines": 14,
+    "segments": 12,
+    "duration_seconds": 3395,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 1,
+    "tail_gap_seconds": 0
+  }
+}

@@ -4,7 +4,7 @@
 
 **最近检查：2026-12-16（北京时间）** · **本轮查询：2026-12-10—2026-12-16**
 
-固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前10期已完成全期学习，16期尚未完成。
+固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前11期已完成全期学习，15期尚未完成。
 
 **本轮新增4期：** Harbor／Agent评测、Rillet／Agentic ERP，以及AI炼金术的企业Harness、AI使用与经营讨论。《开始连接》保留此前用户指定的单集入口。
 
@@ -20,7 +20,7 @@
 
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
-| 2026-12-16 | Latent Space: The AI Engineer Podcast | [Harbor：Agent 评测平台与 Terminal-Bench](https://latent.space/p/harbor "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3) · 官方说明从 Terminal-Bench 团队的工作谈到 Harbor 与 Agent 评测生态，适合继续追问任务、环境和评价协议；单集页元数据已与RSS核对。 | 57分钟 | 未做 |
+| 2026-12-16 | Latent Space: The AI Engineer Podcast | [Harbor：Agent 评测平台与 Terminal-Bench](https://latent.space/p/harbor "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3) · 官方说明从 Terminal-Bench 团队的工作谈到 Harbor 与 Agent 评测生态，适合继续追问任务、环境和评价协议；单集页元数据已与RSS核对。 | 57分钟 | [阅读报告](./reports/2026-12-16_latent-space_harbor-eval-platform.md) |
 | 2026-12-14 | 十字路口 Crossing | [戴嘉润：AI 攻防、安全评测与创业](https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960 "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nvRE9nH0B9IaTwAucdRnZS0cwGro.m4a) · 官方说明列出攻击、防守、Agent Security Bench 与商业化，便于按章节深挖评测口径。 | 1小时4分 | [阅读报告](./reports/2026-12-14_crossing_dai-jiarun-ai-security.md) |
 | 2026-12-11 | Latent Space: The AI Engineer Podcast | [Lovable：编程 Agent 的工程与结果质量](https://latent.space/p/lovable "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3) · 官方简介提出多个编程 Agent 都能编译时如何选答案的问题，适合研究结果质量与产品工程。 | 36分钟 | [阅读报告](./reports/2026-12-11_latent-space_lovable-engineering.md) |
 | 2026-12-11 | 开始连接 LinkStart | [Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) · 核对反应延迟、流式生成和低比特推理，区分技术说明与嘉宾商业预测。 | 45分钟 | [阅读报告](./reports/2026-12-11_linkstart_vivix-interactive-video.md) |
@@ -71,9 +71,9 @@
 
 最初的eacli web.read对大型RSS返回1 MiB输出上限错误。随后用eacli source read读取官方原文；超过4 MiB上限的RSS改用同一官方源流式解析。17个渠道取得RSS（14个通过eacli有大小上限的原文读取，3个通过HTTP流式解析），6个渠道在RSS不可解析或访问受限后取得小宇宙官方节目页。Microsoft Research Podcast的RSS超时，Apple备用页没有可解析单集；保留获取缺口，不能据此判断没有更新。
 
-本轮新条目按单集URL与稳定GUID去重，日期换算为北京时间。Harbor的单集页完整获取超时，但已收到并完整解析的JSON-LD包含原题、发布日期与音频入口，可用于元数据核对；未宣称完整读取正文。Rillet单集页的绝对发布日期与RSS对应同一天。两期AI炼金术的网页返回验证码界面，保留官方RSS日期，暂不进入优先深挖。
+本轮新条目按单集URL与稳定GUID去重，日期换算为北京时间。渠道检查时 Harbor 的单集页完整获取超时，仅解析 JSON-LD 元数据；随后 12 月 16 日专题学习已取得完整单集正文、字幕和全期转写，独立复核后的报告见原条目。Rillet单集页的绝对发布日期与RSS对应同一天。两期AI炼金术的网页返回验证码界面，保留官方RSS日期，暂不进入优先深挖。
 
-No Priors等已收录单集继续使用此前按RSS GUID确认的稳定单集入口，避免节目首页被当成新单集。全部10期已完成学习的报告链接保留。本轮不启动音频下载、转写或深度报告，不打开浏览器或播放器。
+No Priors等已收录单集继续使用此前按RSS GUID确认的稳定单集入口，避免节目首页被当成新单集。历史10期已完成学习的报告链接保留。渠道查询仅更新入口；随后专题学习的进度按报告回填，全程静默，不打开浏览器或播放器。
 
 新条目的音频入口来自同一期官方RSS。Harbor与Rillet音频通过HEAD核验（HTTP200、audio/mpeg）；两期AI炼金术的RSS音频入口HEAD返回403，保留原链接并标待核验，不据此判断下架。精选表新增的4个小宇宙音频入口均通过HEAD核验（HTTP200、audio/mp4）。历史入口沿用已有记录。
 
