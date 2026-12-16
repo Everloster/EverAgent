@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://sv101.fireside.fm/278",
+  "source_ref": "sha256:ef69cb3140966d9a2e3e6e7cec1e5416ea119a866e47548889bde639422a0f52",
+  "polished_source_ref": "sha256:4b83d26b9f346707ce57b5db838f6dc3d717f863ddb44b45300c668e30f58d07",
+  "audit": {
+    "scope": "combined-input-coverage-not-word-accuracy",
+    "full_input_coverage": true,
+    "duration_seconds": 6019.747813,
+    "input_ranges": 41,
+    "input_gaps": [],
+    "original_status": "failed",
+    "original_completed_chunks": 6,
+    "repair_statuses": [
+      "completed",
+      "completed",
+      "needs_review",
+      "needs_review",
+      "needs_review",
+      "needs_review",
+      "needs_review"
+    ],
+    "zero_duration_segments": 1349,
+    "aligned_segments": 34727,
+    "tail_gap_seconds": 9.347813000000315,
+    "word_accuracy": "unverified",
+    "polish_difference_groups": 95
+  },
+  "native_source_refs": {
+    "combined_raw": "sha256:695e6521d93e1a4180f0f92f936c294ca46c5b34e5d0030994688f2936a093ed",
+    "combined_segments": "sha256:b8387a1e5b6c1598f79a5de20e0a06aabe2c24a0bd722761170243eed822ca7f",
+    "collection_with_native_results": "sha256:6f36f2be60e751f222ed1f336b0b866fbe594211d226287af191c124e4b745af"
+  },
+  "recovery_review": {
+    "original_status": "failed",
+    "original_completed_input_chunks": 6,
+    "original_total_input_chunks": 21,
+    "failed_original_chunk_number": 7,
+    "failed_window_seconds": [
+      1874.79,
+      1901.922
+    ],
+    "failed_chunk_native_finish_reasons": {
+      "eos": 15,
+      "repetition": 1
+    },
+    "original_native_top_finish_reason": "mixed",
+    "original_native_top_truncated": false,
+    "origin_counts": {
+      "accepted-native-chunk": 6,
+      "retained-native-subchunk": 15,
+      "repair-native-job": 20
+    },
+    "short_recovery_segments": 6,
+    "tail_input_ranges": 14,
+    "recovery_jobs": [
+      {
+        "scope": "failed-window-short-segment",
+        "status": "completed",
+        "completed_input_chunks": 1,
+        "total_input_chunks": 1,
+        "native_quality_status": "passed",
+        "warnings": [],
+        "zero_duration_segments": 0
+      },
+      {
+        "scope": "failed-window-short-segment",
+        "status": "completed",
+        "completed_input_chunks": 1,
+        "total_input_chunks": 1,
+        "native_quality_status": "passed",
+        "warnings": [],
+        "zero_duration_segments": 0
+      },
+      {
+        "scope": "failed-window-short-segment",
+        "status": "needs_review",
+        "completed_input_chunks": 1,
+        "total_input_chunks": 1,
+        "native_quality_status": "needs_review",
+        "warnings": [
+          "zero-duration-segments-review-required"
+        ],
+        "zero_duration_segments": 1
+      },
+      {
+        "scope": "failed-window-short-segment",
+        "status": "needs_review",
+        "completed_input_chunks": 1,
+        "total_input_chunks": 1,
+        "native_quality_status": "needs_review",
+        "warnings": [
+          "zero-duration-segments-review-required"
+        ],
+        "zero_duration_segments": 2
+      },
+      {
+        "scope": "failed-window-short-segment",
+        "status": "needs_review",
+        "completed_input_chunks": 1,
+        "total_input_chunks": 1,
+        "native_quality_status": "needs_review",
+        "warnings": [
+          "zero-duration-segments-review-required"
+        ],
+        "zero_duration_segments": 3
+      },
+      {
+        "scope": "failed-window-short-segment",
+        "status": "needs_review",
+        "completed_input_chunks": 1,
+        "total_input_chunks": 1,
+        "native_quality_status": "needs_review",
+        "warnings": [
+          "zero-duration-segments-review-required"
+        ],
+        "zero_duration_segments": 1
+      },
+      {
+        "scope": "tail-job",
+        "status": "needs_review",
+        "completed_input_chunks": 14,
+        "total_input_chunks": 14,
+        "native_quality_status": "needs_review",
+        "warnings": [
+          "zero-duration-segments-review-required",
+          "consecutive-repetition"
+        ],
+        "zero_duration_segments": 779
+      }
+    ],
+    "range_precision_note": "declared ranges are rounded to milliseconds; final endpoint differs from measured duration by less than 1 ms",
+    "all_original_and_recovery_states_preserved": true,
+    "review_scope": "input continuity, transcript text and native flags; not word-level audio validation"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:4b83d26b9f346707ce57b5db838f6dc3d717f863ddb44b45300c668e30f58d07",
+    "normalized_source_characters": 40042,
+    "polished_body_characters": 40116,
+    "character_retention_ratio": 1.0018480595374857,
+    "count_scope": "transcript body excluding whitespace and navigation headings",
+    "non_whitespace_body_difference_groups": 95,
+    "difference_scope": "proper names, recognizable ASR terms and uncertainty markers; all final differences individually reviewed",
+    "factual_corrections_remain_in_report": true,
+    "word_accuracy": "unverified"
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "source_published_at": "2026-12-07T15:00:00-08:00",
+    "episode_timezone": "Asia/Shanghai",
+    "episode_date": "2026-12-08",
+    "scope": [
+      "full combined transcript and all final polishing differences",
+      "joint cryptography statements, NIST schemes and Bitcoin signature distinction",
+      "fictional demonstrations, controlled agentic scenarios and real incident distinction",
+      "HF introduction, core findings, scope, record integrity, disclosure terms and GLM paragraph",
+      "permissions, oversight, cognitive-autonomy claims and interview disagreements",
+      "EU Code FAQ and commercial-company versus nonprofit distinction",
+      "native failure, repaired ranges, recovered-job warnings and source hashes"
+    ],
+    "remaining_limits": [
+      "original full-episode job remains failed; recovered jobs retain needs_review",
+      "word-level accuracy, short-fragment joins and aligned tail remain uncertain",
+      "HF technical investigation not read in full; no loss or remediation verification",
+      "analyst-study paper, court materials and separate research-report redactions not obtained",
+      "no attack execution, product deployment, clinical testing or cryptographic migration"
+    ]
+  }
+}
