@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录月份：2026-09—2026-12** · **最近学习更新：2026-12-16**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**103 篇已学习**，**11 篇有相关报告**，**594 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**104 篇已学习**，**11 篇有相关报告**，**593 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 15 篇 |
+| [2026-12](#m202612) | 65 篇 | 16 篇 |
 | [2026-11](#m202611) | 285 篇 | 45 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -238,7 +238,7 @@
 </details>
 
 <details>
-<summary><strong>PyTorch · 6 篇 · 1 篇已学习</strong></summary>
+<summary><strong>PyTorch · 6 篇 · 2 篇已学习</strong></summary>
 
 - **12-04** [PyTorch 基金会季度进展：训练、编译与推理工具怎样配合](https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects") · 未做
 
@@ -256,7 +256,7 @@
 
   从视频帧张量出发，团队解释编解码为何收敛到同一库，以及新低层 API 如何让开发者控制读取和处理媒体时的性能取舍。
 
-- **12-01** [TorchTLX 怎样让 TorchInductor 选用面向具体 GPU 的内核](https://pytorch.org/blog/torchtlx "TorchTLX") · 未做
+- **12-01** [TorchTLX 怎样让 TorchInductor 选用面向具体 GPU 的内核](https://pytorch.org/blog/torchtlx "TorchTLX") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/TorchTLX_GPU特化与融合选择_深度解析_20261216.md)
 
   文章拆解编译器的内核选择与算子融合，并列出 NVIDIA 与 AMD 各代 GPU 上的适配和基准条件。
 
