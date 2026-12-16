@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录月份：2026-09—2026-12** · **最近学习更新：2026-12-16**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**104 篇已学习**，**11 篇有相关报告**，**593 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**105 篇已学习**，**11 篇有相关报告**，**592 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 16 篇 |
+| [2026-12](#m202612) | 65 篇 | 17 篇 |
 | [2026-11](#m202611) | 285 篇 | 45 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -267,13 +267,13 @@
 </details>
 
 <details>
-<summary><strong>AMD ROCm · 7 篇 · 1 篇已学习</strong></summary>
+<summary><strong>AMD ROCm · 7 篇 · 2 篇已学习</strong></summary>
 
 - **12-04** [ATOMesh 怎样拆分预填充与解码，承载长程编码 Agent](https://rocm.blogs.amd.com/software-tools-optimization/atomesh-pd-serving/README.html "Compute Less, Hold More: Prefill/Decode Disaggregation for Coding Agents with ATOMesh on AMD Instinct MI355X GPUs") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/ATOMesh_缓存容量与服务并行_深度解析_20261215.md)
 
   AMD 以真实编码会话的请求轨迹做负载，分析长上下文、工具等待和子 Agent 分支怎样占用服务。文章对照预填充与解码分离前后的计算和缓存需求。
 
-- **12-04** [Octave KV：AMD GPU 上三位 KV 缓存的容量与精度](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html "Octave KV: A Native 3-bit KV Cache for AMD GPUs in vLLM") · 未做
+- **12-04** [Octave KV：AMD GPU 上三位 KV 缓存的容量与精度](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html "Octave KV: A Native 3-bit KV Cache for AMD GPUs in vLLM") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Octave_KV_低位缓存与执行条件_深度解析_20261216.md)
 
   作者解释原生 HIP 实现和 vLLM 后端如何压缩长上下文缓存，再对照不同 GPU、缓存精度与负载下的可容纳 token 数和模型表现。
 

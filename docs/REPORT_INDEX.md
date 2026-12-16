@@ -18,6 +18,7 @@
 | 2026-12-16 | [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | podcast-learning |
 | 2026-12-16 | [RSI 的人类因素：目标、研究组织与可核验的改进循环](../podcast-learning/reports/2026-12-08_interconnects_rsi-human-factors.md) | podcast-learning |
 | 2026-12-16 | [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
+| 2026-12-16 | [Octave KV：实际缓存字节、投影尺度与长上下文执行](../ai-learning/reports/knowledge_reports/Octave_KV_%E4%BD%8E%E4%BD%8D%E7%BC%93%E5%AD%98%E4%B8%8E%E6%89%A7%E8%A1%8C%E6%9D%A1%E4%BB%B6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [Harbor 与 Agent 评测：把目标、执行环境和验证过程连起来](../podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md) | podcast-learning |
 | 2026-12-16 | [Finance Last Exam：金融 Agent 的交付红线与评测效度](../ai-learning/reports/knowledge_reports/Finance_Last_Exam_%E4%BA%A4%E4%BB%98%E7%BA%A2%E7%BA%BF%E4%B8%8E%E8%AF%84%E6%B5%8B%E6%95%88%E5%BA%A6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [EVA-Multilingual：语言迁移怎样改变语音 Agent 的交付与评测](../ai-learning/reports/knowledge_reports/EVA_Multilingual_%E8%AF%AD%E8%A8%80%E8%BF%81%E7%A7%BB%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
@@ -31,15 +32,15 @@
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | podcast-learning |
 | 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [vLLM Semantic Router v0.5：决策模型、执行边界与可解释成本](../ai-learning/reports/knowledge_reports/vLLM_Semantic_Router_%E5%86%B3%E7%AD%96%E4%B8%8E%E8%B7%AF%E7%94%B1%E8%AF%81%E6%8D%AE_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
-| 2026-12-15 | [Vivix 实时交互视频：反应延迟、低比特推理与内容机制](../podcast-learning/reports/2026-12-11_linkstart_vivix-interactive-video.md) | podcast-learning |
 
-## 🤖 AI Learning（288 篇）
+## 🤖 AI Learning（289 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-16 | [TorchTLX：GPU 特化、融合正确性与可复用选择](../ai-learning/reports/knowledge_reports/TorchTLX_GPU%E7%89%B9%E5%8C%96%E4%B8%8E%E8%9E%8D%E5%90%88%E9%80%89%E6%8B%A9_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `compilers`, `gpu-kernels`, `fusion`, `autotuning`, `agentic-optimization` |
 | 2026-12-16 | [Shirudo：AI 临时防护的行为验证、签名与目标证明](../ai-learning/reports/knowledge_reports/Shirudo_AI%E4%B8%B4%E6%97%B6%E9%98%B2%E6%8A%A4%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E4%BF%A1%E4%BB%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `runtime-security`, `ebpf`, `attestation`, `ai-agents`, `temporary-mitigation` |
 | 2026-12-16 | [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `hybrid-architecture`, `kv-cache`, `speculative-decoding`, `host-offload`, `batch-invariance` |
+| 2026-12-16 | [Octave KV：实际缓存字节、投影尺度与长上下文执行](../ai-learning/reports/knowledge_reports/Octave_KV_%E4%BD%8E%E4%BD%8D%E7%BC%93%E5%AD%98%E4%B8%8E%E6%89%A7%E8%A1%8C%E6%9D%A1%E4%BB%B6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `kv-cache`, `quantization`, `rocm`, `long-context`, `inference` |
 | 2026-12-16 | [Finance Last Exam：金融 Agent 的交付红线与评测效度](../ai-learning/reports/knowledge_reports/Finance_Last_Exam_%E4%BA%A4%E4%BB%98%E7%BA%A2%E7%BA%BF%E4%B8%8E%E8%AF%84%E6%B5%8B%E6%95%88%E5%BA%A6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `agent-evaluation`, `finance`, `rubric`, `verification`, `long-horizon` |
 | 2026-12-16 | [EVA-Multilingual：语言迁移怎样改变语音 Agent 的交付与评测](../ai-learning/reports/knowledge_reports/EVA_Multilingual_%E8%AF%AD%E8%A8%80%E8%BF%81%E7%A7%BB%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `voice-agent`, `multilingual-evaluation`, `benchmark-validity`, `entity-resolution`, `llm-as-judge` |
 | 2026-12-16 | [CoRe：理解与生成共同塑造表征，收益为何依赖读出](../ai-learning/reports/knowledge_reports/CoRe_%E5%85%B1%E5%90%8C%E8%A1%A8%E5%BE%81%E4%B8%8E%E8%AF%BB%E5%87%BA%E6%9D%A1%E4%BB%B6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `multimodal`, `representations`, `joint-training`, `generative-models`, `evaluation` |
