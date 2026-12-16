@@ -2,7 +2,7 @@
 
 按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
 
-更新于 2026-12-16。已推送：播客 7/10、技术博客 4/10；Review 12/20；总交付 11/20。
+更新于 2026-12-16。已推送：播客 8/10、技术博客 4/10；Review 13/20；总交付 12/20。
 
 | 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,8 +13,8 @@
 | P05 | [三五环 · 少楠：AI 让我们更轻松了吗](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | 通过；修正认知框架归因、样品案例及导航；核对52段与45处差异，保留恢复及METR边界 | 52段恢复全输入范围；原job失败、逐词与拼接误差保留 | 1bb0d5fc5fdf806dd7080568f4125a1580b1f60a（远端已核实） |
 | P06 | [乱翻书 · 即梦 AI：短剧与内容定制](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | 通过；补白模反馈、场景需求、累计成本及分发；核对9块与92组差异，保留局部编辑冲突 | 产品局部编辑与访谈整段推理口径未实测；原生对齐警告保留 | 1191370837a30addeb8fe467f82136e6e234845e（远端已核实） |
 | P07 | [开始连接 LinkStart · 张宏江、苏煜：持续学习](https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-06_linkstart_continual-learning-and-foundation-models.md) | 通过；加更强底座对照与学习状态保留；核对8块及32处差异，澄清记忆、权重与序列状态 | 专有基准未确认；原生对齐及部分专名未逐词验证 | f388d46226c3a1ffc0e92bda417d39694ee857ac（远端已核实） |
-| P08 | [屠龙之术 · AI 模型“进化论”：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-07_tulongzhi_model-capability-cost-safety.md) | 通过；修密码声明及Darwin归属，补评测成本与可行约束；核对7块及34处差异，保留未知趋势 | PPT未取得；节目商业及突破数字未确认；保留原生对齐警告 | — |
-| P09 | [Interconnects · RSI 的人类因素](https://www.interconnects.ai/p/rsis-human-factors) | 待读取 | — | 未审 | — | — |
+| P08 | [屠龙之术 · AI 模型“进化论”：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-07_tulongzhi_model-capability-cost-safety.md) | 通过；修密码声明及Darwin归属，补评测成本与可行约束；核对7块及34处差异，保留未知趋势 | PPT未取得；节目商业及突破数字未确认；保留原生对齐警告 | c09e063e9568153f4cc14981f514a35af7fc5afd（远端已核实） |
+| P09 | [Interconnects · RSI 的人类因素](https://www.interconnects.ai/p/rsis-human-factors) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-08_interconnects_rsi-human-factors.md) | 通过；修失败情景、预测及跨块从句，标短音频体裁；核对2块与8组差异，保留组织评论边界 | 作者组织与安全评价未独立核验；预测文章仅公开部分；原生对齐警告保留 | — |
 | P10 | [卫诗婕｜漫谈 Light the Star · 李楠：AI、硬件与商业](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8) | 待读取 | — | 未审 | — | — |
 | B01 | [MiniMax · Finance Last Exam：金融 Agent 的交付评测](https://www.minimax.io/blog/finance-last-exam) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Finance_Last_Exam_交付红线与评测效度_深度解析_20261216.md) | 通过；核对论文及固定代码；修订GPR分母、有效判定、公开子集与奖励量纲 | — | b7804fd8f67977edb0b08426e564689500111878（远端已核实） |
 | B02 | [vLLM · Qwen4-35B-A3B：百万上下文的服务成本](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Qwen4_vLLM_长上下文内存与解码关键路径_深度解析_20261216.md) | 通过；修订缓存预算、图重放及PR条件；分开八卡mismatch与单卡吞吐，保留计数器边界 | — | ad23bb92a04975a98d93ad8c9f8d6f85a9f6f173（远端已核实） |

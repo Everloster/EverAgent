@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.interconnects.ai/p/rsis-human-factors",
+  "source_ref": "sha256:49cae61642a5030e0d52ea9dc20b919f5cab6100c9041d94007d950318ff5942",
+  "polished_source_ref": "sha256:19ca5ba76766824c09ba91d4ec54c7c79935e545b356bcaaf3c9f7c7c9db63e4",
+  "audit": {
+    "audio_duration_seconds": 447.185,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 2,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 446.536,
+    "max_consecutive_identical": 1,
+    "max_gap_seconds": 1.286,
+    "max_overlap_seconds": 0,
+    "overlapping_segments": 0,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 0.649,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "zero-duration-segments-review-required"
+    ],
+    "zero_duration_segments": 48
+  },
+  "native_source_refs": {
+    "transcript": "sha256:05ee938b044d829630d3b805227d64a26c03e304ca204a5329431d9ea7a86c36",
+    "segments": "sha256:69fd42bf171f98a5eeb3c687920960ddd86f0733a004788160e55a3ccddf738e"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:19ca5ba76766824c09ba91d4ec54c7c79935e545b356bcaaf3c9f7c7c9db63e4",
+    "difference_review": "passed-for-report-fidelity-not-word-accuracy",
+    "word_accuracy": "unverified",
+    "initial_difference_groups": 6,
+    "final_difference_groups": 8,
+    "difference_count_method": "Sum of per-input-chunk character-level non-equal SequenceMatcher opcodes after removing whitespace; autojunk=false; excludes editorial preface and navigation headings.",
+    "difference_scope": "All body differences reviewed: capitalization corrections, one article-assisted missing word, and explicitly annotated article-assisted sentence-boundary/qualifier correction. Original input-block word order is preserved; no full word-level audio verification."
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "reviewer": "independent_subagent",
+    "scope": "Full short-article voiceover transcript and polished differences, official main article, 2025 organization article, public forecasting excerpt, source attribution, publication timezone and two native quality blocks; no organization, training or RSI experiment.",
+    "reviewed_source_urls": [
+      "https://www.interconnects.ai/p/rsis-human-factors",
+      "https://www.interconnects.ai/p/how-to-manage-ai-training-organizations",
+      "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards"
+    ],
+    "source_reading_scope": {
+      "main_article": "Complete public main text and article-voiceover metadata; reader-comment figures are not used as evidence",
+      "training_organizations": "Complete 2025 main text, including its historical Tulu 3 example; not a current cross-lab experiment",
+      "forecast": "Complete accessible public lead-in only; subscriber-only remainder was not obtained"
+    },
+    "checks": {
+      "raw_to_normalized_all_2_bodies_equal_ignoring_whitespace": true,
+      "all_2_polished_navigation_ranges_time_equivalent_to_normalized": true,
+      "normalized_time_format": "MM:SS",
+      "polished_time_format": "HH:MM:SS",
+      "input_ranges_cover_0_to_447_185_seconds_without_gap": true,
+      "all_polished_body_difference_groups_reviewed": 8,
+      "immutable_native_hashes_unchanged": true,
+      "original_native_quality_object_preserved_exactly": true,
+      "aligned_segments": 1384,
+      "zero_duration_segments": 48,
+      "overlapping_segments": 0,
+      "published_utc": "2026-12-07T22:01:39+00:00",
+      "published_shanghai": "2026-12-08T06:01:39+08:00",
+      "source_format": "audio_article",
+      "source_author": "Nathan Lambert"
+    },
+    "article_assisted_corrections": {
+      "missing_word": "met",
+      "boundary_seconds": 300,
+      "qualifier_scope": "The perhaps-majority qualifier completes the statement about the desire for money already being met, rather than qualifying the following safety-degradation statement.",
+      "method": "Same official article text; both restoration and punctuation are explicitly annotated; no invented audio replay evidence"
+    },
+    "changes": [
+      "Changed guest metadata to author and marked audio_article; retained the Dec 7 platform date versus Dec 8 Asia/Shanghai naming distinction.",
+      "Separated the authors hypothetical high-token-spend/diminishing-quality failure scenario from why he does not expect it, and from his unmeasured cost-decline forecast.",
+      "Retained the article-assisted met restoration and corrected the cross-block qualifier and sentence boundary without moving input-block words.",
+      "Explicitly labeled the process table, evaluation proposal, competition counterexample and coordination conditions as report analysis rather than observed episode results.",
+      "Grounded the 2025 organization discussion in the historical Tulu 3 experience; retained company, motivation, culture and safety comparisons as unverified author judgments.",
+      "Removed the run-specific cross-report framing in the working-hours discussion and kept its observational/forecast nature.",
+      "Added an author-distilled thesis and completed status after source review."
+    ],
+    "remaining_limits": [
+      "Both native chunks retain needs_review; 48 zero-duration segments, a maximum aligned gap of 1.286 seconds and a 0.649-second tail gap remain unchanged. Input coverage does not establish word accuracy.",
+      "No full word-by-word audio replay was performed. The missing word and changed sentence boundary are article-assisted edits, not proof of the original spoken wording.",
+      "The audio is a 7:27 short article voiceover, not an interview or a reported RSI growth experiment.",
+      "Corporate personnel histories, leaders motives, organization cultures, relative safety and personal model trust judgments were not independently verified and are not safety rankings.",
+      "High token spend versus diminishing model-quality returns is a hypothetical scenario; lower costs and increased human workload are author forecasts or observations, not measured sector-wide trends.",
+      "Only the public forecasting lead-in was obtained; the subscriber-only remainder and reader-comment percentages are not evidence for this report.",
+      "The report table, proposed evaluation, competition counterexample and coordination criteria are authorial analysis; no organization survey, model training or recursive-improvement experiment was performed."
+    ]
+  }
+}
