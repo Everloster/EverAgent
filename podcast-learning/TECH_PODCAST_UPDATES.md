@@ -4,7 +4,7 @@
 
 **最近检查：2026-12-16（北京时间）** · **本轮查询：2026-12-10—2026-12-16**
 
-固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前12期已完成全期学习，14期尚未完成。
+固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前13期已完成全期学习，13期尚未完成。
 
 **本轮新增4期：** Harbor／Agent评测、Rillet／Agentic ERP，以及AI炼金术的企业Harness、AI使用与经营讨论。《开始连接》保留此前用户指定的单集入口。
 
@@ -61,7 +61,7 @@
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
 | 2026-12-16 | AI炼金术 | [任鑫、徐文浩：AI 使用、模型选择与公司经营](https://www.ximalaya.com/sound/1041523854 "AI时代，关键是保持身体健康、肉质鲜嫩") · [音频](https://jt.ximalaya.com//GKwRIaIO95tBAyMbxgUODzmA.m4a?channel=rss&album_id=74194808&track_id=1041523854&uid=28103699&jt=https://podcast.xmcdn.com/storages/2a71-audiofreehighqps/D9/F1/GKwRIaIO95tBAyMbxgUODzmA.m4a)（RSS原入口；HEAD403，待核验） · 围绕AI使用体验、理解模型与公司经营方式展开直播对谈，适合作为实践背景；单集网页返回验证码，日期目前以RSS为准。 | 1小时48分 | 未做 |
-| 2026-12-12 | 42章经 | [沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a "那些年的 SaaS 创业者，今天怎么样了？ &#124; 对谈订单来了创始人爱翔") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/nh-AxbxYRqzGY64yReAH2-WYVRWu.m4a) · 重点是商业模式、经营指标和 AI 对 SaaS 的影响，适合作为产业背景。 | 49分钟 | 未做 |
+| 2026-12-12 | 42章经 | [沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a "那些年的 SaaS 创业者，今天怎么样了？ &#124; 对谈订单来了创始人爱翔") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/nh-AxbxYRqzGY64yReAH2-WYVRWu.m4a) · 重点是商业模式、经营指标和 AI 对 SaaS 的影响，适合作为产业背景。 | 49分钟 | [阅读报告](./reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) |
 | 2026-12-11 | Interconnects | [给机器学习新人的建议](https://www.interconnects.ai/p/advice-for-new-people-in-ml "Advice for new people in ML") · [音频](https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228777467/0e17d40f9391d5979039f45d04e0e0d4.mp3) · 面向机器学习新人的短篇建议，可补充学习路径与研究方向的思考。 | 11分钟 | 未做 |
 | 2026-12-05 | Latent Space: The AI Engineer Podcast | [Ode：AI 服务业务与交付](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly "Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet &#124; Eddie Siegel &amp; Hugh Wimberly") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3) · 主要是 AI 服务公司的经营与交付讨论，可作为产业背景，投资和估值按嘉宾主张阅读。 | 1小时15分 | 未做 |
 

@@ -7,6 +7,7 @@
 
 | 日期 | 报告 | 领域 |
 |------|------|------|
+| 2026-12-16 | [沈爱翔谈 SaaS 与 AI：从业务记录到可承担责任的经营执行](../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | podcast-learning |
 | 2026-12-16 | [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | podcast-learning |
 | 2026-12-16 | [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [Harbor 与 Agent 评测：把目标、执行环境和验证过程连起来](../podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md) | podcast-learning |
@@ -31,7 +32,6 @@
 | 2026-12-15 | [Boltz 与 AI 制药：从预测分子到减少实验](../podcast-learning/reports/2026-12-09_nvidia-ai-podcast_boltz-drug-discovery.md) | podcast-learning |
 | 2026-12-15 | [Agent 的零信任：任务权限、可观察性与人的决策负担](../podcast-learning/reports/2026-12-10_practical-ai_zero-trust-agents.md) | podcast-learning |
 | 2026-12-15 | [ATOMesh：编码 Agent 的缓存容量与预填充／解码分离](../ai-learning/reports/knowledge_reports/ATOMesh_%E7%BC%93%E5%AD%98%E5%AE%B9%E9%87%8F%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%B9%B6%E8%A1%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
-| 2026-12-15 | [AI 能证明，是否也理解：Jeremy Avigad 谈验证、发现与人的判断](../podcast-learning/reports/2026-12-07_mlst_avigad-proof-understanding.md) | podcast-learning |
 
 ## 🤖 AI Learning（284 篇）
 
@@ -447,10 +447,11 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（175 篇）
+## 🎙️ Podcast Learning（176 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-16 | [沈爱翔谈 SaaS 与 AI：从业务记录到可承担责任的经营执行](../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | `vertical-saas`, `agent-workflows`, `net-revenue-retention`, `unit-economics`, `system-of-record` |
 | 2026-12-16 | [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | `agentic-erp`, `continuous-close`, `human-approval`, `auditability`, `outcome-pricing` |
 | 2026-12-16 | [Harbor 与 Agent 评测：把目标、执行环境和验证过程连起来](../podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md) | `agent-evaluation`, `rl-environments`, `verifier`, `benchmark-validity`, `eval-driven-development` |
 | 2026-12-15 | [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | `personal-agent`, `operating-system`, `personalization`, `proactive`, `agent-network`, `product-engineering` |

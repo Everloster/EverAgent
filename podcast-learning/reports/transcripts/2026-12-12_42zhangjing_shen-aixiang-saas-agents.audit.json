@@ -1,0 +1,106 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a",
+  "source_ref": "sha256:94a7493e23b2f41177fa6fefd0630099642bc39030f70eb162ba41373756d57c",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 47048,
+    "sha256": "94a7493e23b2f41177fa6fefd0630099642bc39030f70eb162ba41373756d57c",
+    "lines": 12,
+    "segments": 10,
+    "duration_seconds": 2955,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 1,
+    "tail_gap_seconds": 0,
+    "scope": "normalized input-chunk labels; not native alignment or word accuracy"
+  },
+  "native_alignment": {
+    "source_ref": "sha256:784296295c80c69cec3fd952ca893aa51d738f50b7763d018a63fa9f4ce48fb6",
+    "segments_ref": "sha256:79f758a65b0191c3270c6b7dad2d12f6021e2e3c9224ee53290c9d7457120a99",
+    "segment_count": 14047,
+    "all_segments_have_text": true,
+    "quality": {
+      "audio_duration_seconds": 2955.552,
+      "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+      "chunks_verified": 10,
+      "full_audio_processed": true,
+      "last_segment_end_seconds": 2954.247,
+      "max_consecutive_identical": 4,
+      "max_gap_seconds": 22.285,
+      "max_overlap_seconds": 0,
+      "overlapping_segments": 0,
+      "scope": "structural-coverage-not-word-accuracy",
+      "segment_unit": "aligned-word-or-character",
+      "source_duration_evidence": "caller",
+      "status": "needs_review",
+      "tail_gap_seconds": 1.305,
+      "timestamp_errors": 0,
+      "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+      "vad_mode": "not-applicable",
+      "verbatim_completeness": "unverified",
+      "warnings": [
+        "zero-duration-segments-review-required",
+        "consecutive-repetition"
+      ],
+      "zero_duration_segments": 427
+    }
+  },
+  "repetition_review": {
+    "groups": [
+      {
+        "text": "拜",
+        "count": 4,
+        "start": 2898.043,
+        "end": 2898.763
+      }
+    ],
+    "interpretation": "four aligned characters correspond to the retained textual closing 拜拜，拜拜; no loop inferred and no content deleted",
+    "scope": "text and aligned-segment inspection; not independent audio verification",
+    "native_warning_preserved": true
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:f3d5d1f3a460b1e880a86f07e193401bec370b4808e8cfabf6e94f36aa34158e",
+    "input_chunks": 10,
+    "normalized_source_characters": 16346,
+    "polished_body_characters": 16453,
+    "character_retention_ratio": 1.0065459439618256,
+    "count_scope": "transcript body excluding whitespace and navigation headings",
+    "non_whitespace_body_difference_groups": 65,
+    "difference_scope": "proper names, recognizable ASR terms and uncertainty markers; all final differences individually reviewed",
+    "opening_closing_and_song_retained": true,
+    "uncertain_terms": [
+      "AIGC actual referent",
+      "channel C.U.I. term",
+      "FTE company term",
+      "做八个亿 wording",
+      "closing product names"
+    ],
+    "verbatim_accuracy": "unverified; native needs_review remains"
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "scope": [
+      "full episode transcript body and all polishing differences",
+      "net revenue retention and survivor-denominator distinction",
+      "fixed-r/fixed-S teaching model and same-revenue-scope condition",
+      "current operating changes versus future AI revenue/margin scenarios",
+      "workflow migration, tool coverage and permission/record dependencies",
+      "official vendor design claims and national birth statistics",
+      "source identity and native warning preservation"
+    ],
+    "source_published_at_utc": "2026-12-12T13:00:00.000Z",
+    "episode_timezone": "Asia/Shanghai",
+    "episode_date": "2026-12-12",
+    "remaining_limits": [
+      "native needs_review and verbatim accuracy unverified",
+      "company figures and product outcomes lack independent customer data",
+      "no PMS deployment or live channel-action testing",
+      "uncertain transcript terms excluded from technical conclusions"
+    ]
+  }
+}

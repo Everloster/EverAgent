@@ -2,13 +2,13 @@
 
 按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
 
-更新于 2026-12-16。已推送：播客 1/10、技术博客 3/10；Review 5/20；总交付 4/20。
+更新于 2026-12-16。已推送：播客 2/10、技术博客 3/10；Review 6/20；总交付 5/20。
 
 | 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | P01 | [Latent Space · Harbor：Agent 评测平台与 Terminal-Bench](https://latent.space/p/harbor) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md) | 通过；补清框架与榜单、验证产物和错误分母；核查全期润色及279词级警告 | 逐词重听和演示算法未验证，已说明且不影响研究结论 | 599b7a9bf359dfa8f659fd6a297357448ff77bfa（远端已核实） |
-| P02 | [The Cognitive Revolution · Rillet：Agentic ERP 与实时账簿](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | 通过；修正11处转录；补现金匹配、审批与迁移边界、结果归因及岗位分歧 | RSS与当前媒体相差74.833秒原因未知；原生词级警告保留 | — |
-| P03 | [42章经 · 沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a) | 转写中 | — | 未审 | — | — |
+| P02 | [The Cognitive Revolution · Rillet：Agentic ERP 与实时账簿](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | 通过；修正11处转录；补现金匹配、审批与迁移边界、结果归因及岗位分歧 | RSS与当前媒体相差74.833秒原因未知；原生词级警告保留 | 422db59003648eeef5325e33abcc2a0bb33aecb6（远端已核实） |
+| P03 | [42章经 · 沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | 通过；补净留存与幸存者分母、收入模型、转型成本和展望；核对10块与65处润色差异 | 公司效果未独立实测；原生词级警告保留 | — |
 | P04 | [硅谷101 · E264：AI 安全与人机共存](https://sv101.fireside.fm/278) | 转写中 | — | 未审 | 第7块缺原生完成证据，保留6块并恢复原操作 | — |
 | P05 | [三五环 · 少楠：AI 让我们更轻松了吗](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9) | 转写中 | — | 未审 | 首块ASR重复提前停止，失败缓存已保留，待恢复原job重算 | — |
 | P06 | [乱翻书 · 即梦 AI：短剧与内容定制](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa) | 待读取 | — | 未审 | — | — |
