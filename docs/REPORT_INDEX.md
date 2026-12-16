@@ -14,6 +14,7 @@
 | 2026-12-16 | [少楠谈 AI 与轻松：生成提速之后的验收、决策与认知责任](../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | podcast-learning |
 | 2026-12-16 | [即梦 AI 谈完整作品：模型控制、创作工作室与有效交付成本](../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | podcast-learning |
 | 2026-12-16 | [TorchTLX：GPU 特化、融合正确性与可复用选择](../ai-learning/reports/knowledge_reports/TorchTLX_GPU%E7%89%B9%E5%8C%96%E4%B8%8E%E8%9E%8D%E5%90%88%E9%80%89%E6%8B%A9_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
+| 2026-12-16 | [TFU：GPU 遥测、计算口径与真实提效的边界](../ai-learning/reports/knowledge_reports/TFU_GPU%E9%81%A5%E6%B5%8B%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%95%88%E7%8E%87%E5%8F%A3%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [Shirudo：AI 临时防护的行为验证、签名与目标证明](../ai-learning/reports/knowledge_reports/Shirudo_AI%E4%B8%B4%E6%97%B6%E9%98%B2%E6%8A%A4%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E4%BF%A1%E4%BB%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | podcast-learning |
 | 2026-12-16 | [RSI 的人类因素：目标、研究组织与可核验的改进循环](../podcast-learning/reports/2026-12-08_interconnects_rsi-human-factors.md) | podcast-learning |
@@ -31,13 +32,13 @@
 | 2026-12-15 | [视频生成的注意力成本：从全局比较到手机上的 MobileWan](../podcast-learning/reports/2026-12-09_twiml_hidden-attention-tax.md) | podcast-learning |
 | 2026-12-15 | [科研数据整理与引用核验：来源定位、语义支持和评测边界](../ai-learning/reports/knowledge_reports/%E7%A7%91%E7%A0%94%E6%95%B0%E6%8D%AE%E6%95%B4%E7%90%86_%E6%9D%A5%E6%BA%90%E5%AE%9A%E4%BD%8D%E4%B8%8E%E5%BC%95%E7%94%A8%E8%95%B4%E5%90%AB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | podcast-learning |
-| 2026-12-15 | [如何测量模型对齐：评测外推、监测盲区与对抗审计](../ai-learning/reports/knowledge_reports/%E6%A8%A1%E5%9E%8B%E5%AF%B9%E9%BD%90%E6%B5%8B%E9%87%8F_%E8%AF%84%E6%B5%8B%E5%A4%96%E6%8E%A8%E4%B8%8E%E5%AE%A1%E8%AE%A1%E8%BE%B9%E7%95%8C_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 
-## 🤖 AI Learning（290 篇）
+## 🤖 AI Learning（291 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
 | 2026-12-16 | [TorchTLX：GPU 特化、融合正确性与可复用选择](../ai-learning/reports/knowledge_reports/TorchTLX_GPU%E7%89%B9%E5%8C%96%E4%B8%8E%E8%9E%8D%E5%90%88%E9%80%89%E6%8B%A9_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `compilers`, `gpu-kernels`, `fusion`, `autotuning`, `agentic-optimization` |
+| 2026-12-16 | [TFU：GPU 遥测、计算口径与真实提效的边界](../ai-learning/reports/knowledge_reports/TFU_GPU%E9%81%A5%E6%B5%8B%E4%B8%8E%E8%AE%A1%E7%AE%97%E6%95%88%E7%8E%87%E5%8F%A3%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `gpu-telemetry`, `compute-efficiency`, `tensor-cores`, `mfu`, `measurement` |
 | 2026-12-16 | [Shirudo：AI 临时防护的行为验证、签名与目标证明](../ai-learning/reports/knowledge_reports/Shirudo_AI%E4%B8%B4%E6%97%B6%E9%98%B2%E6%8A%A4%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E4%BF%A1%E4%BB%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `runtime-security`, `ebpf`, `attestation`, `ai-agents`, `temporary-mitigation` |
 | 2026-12-16 | [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `hybrid-architecture`, `kv-cache`, `speculative-decoding`, `host-offload`, `batch-invariance` |
 | 2026-12-16 | [Octave KV：实际缓存字节、投影尺度与长上下文执行](../ai-learning/reports/knowledge_reports/Octave_KV_%E4%BD%8E%E4%BD%8D%E7%BC%93%E5%AD%98%E4%B8%8E%E6%89%A7%E8%A1%8C%E6%9D%A1%E4%BB%B6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `kv-cache`, `quantization`, `rocm`, `long-context`, `inference` |

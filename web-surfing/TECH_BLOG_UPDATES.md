@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录月份：2026-09—2026-12** · **最近学习更新：2026-12-16**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**106 篇已学习**，**11 篇有相关报告**，**591 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**107 篇已学习**，**11 篇有相关报告**，**590 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 17 篇 |
+| [2026-12](#m202612) | 65 篇 | 18 篇 |
 | [2026-11](#m202611) | 285 篇 | 46 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -300,13 +300,13 @@
 </details>
 
 <details>
-<summary><strong>NVIDIA 技术博客 · 11 篇 · 1 篇已学习</strong></summary>
+<summary><strong>NVIDIA 技术博客 · 11 篇 · 2 篇已学习</strong></summary>
 
 - **12-04** [NVIDIA NIM 调优：缓存、批量与推测解码怎样组合](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/NIM_运行时调优与吞吐约束_深度解析_20261215.md)
 
   官方文章在固定权重、精度、GPU 拓扑与上下文长度下调整推理配置，分别比较不同模型和硬件。标题中的两倍是部分配置结果，各组收益不同。
 
-- **12-04** [Tensor Flop Utilization：怎样从 GPU 遥测估计训练效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization") · 未做
+- **12-04** [Tensor Flop Utilization：怎样从 GPU 遥测估计训练效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/TFU_GPU遥测与计算效率口径_深度解析_20261216.md)
 
   NVIDIA 用 Tensor Core 活动和时钟信息构造 TFU，减少逐个工作负载估算 FLOPs 的需求。文章讨论它与 MFU 的关系及混合精度、训练和推理负载的差异。
 
