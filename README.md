@@ -21,8 +21,8 @@
 - 2026-12-16 · [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](./ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md)
 - 2026-12-16 · [Harbor 与 Agent 评测：把目标、执行环境和验证过程连起来](./podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md)
 - 2026-12-16 · [Finance Last Exam：金融 Agent 的交付红线与评测效度](./ai-learning/reports/knowledge_reports/Finance_Last_Exam_%E4%BA%A4%E4%BB%98%E7%BA%A2%E7%BA%BF%E4%B8%8E%E8%AF%84%E6%B5%8B%E6%95%88%E5%BA%A6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md)
+- 2026-12-16 · [EVA-Multilingual：语言迁移怎样改变语音 Agent 的交付与评测](./ai-learning/reports/knowledge_reports/EVA_Multilingual_%E8%AF%AD%E8%A8%80%E8%BF%81%E7%A7%BB%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md)
 - 2026-12-15 · [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](./podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md)
-- 2026-12-15 · [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](./ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -60,7 +60,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 <!-- AUTO-OVERVIEW:START -->
 | 项目 | 报告 | Wiki(概念/实体/综合) |
 |------|------|----------------------|
-| 🤖 [AI Learning](./ai-learning/) | 283 篇 | 54/30/1 |
+| 🤖 [AI Learning](./ai-learning/) | 284 篇 | 54/30/1 |
 | 💻 [CS Learning](./cs-learning/) | 33 篇 | 24/17/1 |
 | 📚 [Philosophy Learning](./philosophy-learning/) | 22 篇 | 20/14/1 |
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
