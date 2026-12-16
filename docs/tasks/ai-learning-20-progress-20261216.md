@@ -2,13 +2,13 @@
 
 按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
 
-更新于 2026-12-16。已推送：播客 2/10、技术博客 3/10；Review 6/20；总交付 5/20。
+更新于 2026-12-16。已推送：播客 3/10、技术博客 3/10；Review 7/20；总交付 6/20。
 
 | 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
 | --- | --- | --- | --- | --- | --- | --- |
 | P01 | [Latent Space · Harbor：Agent 评测平台与 Terminal-Bench](https://latent.space/p/harbor) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md) | 通过；补清框架与榜单、验证产物和错误分母；核查全期润色及279词级警告 | 逐词重听和演示算法未验证，已说明且不影响研究结论 | 599b7a9bf359dfa8f659fd6a297357448ff77bfa（远端已核实） |
 | P02 | [The Cognitive Revolution · Rillet：Agentic ERP 与实时账簿](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | 通过；修正11处转录；补现金匹配、审批与迁移边界、结果归因及岗位分歧 | RSS与当前媒体相差74.833秒原因未知；原生词级警告保留 | 422db59003648eeef5325e33abcc2a0bb33aecb6（远端已核实） |
-| P03 | [42章经 · 沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | 通过；补净留存与幸存者分母、收入模型、转型成本和展望；核对10块与65处润色差异 | 公司效果未独立实测；原生词级警告保留 | — |
+| P03 | [42章经 · 沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | 通过；补净留存与幸存者分母、收入模型、转型成本和展望；核对10块与65处润色差异 | 公司效果未独立实测；原生词级警告保留 | 29e4df8bdf4f1b8cb1a77d97727fd39e6797576c（远端已核实） |
 | P04 | [硅谷101 · E264：AI 安全与人机共存](https://sv101.fireside.fm/278) | 转写中 | — | 未审 | 第7块缺原生完成证据，保留6块并恢复原操作 | — |
 | P05 | [三五环 · 少楠：AI 让我们更轻松了吗](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9) | 转写中 | — | 未审 | 首块ASR重复提前停止，失败缓存已保留，待恢复原job重算 | — |
 | P06 | [乱翻书 · 即梦 AI：短剧与内容定制](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa) | 待读取 | — | 未审 | — | — |
@@ -19,7 +19,7 @@
 | B01 | [MiniMax · Finance Last Exam：金融 Agent 的交付评测](https://www.minimax.io/blog/finance-last-exam) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Finance_Last_Exam_交付红线与评测效度_深度解析_20261216.md) | 通过；核对论文及固定代码；修订GPR分母、有效判定、公开子集与奖励量纲 | — | b7804fd8f67977edb0b08426e564689500111878（远端已核实） |
 | B02 | [vLLM · Qwen4-35B-A3B：百万上下文的服务成本](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Qwen4_vLLM_长上下文内存与解码关键路径_深度解析_20261216.md) | 通过；修订缓存预算、图重放及PR条件；分开八卡mismatch与单卡吞吐，保留计数器边界 | — | ad23bb92a04975a98d93ad8c9f8d6f85a9f6f173（远端已核实） |
 | B03 | [Hugging Face / ServiceNow AI · EVA-Multilingual：语音 Agent 跨语言评测](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/EVA_Multilingual_语言迁移与交付评测_深度解析_20261216.md) | 通过；区分三种pass^k、None与跳过项；补领域等权和母语校准边界 | 未重算互动结果，英语三次参与语言交集的细节未公开 | 26afaf1128339958a80715d169525d34495a4bc0（远端已核实） |
-| B04 | [Amazon Science · Agent 后训练：提高样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training) | 待读取 | — | 未审 | — | — |
+| B04 | [Amazon Science · Agent 后训练：提高样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training) | 待提交 | [阅读报告](../../ai-learning/reports/knowledge_reports/Agent_后训练_信用分配与样本效率_深度解析_20261216.md) | 通过；修订更新对象、匹配范围、负权重和剪枝预算；补零优势及能力保留反例 | PINT论文入口403；仅采用作者机制说明，不声称其结果 | — |
 | B05 | [OpenAI · Shirudo：AI 生成防护与运行时验证](https://openai.com/index/introducing-shirudo) | 待读取 | — | 未审 | — | — |
 | B06 | [Apple Machine Learning · CoRe：理解与生成的共同表征](https://machinelearning.apple.com/research/core-contextual-representations) | 待读取 | — | 未审 | — | — |
 | B07 | [PyTorch · TorchTLX：编译器中的 GPU 特化](https://pytorch.org/blog/torchtlx) | 待读取 | — | 未审 | — | — |

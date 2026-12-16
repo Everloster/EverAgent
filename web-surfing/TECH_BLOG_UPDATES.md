@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**100 篇已学习**，**11 篇有相关报告**，**597 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**101 篇已学习**，**11 篇有相关报告**，**596 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -43,7 +43,7 @@
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
 | [2026-12](#m202612) | 65 篇 | 14 篇 |
-| [2026-11](#m202611) | 285 篇 | 43 篇 |
+| [2026-11](#m202611) | 285 篇 | 44 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -1462,9 +1462,9 @@
 </details>
 
 <details>
-<summary><strong>Amazon Science · 6 篇</strong></summary>
+<summary><strong>Amazon Science · 6 篇 · 1 篇已学习</strong></summary>
 
-- **11-30** [Agent 后训练：怎样提高每轮训练的样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training "Toward sample-efficient agentic post-training") · 未做
+- **11-30** [Agent 后训练：怎样提高每轮训练的样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training "Toward sample-efficient agentic post-training") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Agent_后训练_信用分配与样本效率_深度解析_20261216.md)
 
   Amazon Science 总结 Agent 后训练中的五项经验，讨论怎样让每次训练运行产生更多有效学习；本条作为方法导读，不把样本效率直接换算为业务收益。
 
