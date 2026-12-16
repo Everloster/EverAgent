@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录月份：2026-09—2026-12** · **最近学习更新：2026-12-16**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**105 篇已学习**，**11 篇有相关报告**，**592 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**106 篇已学习**，**11 篇有相关报告**，**591 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -43,7 +43,7 @@
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
 | [2026-12](#m202612) | 65 篇 | 17 篇 |
-| [2026-11](#m202611) | 285 篇 | 45 篇 |
+| [2026-11](#m202611) | 285 篇 | 46 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -1491,7 +1491,7 @@
 </details>
 
 <details>
-<summary><strong>Anthropic · 12 篇 · 4 篇已学习</strong></summary>
+<summary><strong>Anthropic · 12 篇 · 5 篇已学习</strong></summary>
 
 - **11-25** [Anthropic Messages API：从 Python 迁移到 Rust](https://www.anthropic.com/research/migrating-api-to-rust "Migrating our Messages API to Rust") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/AI生产服务迁移_Rust行为一致性与验证闭环_深度解析_20261201.md)
 
@@ -1537,7 +1537,7 @@
 
   介绍从序列文献检索、分离方法优化到结构解析的研究流程；这是官方实验室披露的阶段性结果。
 
-- **11-02** [FlashProve：证明模型回答来自指定推理计算](https://www.anthropic.com/research/provable-inference "Progress on provable inference for large language models") · 未做
+- **11-02** [FlashProve：证明模型回答来自指定推理计算](https://www.anthropic.com/research/provable-inference "Progress on provable inference for large language models") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/FlashProve_计算绑定与证明成本_深度解析_20261216.md)
 
   讨论以 zkSNARK 构建可验证推理，使用户能检查响应是否来自承诺的模型；密码学保证与系统成本需一起看。
 

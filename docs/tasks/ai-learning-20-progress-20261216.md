@@ -2,7 +2,7 @@
 
 按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
 
-更新于 2026-12-16。已推送：播客 10/10、技术博客 7/10；Review 18/20；总交付 17/20。
+更新于 2026-12-16。已推送：播客 10/10、技术博客 8/10；Review 19/20；总交付 18/20。
 
 | 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,8 +23,8 @@
 | B05 | [OpenAI · Shirudo：AI 生成防护与运行时验证](https://openai.com/index/introducing-shirudo) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Shirudo_AI临时防护与运行时信任_深度解析_20261216.md) | 通过；核对输入切片、双加载入口与逐JVM覆盖，补签名/TPM/root/软件TPM及演示版本边界 | — | 4d915a41cff3dedfa7e85f1b88fb1b7ba4d1a67a（远端已核实） |
 | B06 | [Apple Machine Learning · CoRe：理解与生成的共同表征](https://machinelearning.apple.com/research/core-contextual-representations) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/CoRe_共同表征与读出条件_深度解析_20261216.md) | 通过；补共同塑造与共享结构区别、参数预算、读出与采样条件、微调FID代价，保留月级日期 | — | 073c236a7ab8fb1283e395344a26d539233a6464（远端已核实） |
 | B07 | [PyTorch · TorchTLX：编译器中的 GPU 特化](https://pytorch.org/blog/torchtlx) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/TorchTLX_GPU特化与融合选择_深度解析_20261216.md) | 通过；核实三PR未合并，补workspace/中间值生命周期及暖缓存分支，区分局部kernel与端到端 | — | a7ce3109660ff1add22a9213e7c434027a3fa4a4（远端已核实） |
-| B08 | [AMD ROCm · Octave KV：三位 KV 缓存](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html) | 待提交 | [阅读报告](../../ai-learning/reports/knowledge_reports/Octave_KV_低位缓存与执行条件_深度解析_20261216.md) | 通过；拆实际字节/尺度/padding，修容量与性能基线、参考路径、NIAH分母及硬件/GQA/权重范围 | — | — |
-| B09 | [Anthropic · FlashProve：可验证的模型推理](https://www.anthropic.com/research/provable-inference) | 待读取 | — | 未审 | — | — |
+| B08 | [AMD ROCm · Octave KV：三位 KV 缓存](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Octave_KV_低位缓存与执行条件_深度解析_20261216.md) | 通过；拆实际字节/尺度/padding，修容量与性能基线、参考路径、NIAH分母及硬件/GQA/权重范围 | — | eb1a3ec57b0f21d9a38b35bceb31a0bfd1a7095d（远端已核实） |
+| B09 | [Anthropic · FlashProve：可验证的模型推理](https://www.anthropic.com/research/provable-inference) | 待提交 | [阅读报告](../../ai-learning/reports/knowledge_reports/FlashProve_计算绑定与证明成本_深度解析_20261216.md) | 通过；修Sound/Binding与前缀范围，区分exact/clipped分母、批延迟、内存及零知识/实现边界 | — | — |
 | B10 | [NVIDIA Developer · Tensor Flop Utilization：从遥测衡量计算效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization) | 待读取 | — | 未审 | — | — |
 
 原文、完整转写、润色稿及原操作恢复信息均保存在仓外；本表只记录公开来源、报告和实际验收交付结果。
