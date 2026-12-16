@@ -2,13 +2,13 @@
 
 按「优先深挖 / 前沿信号 / 其它相关更新」查找中英文 AI 技术节目。主题来自标题和官方节目说明，点主题查看原单集，悬停可看原题；确定选题后再启动转写与学习。
 
-**最近检查：2026-12-15（北京时间）** · **本轮查询：2026-12-05—2026-12-15**
+**最近检查：2026-12-16（北京时间）** · **本轮查询：2026-12-10—2026-12-16**
 
-本次首次建立固定阅读入口，与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。共收录 **22 期相关更新**：**10 期优先深挖**、**9 期前沿信号**、**3 期其它相关更新**；其中 13 期发表于最近一周（12 月 9—15 日）。当前 10 期已完成全期学习，12 期尚未完成。
+固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前10期已完成全期学习，16期尚未完成。
 
-另补入用户指定的《开始连接》本期，来源取自精选节目页。
+**本轮新增4期：** Harbor／Agent评测、Rillet／Agentic ERP，以及AI炼金术的企业Harness、AI使用与经营讨论。《开始连接》保留此前用户指定的单集入口。
 
-本轮检查[技术渠道清单](./sources/ai-tech-podcasts.json)中的 **24 个启用渠道**，23 个取得可用资料，Microsoft Research Podcast 获取失败。完整清单保留已学习条目；对话中推荐时可以略去已学习单集。分组先由[技术播客雷达](./skills/ai-tech-podcast-radar/SKILL.md)筛选，再按官方说明校准；它表示下一步适合怎样读，不是技术质量排名。
+本轮检查[技术渠道清单](./sources/ai-tech-podcasts.json)中的 **24个启用渠道**，23个取得可用资料，Microsoft Research Podcast获取失败。历史条目与已有报告链接继续保留；分组表示阅读方向，不是技术质量排名。
 
 **跳转：** [优先深挖](#deep) · [前沿信号](#frontier) · [其它相关更新](#other) · [获取情况](#coverage)
 
@@ -20,6 +20,7 @@
 
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | Latent Space: The AI Engineer Podcast | [Harbor：Agent 评测平台与 Terminal-Bench](https://latent.space/p/harbor "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3) · 官方说明从 Terminal-Bench 团队的工作谈到 Harbor 与 Agent 评测生态，适合继续追问任务、环境和评价协议；单集页元数据已与RSS核对。 | 57分钟 | 未做 |
 | 2026-12-14 | 十字路口 Crossing | [戴嘉润：AI 攻防、安全评测与创业](https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960 "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润") · [音频](https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nvRE9nH0B9IaTwAucdRnZS0cwGro.m4a) · 官方说明列出攻击、防守、Agent Security Bench 与商业化，便于按章节深挖评测口径。 | 1小时4分 | [阅读报告](./reports/2026-12-14_crossing_dai-jiarun-ai-security.md) |
 | 2026-12-11 | Latent Space: The AI Engineer Podcast | [Lovable：编程 Agent 的工程与结果质量](https://latent.space/p/lovable "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3) · 官方简介提出多个编程 Agent 都能编译时如何选答案的问题，适合研究结果质量与产品工程。 | 36分钟 | [阅读报告](./reports/2026-12-11_latent-space_lovable-engineering.md) |
 | 2026-12-11 | 开始连接 LinkStart | [Vivix 刘宇：视频模型、实时交互与内容格式](https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821 "Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a) · 核对反应延迟、流式生成和低比特推理，区分技术说明与嘉宾商业预测。 | 45分钟 | [阅读报告](./reports/2026-12-11_linkstart_vivix-interactive-video.md) |
@@ -39,6 +40,8 @@
 
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | The Cognitive Revolution | [Rillet：Agentic ERP、实时账簿与按结果定价](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing "The Zero-Day Close: Rillet&#x27;s Stephen Hedlund on Agentic ERP, Real-Time Books &amp; Outcome Pricing") · [音频](https://dcs-cached.megaphone.fm/RINTP5193847232.mp3?key=dded116d8d51f32be715471423846150&request_event_id=890b0f66-df15-4229-b2d7-15fccc8cd9d2&session_id=890b0f66-df15-4229-b2d7-15fccc8cd9d2&timetoken=1797397491_D82E56E687D10A027A08975EBE18E8F9) · 讨论 Agent 如何进入企业会计、交易处理与对账；零日结账和经营收益是嘉宾／公司主张，需要另查实现和对照。 | 1小时18分 | 未做 |
+| 2026-12-16 | AI炼金术 | [胡宁谈 ZooWork：企业 Harness、FDE 与 Agent 反馈](https://www.ximalaya.com/sound/1041524564 "ZooWork胡宁：让企业的AI越跑越懂它") · [音频](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)（RSS原入口；HEAD403，待核验） · 官方RSS简介涉及账号、记忆、规则、权限与反馈循环，可继续研究企业Agent交付；单集网页返回验证码，日期目前以RSS为准。 | 1小时28分 | 未做 |
 | 2026-12-11 | The Cognitive Revolution | [AI:AM｜训练算力、Agent 偏离与开放式发现](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold&#x27;s Black Hole &amp; the Rise of Open-Ended AI") · [音频](https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP6356069781.mp3) · 多议题讨论汇总，涉及模型预算、真实资本实验与开放式发现；适合先找原始研究入口。 | 2小时13分 | 未做 |
 | 2026-12-11 | 张小珺Jùn｜商业访谈录 | [齐俊元：Personal Agent、操作系统与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) · 访谈含创业经历；Agent 与操作系统的结合从约 1:29:11 开始，适合聚焦后半部分。 | 4小时32分 | [阅读报告](./reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) |
 | 2026-12-10 | 人民公园说AI | [MiniMax、DeepSeek：算力约束与制造业路径](https://www.xiaoyuzhoufm.com/episode/6b1a69ae8b841ef58e5e33b9 "美国封锁算力，却可能逼出另一种AI！DeepSeek、MiniMax如何把AI做成制造业？") · [音频](https://media.xyzcdn.net/65257ff6e8ce9deaf70a65e9/npdXJiaPR83zeHs_W-KnLHosrMEr.m4a) · 围绕显存、SSD、端云协同与产品路线的节目评论；成本和模型数字仍需原始技术资料核验。 | 22分钟 | 未做 |
@@ -57,6 +60,7 @@
 
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | AI炼金术 | [任鑫、徐文浩：AI 使用、模型选择与公司经营](https://www.ximalaya.com/sound/1041523854 "AI时代，关键是保持身体健康、肉质鲜嫩") · [音频](https://jt.ximalaya.com//GKwRIaIO95tBAyMbxgUODzmA.m4a?channel=rss&album_id=74194808&track_id=1041523854&uid=28103699&jt=https://podcast.xmcdn.com/storages/2a71-audiofreehighqps/D9/F1/GKwRIaIO95tBAyMbxgUODzmA.m4a)（RSS原入口；HEAD403，待核验） · 围绕AI使用体验、理解模型与公司经营方式展开直播对谈，适合作为实践背景；单集网页返回验证码，日期目前以RSS为准。 | 1小时48分 | 未做 |
 | 2026-12-12 | 42章经 | [沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a "那些年的 SaaS 创业者，今天怎么样了？ &#124; 对谈订单来了创始人爱翔") · [音频](https://media.xyzcdn.net/648b0b641c48983391a63f98/nh-AxbxYRqzGY64yReAH2-WYVRWu.m4a) · 重点是商业模式、经营指标和 AI 对 SaaS 的影响，适合作为产业背景。 | 49分钟 | 未做 |
 | 2026-12-11 | Interconnects | [给机器学习新人的建议](https://www.interconnects.ai/p/advice-for-new-people-in-ml "Advice for new people in ML") · [音频](https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/228777467/0e17d40f9391d5979039f45d04e0e0d4.mp3) · 面向机器学习新人的短篇建议，可补充学习路径与研究方向的思考。 | 11分钟 | 未做 |
 | 2026-12-05 | Latent Space: The AI Engineer Podcast | [Ode：AI 服务业务与交付](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly "Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet &#124; Eddie Siegel &amp; Hugh Wimberly") · [音频](https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3) · 主要是 AI 服务公司的经营与交付讨论，可作为产业背景，投资和估值按嘉宾主张阅读。 | 1小时15分 | 未做 |
@@ -65,40 +69,40 @@
 
 ## 获取情况
 
-eacli 原文读取遇到服务配额不足，本轮采用官方来源的只读 HTTP 备用方式。17 个渠道读取官方 RSS，6 个渠道在 RSS 返回访问限制页后改查小宇宙官方节目页；Microsoft Research Podcast 的 RSS 和官方节目页持续超时，Apple 备用页面也未取得可解析单集，保留获取缺口，不能据此判断它没有更新。
+最初的eacli web.read对大型RSS返回1 MiB输出上限错误。随后用eacli source read读取官方原文；超过4 MiB上限的RSS改用同一官方源流式解析。17个渠道取得RSS（14个通过eacli有大小上限的原文读取，3个通过HTTP流式解析），6个渠道在RSS不可解析或访问受限后取得小宇宙官方节目页。Microsoft Research Podcast的RSS超时，Apple备用页没有可解析单集；保留获取缺口，不能据此判断没有更新。
 
-Latent Space、The Cognitive Revolution、课代表立正和硅谷101的 RSS 超过首次读取的大小上限，改为流式解析后恢复。首次更新查询没有打开浏览器或音视频播放器，也没有启动下载、转写或报告任务；后续学习以条目的报告入口为准。
+本轮新条目按单集URL与稳定GUID去重，日期换算为北京时间。Harbor的单集页完整获取超时，但已收到并完整解析的JSON-LD包含原题、发布日期与音频入口，可用于元数据核对；未宣称完整读取正文。Rillet单集页的绝对发布日期与RSS对应同一天。两期AI炼金术的网页返回验证码界面，保留官方RSS日期，暂不进入优先深挖。
 
-No Priors 与 NVIDIA 的 RSS 单集链接指向节目首页，因此另用 Apple 元数据按原 RSS GUID 精确匹配单集入口；发布日期和时长仍采用官方 RSS，不使用 Apple 列表更新时间。其它条目来自官方 RSS 或小宇宙绝对 pubDate，日期统一换算为北京时间，时长按原资料四舍五入到分钟。
+No Priors等已收录单集继续使用此前按RSS GUID确认的稳定单集入口，避免节目首页被当成新单集。全部10期已完成学习的报告链接保留。本轮不启动音频下载、转写或深度报告，不打开浏览器或播放器。
 
-新增或复用的小宇宙音频地址均取自同一期 enclosure。技术表中新出现的 4 个小宇宙音频入口在本轮通过 HEAD 核验（HTTP 200、audio/mp4）；已在精选表中收录的《屠龙之术》沿用此前记录。其它音频入口来自官方 RSS，未下载完整媒体。
+新条目的音频入口来自同一期官方RSS。Harbor与Rillet音频通过HEAD核验（HTTP200、audio/mpeg）；两期AI炼金术的RSS音频入口HEAD返回403，保留原链接并标待核验，不据此判断下架。精选表新增的4个小宇宙音频入口均通过HEAD核验（HTTP200、audio/mp4）。历史入口沿用已有记录。
 
 ### 各渠道本轮结果
 
 | 渠道 | 获取方式 | 可见最新发布日期 | 本轮入选 |
 | --- | --- | --- | ---: |
-| [Latent Space: The AI Engineer Podcast](https://www.latent.space/podcast) | 官方 RSS 备用 | 2026-12-11 | 6 |
-| [The Cognitive Revolution](https://www.cognitiverevolution.ai/) | 官方 RSS 备用 | 2026-12-11 | 2 |
-| [Dwarkesh Podcast](https://www.dwarkesh.com/) | 官方 RSS 备用 | 2026-12-03 | 0 |
-| [Interconnects](https://www.interconnects.ai/podcast) | 官方 RSS 备用 | 2026-12-11 | 2 |
-| [No Priors](https://www.nopriors.com/) | 官方 RSS 备用 | 2026-12-10 | 1 |
-| [The TWIML AI Podcast](https://twimlai.com/podcast/) | 官方 RSS 备用 | 2026-12-09 | 1 |
-| [Practical AI](https://practicalai.show/) | 官方 RSS 备用 | 2026-12-10 | 1 |
-| [AI Engineering Podcast](https://www.aiengineeringpodcast.com/) | 官方 RSS 备用 | 2026-10-16 | 0 |
-| [Machine Learning Street Talk](https://www.youtube.com/@MachineLearningStreetTalk) | 官方 RSS 备用 | 2026-12-07 | 1 |
-| [Microsoft Research Podcast](https://www.microsoft.com/en-us/research/podcast/) | 获取失败：超时 | 未取得 | 0 |
-| [Google DeepMind: The Podcast](https://deepmind.google/the-podcast/) | 官方 RSS 备用 | 2026-12-04 | 0 |
-| [Gradient Dissent](https://wandb.ai/site/resources/podcast) | 官方 RSS 备用 | 2026-08-18 | 0 |
-| [Training Data](https://www.sequoiacap.com/podcasts/) | 官方 RSS 备用 | 2026-11-24 | 0 |
-| [NVIDIA AI Podcast](https://www.nvidia.com/en-us/ai-podcast/) | 官方 RSS 备用 | 2026-12-09 | 1 |
+| [Latent Space: The AI Engineer Podcast](https://www.latent.space/podcast) | 官方RSS流式备用 | 2026-12-16 | 2 |
+| [The Cognitive Revolution](https://www.cognitiverevolution.ai/) | 官方RSS流式备用 | 2026-12-16 | 2 |
+| [Dwarkesh Podcast](https://www.dwarkesh.com/) | eacli原文RSS | 2026-12-03 | 0 |
+| [Interconnects](https://www.interconnects.ai/podcast) | eacli原文RSS | 2026-12-11 | 1 |
+| [No Priors](https://www.nopriors.com/) | eacli原文RSS | 2026-12-10 | 1 |
+| [The TWIML AI Podcast](https://twimlai.com/podcast/) | eacli原文RSS | 2026-12-09 | 0 |
+| [Practical AI](https://practicalai.show/) | eacli原文RSS | 2026-12-10 | 1 |
+| [AI Engineering Podcast](https://www.aiengineeringpodcast.com/) | eacli原文RSS | 2026-10-16 | 0 |
+| [Machine Learning Street Talk](https://www.youtube.com/@MachineLearningStreetTalk) | eacli原文RSS | 2026-12-07 | 0 |
+| [Microsoft Research Podcast](https://www.microsoft.com/en-us/research/podcast/) | 获取失败：RSS超时，Apple未解析 | 未取得 | 0 |
+| [Google DeepMind: The Podcast](https://deepmind.google/the-podcast/) | eacli原文RSS | 2026-12-04 | 0 |
+| [Gradient Dissent](https://wandb.ai/site/resources/podcast) | eacli原文RSS | 2026-08-18 | 0 |
+| [Training Data](https://www.sequoiacap.com/podcasts/) | eacli原文RSS | 2026-11-24 | 0 |
+| [NVIDIA AI Podcast](https://www.nvidia.com/en-us/ai-podcast/) | eacli原文RSS | 2026-12-09 | 0 |
 | [十字路口 Crossing](https://www.xiaoyuzhoufm.com/podcast/60502e253c92d4f62c2a9577) | 官方节目页备用 | 2026-12-14 | 1 |
-| [课代表立正](https://www.lizheng.ai/) | 官方 RSS 备用 | 2026-12-08 | 0 |
-| [硅谷101](https://sv101.fireside.fm) | 官方 RSS 备用 | 2026-12-08 | 1 |
+| [课代表立正](https://www.lizheng.ai/) | 官方RSS流式备用 | 2026-12-08 | 0 |
+| [硅谷101](https://sv101.fireside.fm) | eacli原文RSS | 2026-12-08 | 0 |
 | [张小珺Jùn｜商业访谈录](https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962) | 官方节目页备用 | 2026-12-11 | 1 |
-| [晚点聊 LateTalk](https://podcast.latepost.com/) | 官方 RSS 备用 | 2026-12-03 | 0 |
-| [AI炼金术](https://www.ximalaya.com/album/74194808) | 官方 RSS 备用 | 2026-12-02 | 0 |
+| [晚点聊 LateTalk](https://podcast.latepost.com/) | eacli原文RSS | 2026-12-03 | 0 |
+| [AI炼金术](https://www.ximalaya.com/album/74194808) | eacli原文RSS | 2026-12-16 | 2 |
 | [42章经](https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98) | 官方节目页备用 | 2026-12-12 | 1 |
-| [屠龙之术](https://www.xiaoyuzhoufm.com/podcast/6507bc165c88d2412626b401) | 官方节目页备用 | 2026-12-07 | 1 |
+| [屠龙之术](https://www.xiaoyuzhoufm.com/podcast/6507bc165c88d2412626b401) | 官方节目页备用 | 2026-12-07 | 0 |
 | [硅基立场](https://www.xiaoyuzhoufm.com/podcast/655b2870583732e09f301b22) | 官方节目页备用 | 2026-11-18 | 0 |
 | [人民公园说AI](https://www.xiaoyuzhoufm.com/podcast/65257ff6e8ce9deaf70a65e9) | 官方节目页备用 | 2026-12-10 | 1 |
 
