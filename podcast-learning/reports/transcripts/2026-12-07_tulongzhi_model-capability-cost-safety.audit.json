@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50",
+  "source_ref": "sha256:d346e4b95df49078de0ae90495f8eca8160d1b915ff6de36a45fb7a28193c61c",
+  "polished_source_ref": "sha256:19ff0a02f5fac91369ceae2c95b38498a110ec17049c1ae95643c75acbf7f73e",
+  "audit": {
+    "audio_duration_seconds": 2038.336,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 7,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 2037.808,
+    "max_consecutive_identical": 3,
+    "max_gap_seconds": 4.088,
+    "max_overlap_seconds": 0,
+    "overlapping_segments": 0,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 0.528,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "zero-duration-segments-review-required"
+    ],
+    "zero_duration_segments": 334
+  },
+  "native_source_refs": {
+    "transcript": "sha256:78a0f2e545473552cc98c3e23b3f50594792039e04e619e84f62b99c20f82016",
+    "segments": "sha256:841583f84c10799007642c0927b19044604dd53791f130832e7484a3d497e02f"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:19ff0a02f5fac91369ceae2c95b38498a110ec17049c1ae95643c75acbf7f73e",
+    "difference_review": "passed-for-report-fidelity-not-word-accuracy",
+    "word_accuracy": "unverified",
+    "initial_difference_groups": 33,
+    "final_difference_groups": 34,
+    "difference_count_method": "Sum of per-input-chunk character-level non-equal SequenceMatcher opcodes after removing whitespace; autojunk=false; excludes editorial preface and navigation headings.",
+    "difference_scope": "All body differences reviewed: episode-supported name, recognizable AGI/GPT/Token/Pareto/MiniMax terms and uncertainty markers. Original estimates, predictions, quoted claims and source negations remain preserved; the Darwin public-speech claim is marked uncertain, not rewritten as verified speech."
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "reviewer": "independent_subagent",
+    "scope": "Full combined transcript reading, all polished body differences, relevant evaluation-method sections, full Darwin letter main text, official CVE README and explicit cryptography-source boundaries; no word-level audio or model/security reproduction.",
+    "reviewed_source_urls": [
+      "https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50",
+      "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+      "https://www.darwinproject.ac.uk/letter/DCP-LETT-2743.xml",
+      "https://github.com/CVEProject/cvelistV5",
+      "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki"
+    ],
+    "source_reading_scope": {
+      "artificial_analysis": "v5.0.2 index scope/weights, general evaluation and LLM-scoring rules, provider token/cache cost accounting, GDP.pdf cost/timing exclusions and relevant version history; not the full long methodology page",
+      "darwin": "Complete main text of letter 2743 to Asa Gray, dated 3 April [1860], and the note establishing the year; not a public-speech transcript",
+      "cve": "Official cvelistV5 README read; CVE FAQ and NVD JavaScript shells are not content evidence; no quarterly record recount",
+      "cryptography": "OpenAI and Anthropic joint-statement texts, NIST post-quantum standards notice, and BIP340 introduction/motivation for explicit scheme boundaries; no attack reproduction",
+      "slides": "Official ima entry identifies a paid subscription; original PPT was not obtained and no slides reconstructed"
+    },
+    "checks": {
+      "raw_to_normalized_all_7_bodies_equal_ignoring_whitespace": true,
+      "all_7_polished_navigation_headers_match_normalized": true,
+      "input_ranges_cover_0_to_2038_336_seconds_without_gap": true,
+      "all_polished_body_difference_groups_reviewed": 34,
+      "immutable_native_hashes_unchanged": true,
+      "original_native_quality_object_preserved_exactly": true,
+      "aligned_segments": 8869,
+      "zero_duration_segments": 334,
+      "overlapping_segments": 0
+    },
+    "changes": [
+      "Specified AA v5.0.2 as nine evaluations in four equally weighted categories, primarily English text, with separate visual/speech/multilingual evaluation scopes; distinguished repeated-run aggregation from best-of-many selection.",
+      "Clarified provider token counts, typical cache-hit accounting and the GDP.pdf exclusion of judge/PDF/OCR costs and end-to-end time.",
+      "Separated cash spending, human occupancy and wall-clock waiting; fixed comparable units and invocation composition for the teaching spending equation.",
+      "Defined the Pareto frontier within fixed tasks and feasible constraints, and limited the elasticity teaching model to spending rather than physical resource consumption.",
+      "Corrected the Darwin attribution to the Asa Gray letter dated 3 April [1860], preserving the native public-speech wording with an uncertainty marker.",
+      "Separated CVE records, updates and date maintenance from attacks and AI causation, without claiming a quarterly recount.",
+      "Corrected the cryptography statement to unreleased models finding weaknesses with undisclosed methods, not unpublished schemes; avoided inferring practical RSA-2048 or Bitcoin signature breaks.",
+      "Added a distilled thesis and completed status while preserving unverified IPO/model-release/research/Ramp/math/company claims and unavailable slides."
+    ],
+    "remaining_limits": [
+      "All seven native chunks remain needs_review; 334 zero-duration aligned segments, a maximum aligned gap of 4.088 seconds and a 0.528-second tail gap remain unchanged. Input coverage does not establish word accuracy.",
+      "No full word-by-word audio replay was performed; uncertain proper names, numerical estimates, forecasts and quoted claims remain limited.",
+      "AA was read only in relevant methodology sections, not as a full-page study; the episode charts may use other versions, scoring conditions or cost definitions.",
+      "The original PPT requires a subscription and was not obtained; no unseen slides, charts, coordinates or source data were reconstructed.",
+      "IPO values, release frequency, research-automation proportions, Ramp spending, mathematical breakthroughs and other vendor announcements lack sufficient original evidence and do not drive report conclusions.",
+      "CVE FAQ/NVD shells are not substantive evidence; official record maintenance is not incident telemetry, and neither quarterly CVE trends nor AI attribution was independently measured.",
+      "Cryptographic discovery methods and exact affected schemes are not public in the joint statement; it does not establish practical RSA-2048 or Bitcoin-wide compromise, and no attack was reproduced.",
+      "The RSI, Pareto and nonnegative-elasticity models are analytical or teaching frameworks under stated conditions, not measured systems or evidence of unlimited acceleration or resource rebound."
+    ]
+  }
+}

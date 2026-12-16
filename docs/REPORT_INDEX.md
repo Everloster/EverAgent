@@ -18,6 +18,7 @@
 | 2026-12-16 | [Finance Last Exam：金融 Agent 的交付红线与评测效度](../ai-learning/reports/knowledge_reports/Finance_Last_Exam_%E4%BA%A4%E4%BB%98%E7%BA%A2%E7%BA%BF%E4%B8%8E%E8%AF%84%E6%B5%8B%E6%95%88%E5%BA%A6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [EVA-Multilingual：语言迁移怎样改变语音 Agent 的交付与评测](../ai-learning/reports/knowledge_reports/EVA_Multilingual_%E8%AF%AD%E8%A8%80%E8%BF%81%E7%A7%BB%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [Agent 后训练：把终局奖励拆成可用信号，怎样才算更省样本](../ai-learning/reports/knowledge_reports/Agent_%E5%90%8E%E8%AE%AD%E7%BB%83_%E4%BF%A1%E7%94%A8%E5%88%86%E9%85%8D%E4%B8%8E%E6%A0%B7%E6%9C%AC%E6%95%88%E7%8E%87_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
+| 2026-12-16 | [AI 模型的能力、成本与安全：把进化论隐喻转成可检验的问题](../podcast-learning/reports/2026-12-07_tulongzhi_model-capability-cost-safety.md) | podcast-learning |
 | 2026-12-15 | [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | podcast-learning |
 | 2026-12-15 | [预训练损失如何影响开发节奏：能力测量、激励偏移与监测证据](../ai-learning/reports/knowledge_reports/%E5%89%8D%E6%B2%BF%E5%BC%80%E5%8F%91%E8%8A%82%E5%A5%8F_%E6%8D%9F%E5%A4%B1%E6%8C%87%E6%A0%87%E4%B8%8E%E6%BF%80%E5%8A%B1%E5%81%8F%E7%A7%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [视频生成的注意力成本：从全局比较到手机上的 MobileWan](../podcast-learning/reports/2026-12-09_twiml_hidden-attention-tax.md) | podcast-learning |
@@ -31,7 +32,6 @@
 | 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
 | 2026-12-15 | [Jev 与可编程智能：校准决策、类型边界和单位成本的真实含义](../podcast-learning/reports/2026-12-06_cognitive-revolution_jev-calibrated-decisions.md) | podcast-learning |
 | 2026-12-15 | [FastFrames：响应延迟、像素解码与 KV 修复](../ai-learning/reports/knowledge_reports/FastFrames_%E5%93%8D%E5%BA%94%E5%BB%B6%E8%BF%9F%E4%B8%8E%E6%8E%A8%E7%90%86%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
-| 2026-12-15 | [Devin 的企业工程：模型能力、默认行为与交付结果之间](../podcast-learning/reports/2026-12-10_no-priors_scott-wu-devin-enterprise.md) | podcast-learning |
 
 ## 🤖 AI Learning（285 篇）
 
@@ -448,7 +448,7 @@
 | 2026-04-20 | [Qwen2.5-3B GRPO 强化学习微调](../ai-practice/experiments/exp_004_qwen25_grpo_finetune.md) | — |
 | 2026-04-20 | [HuggingFace Hub 模型与数据集管理](../ai-practice/experiments/exp_002_huggingface_basics.md) | — |
 
-## 🎙️ Podcast Learning（180 篇）
+## 🎙️ Podcast Learning（181 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
@@ -459,6 +459,7 @@
 | 2026-12-16 | [即梦 AI 谈完整作品：模型控制、创作工作室与有效交付成本](../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | `video-generation`, `creator-tools`, `reference-control`, `agent-workflows`, `unit-economics` |
 | 2026-12-16 | [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | `agentic-erp`, `continuous-close`, `human-approval`, `auditability`, `outcome-pricing` |
 | 2026-12-16 | [Harbor 与 Agent 评测：把目标、执行环境和验证过程连起来](../podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md) | `agent-evaluation`, `rl-environments`, `verifier`, `benchmark-validity`, `eval-driven-development` |
+| 2026-12-16 | [AI 模型的能力、成本与安全：把进化论隐喻转成可检验的问题](../podcast-learning/reports/2026-12-07_tulongzhi_model-capability-cost-safety.md) | `model-evaluation`, `cost-quality`, `recursive-improvement`, `security-evidence` |
 | 2026-12-15 | [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](../podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) | `personal-agent`, `operating-system`, `personalization`, `proactive`, `agent-network`, `product-engineering` |
 | 2026-12-15 | [视频生成的注意力成本：从全局比较到手机上的 MobileWan](../podcast-learning/reports/2026-12-09_twiml_hidden-attention-tax.md) | `video-diffusion`, `attention`, `mobile-inference`, `distillation`, `vbench`, `edge-computing` |
 | 2026-12-15 | [戴嘉润谈 AI 安全：攻击能力、运行管控与商业机会](../podcast-learning/reports/2026-12-14_crossing_dai-jiarun-ai-security.md) | `ai-security`, `cyber-evaluation`, `agent-permissions`, `pqc`, `harness` |

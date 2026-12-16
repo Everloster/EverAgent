@@ -473,7 +473,7 @@
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-12-07 | [AI 模型发展的三个要素：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50 "AI模型“进化论”---孔雀、食物与天敌---40页PPT solo") · [音频](https://media.xyzcdn.net/6507bc165c88d2412626b401/nrv9S0ceXIeWIHeXS9HuB-pUR3Fq.m4a) | 34分钟 | 未做 |
+| 2026-12-07 | [AI 模型发展的三个要素：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50 "AI模型“进化论”---孔雀、食物与天敌---40页PPT solo") · [音频](https://media.xyzcdn.net/6507bc165c88d2412626b401/nrv9S0ceXIeWIHeXS9HuB-pUR3Fq.m4a) | 34分钟 | [阅读报告](./reports/2026-12-07_tulongzhi_model-capability-cost-safety.md) |
 | 2026-11-24 | [庄明浩谈英伟达管理层变化与算力市场](https://www.xiaoyuzhoufm.com/episode/6b0484a444e24a385c0247b2 "&quot;I&#x27;m Back&quot;---英伟达黄仁勋“王者归来”") · [音频](https://media.xyzcdn.net/6507bc165c88d2412626b401/luRez9Mt5MZaTTCfi7Ck0pZME_CF.m4a) | 22分钟 | 未做 |
 | 2026-11-09 | [从“字节时间”看互联网的平台竞争与监管](https://www.xiaoyuzhoufm.com/episode/6af135bcb4a4e20202f6dccc "从 3.9%时间占比到&quot;字节时间&quot;，我们是怎么走到这儿的？") · [音频](https://dts-api.xiaoyuzhoufm.com/track/6507bc165c88d2412626b401/6af135bcb4a4e20202f6dccc/media.xyzcdn.net/6507bc165c88d2412626b401/lg6vpxJZL3GePzwTdPyVC_vikILY.m4a) | 1小时2分 | 未做 |
 | 2026-11-03 | [非典型创作者的知识付费尝试与内容方法](https://www.xiaoyuzhoufm.com/episode/6ae8794197726cd4675b9a63 "一个非典型内容创作者的知识付费新尝试，也是一个重轻粉丝对重轻的致敬") · [音频](https://dts-api.xiaoyuzhoufm.com/track/6507bc165c88d2412626b401/6ae8794197726cd4675b9a63/media.xyzcdn.net/6507bc165c88d2412626b401/ltJ_b4PWcIm7bHFLW60jrglDrerb.m4a) | 20分钟 | 未做 |
