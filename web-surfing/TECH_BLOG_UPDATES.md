@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**98 篇已学习**，**11 篇有相关报告**，**599 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**99 篇已学习**，**11 篇有相关报告**，**598 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -42,7 +42,7 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 12 篇 |
+| [2026-12](#m202612) | 65 篇 | 13 篇 |
 | [2026-11](#m202611) | 285 篇 | 43 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
@@ -73,9 +73,9 @@
 </details>
 
 <details>
-<summary><strong>vLLM · 4 篇 · 1 篇已学习</strong></summary>
+<summary><strong>vLLM · 4 篇 · 2 篇已学习</strong></summary>
 
-- **12-04** [vLLM 首日适配 Qwen4-35B-A3B：百万上下文怎样放进显存](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b "Qwen4-35B-A3B on vLLM: Day-0 Support") · 未做
+- **12-04** [vLLM 首日适配 Qwen4-35B-A3B：百万上下文怎样放进显存](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b "Qwen4-35B-A3B on vLLM: Day-0 Support") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_长上下文内存与解码关键路径_深度解析_20261216.md)
 
   团队拆解哪些层需要 KV 缓存、哪些层只保留固定大小的状态，以及如何把 N-gram 嵌入放到主机内存。文中的输出速度对应单张 B300、单请求和特定采样设置。
 
@@ -2974,6 +2974,8 @@
 
 <details>
 <summary><strong>展开报告速查</strong></summary>
+
+- [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_长上下文内存与解码关键路径_深度解析_20261216.md) · 对照博客、模型卡和 PR，区分理想缓存、实际预算、八卡训练与单卡吞吐；已完成独立 Review 与修订。
 
 - [Finance Last Exam：金融 Agent 的交付红线与评测效度](../ai-learning/reports/knowledge_reports/Finance_Last_Exam_交付红线与评测效度_深度解析_20261216.md) · 对照博客、技术报告与公开验证器，区分加权分、门槛分、GPR 和公开任务子集；已完成独立 Review 与修订。
 
