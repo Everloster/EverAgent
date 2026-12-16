@@ -20,9 +20,9 @@
 <!-- AUTO-RECENT:START -->
 - 2026-12-16 · [硅谷101谈 AI 安全：密码学、Agent 权限与认知自主权](./podcast-learning/reports/2026-12-08_siliconvalley101_ai-safety-coexistence.md)
 - 2026-12-16 · [沈爱翔谈 SaaS 与 AI：从业务记录到可承担责任的经营执行](./podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md)
+- 2026-12-16 · [更强底座还需要持续学习吗：区分记忆、权重与可验证的经验](./podcast-learning/reports/2026-12-06_linkstart_continual-learning-and-foundation-models.md)
 - 2026-12-16 · [少楠谈 AI 与轻松：生成提速之后的验收、决策与认知责任](./podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md)
 - 2026-12-16 · [即梦 AI 谈完整作品：模型控制、创作工作室与有效交付成本](./podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md)
-- 2026-12-16 · [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](./podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -66,7 +66,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
 | 🧬 [Biology Learning](./biology-learning/) | 18 篇 | 14/9/0 |
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
-| 🎙️ [Podcast Learning](./podcast-learning/) | 179 篇 | 60/61/0 |
+| 🎙️ [Podcast Learning](./podcast-learning/) | 180 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
 | 🏄 [Web Surfing](./web-surfing/) | 83 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->

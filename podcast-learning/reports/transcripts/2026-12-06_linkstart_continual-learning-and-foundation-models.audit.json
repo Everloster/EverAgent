@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76",
+  "source_ref": "sha256:56d5d16bb3bbaf70f0b15929c0e7e34cd3694c770620ad041a7b358040e1ebe9",
+  "polished_source_ref": "sha256:73aa6512e30bc02d7bc43486672293eac3e3757088b473eab118f1e283a87a4b",
+  "audit": {
+    "audio_duration_seconds": 2231.089,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 8,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 2221.719,
+    "max_consecutive_identical": 3,
+    "max_gap_seconds": 5.68,
+    "max_overlap_seconds": 0,
+    "overlapping_segments": 0,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 9.37,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "zero-duration-segments-review-required"
+    ],
+    "zero_duration_segments": 327
+  },
+  "native_source_refs": {
+    "transcript": "sha256:6754f1e2a63cdc9a6db6f108cc44b39d79a0abe9af0a2e00b77e4aeb5e04be9a",
+    "segments": "sha256:88f860ecb440412d8f91522707d10a284778e839f090d915f40ac7dc4c5d625f"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:73aa6512e30bc02d7bc43486672293eac3e3757088b473eab118f1e283a87a4b",
+    "difference_review": "passed-for-report-fidelity-not-word-accuracy",
+    "word_accuracy": "unverified",
+    "initial_difference_groups": 24,
+    "final_difference_groups": 32,
+    "difference_count_method": "Sum of per-input-chunk character-level non-equal SequenceMatcher opcodes after removing whitespace; autojunk=false; excludes editorial preface and navigation headings.",
+    "difference_scope": "All body differences reviewed: episode-supported names and organization names, recognizable Agent terminology and uncertainty markers. Unverified acronym renderings, proprietary estimates, predictions, source negations and the final disagreement remain preserved."
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "reviewer": "independent_subagent",
+    "scope": "Full combined transcript reading, all polished body differences, official episode and identity material, three paper abstracts, selected official README sections, report mechanisms and evaluation assumptions; not word-level audio or benchmark reproduction.",
+    "reviewed_source_urls": [
+      "https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76",
+      "https://arxiv.org/abs/2502.14802",
+      "https://github.com/OSU-NLP-Group/HippoRAG",
+      "https://arxiv.org/abs/1612.00796",
+      "https://arxiv.org/abs/2312.00752",
+      "https://ysu1989.github.io/"
+    ],
+    "source_reading_scope": {
+      "paper_reading": "abstracts only; no full-paper experiment or dataset reproduction",
+      "official_hipporag_readme": "introduction, minimal index/query example and MCP index/retrieve/rag_qa/delete tool documentation; not the entire README",
+      "personal_homepage": "identity, affiliation and relevant research-project references; not independent verification of NeoCognition business status"
+    },
+    "checks": {
+      "raw_to_normalized_all_8_bodies_equal_ignoring_whitespace": true,
+      "all_8_polished_navigation_headers_match_normalized": true,
+      "input_ranges_cover_0_to_2231_089_seconds_without_gap": true,
+      "all_polished_body_difference_groups_reviewed": 32,
+      "immutable_native_hashes_unchanged": true,
+      "original_native_quality_object_preserved_exactly": true,
+      "aligned_segments": 9693,
+      "zero_duration_segments": 327,
+      "overlapping_segments": 0
+    },
+    "changes": [
+      "Added a stronger static foundation-model baseline and controlled tasks, available information, tools and acceptance rules while recording computation and feedback costs separately.",
+      "Separated reinitialization between independent experiments from preservation of learned state within one sequence; fixed whether evaluation may continue updating.",
+      "Clarified HippoRAG 2 as external non-parametric memory with query-time LLM use, EWC as constrained weight updates in historical tasks, and Mamba sequence-state operations as distinct from persistent continual learning.",
+      "Kept the three RSI loops separate and discussed real-world feedback latency without claiming a verified recursive-improvement system.",
+      "Preserved the foundation-model versus continual-learning disagreement and explicitly attributed the safety-as-capability argument to the guest; report criticism remains separate.",
+      "Corrected the clear GeekPark and NeoCognition name renderings and marked uncertain RL/Jeopardy/Japa renderings without inventing exact speech.",
+      "Added an author-distilled thesis and completed status; kept proprietary benchmark and business claims outside quantitative conclusions."
+    ],
+    "remaining_limits": [
+      "All eight native chunks retain needs_review; 327 zero-duration segments, a maximum aligned gap of 5.68 seconds and a 9.37-second aligned tail gap remain unchanged. Structural input coverage does not establish word accuracy.",
+      "No full word-by-word audio replay was performed; uncertain names, acronym renderings, source numerical estimates and predictions remain marked or limited.",
+      "No confirmed official ApprenticeBench methods or original results were obtained; similarly named websites and repositories are not substitutes for evidence. No NeoCognition business status was independently verified.",
+      "Proprietary success rates, model-parameter and brain-capacity estimates, and monitoring or nuclear-safety budget comparisons were not independently verified and do not support the report conclusions.",
+      "Mamba, EWC and HippoRAG 2 were checked through abstracts and selected project sections; paper performance percentages do not rank current systems.",
+      "No continual-learning benchmark, training, deployment, MCP tool, multi-agent or safety experiment was run. The evaluation design is proposed, not an observed result.",
+      "The two guests remain in disagreement; the RSI loops and the safety-as-capability thesis are interview positions or research possibilities, not verified system properties."
+    ]
+  }
+}
