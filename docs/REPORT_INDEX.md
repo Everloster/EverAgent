@@ -13,6 +13,7 @@
 | 2026-12-16 | [更强底座还需要持续学习吗：区分记忆、权重与可验证的经验](../podcast-learning/reports/2026-12-06_linkstart_continual-learning-and-foundation-models.md) | podcast-learning |
 | 2026-12-16 | [少楠谈 AI 与轻松：生成提速之后的验收、决策与认知责任](../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | podcast-learning |
 | 2026-12-16 | [即梦 AI 谈完整作品：模型控制、创作工作室与有效交付成本](../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | podcast-learning |
+| 2026-12-16 | [Shirudo：AI 临时防护的行为验证、签名与目标证明](../ai-learning/reports/knowledge_reports/Shirudo_AI%E4%B8%B4%E6%97%B6%E9%98%B2%E6%8A%A4%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E4%BF%A1%E4%BB%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
 | 2026-12-16 | [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | podcast-learning |
 | 2026-12-16 | [RSI 的人类因素：目标、研究组织与可核验的改进循环](../podcast-learning/reports/2026-12-08_interconnects_rsi-human-factors.md) | podcast-learning |
 | 2026-12-16 | [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | ai-learning |
@@ -31,12 +32,12 @@
 | 2026-12-15 | [Vivix 实时交互视频：反应延迟、低比特推理与内容机制](../podcast-learning/reports/2026-12-11_linkstart_vivix-interactive-video.md) | podcast-learning |
 | 2026-12-15 | [TorchCodec 1.0：媒体流水线、自动调优与完整性](../ai-learning/reports/knowledge_reports/TorchCodec_%E5%AA%92%E4%BD%93%E6%B5%81%E6%B0%B4%E7%BA%BF%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
 | 2026-12-15 | [NVIDIA NIM 调优：吞吐收益、延迟约束与配置证据](../ai-learning/reports/knowledge_reports/NIM_%E8%BF%90%E8%A1%8C%E6%97%B6%E8%B0%83%E4%BC%98%E4%B8%8E%E5%90%9E%E5%90%90%E7%BA%A6%E6%9D%9F_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261215.md) | ai-learning |
-| 2026-12-15 | [Lovable：从代码验证到产品价值的工程闭环](../podcast-learning/reports/2026-12-11_latent-space_lovable-engineering.md) | podcast-learning |
 
-## 🤖 AI Learning（285 篇）
+## 🤖 AI Learning（286 篇）
 
 | 日期 | 报告 | 标签 |
 |------|------|------|
+| 2026-12-16 | [Shirudo：AI 临时防护的行为验证、签名与目标证明](../ai-learning/reports/knowledge_reports/Shirudo_AI%E4%B8%B4%E6%97%B6%E9%98%B2%E6%8A%A4%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E4%BF%A1%E4%BB%BB_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `runtime-security`, `ebpf`, `attestation`, `ai-agents`, `temporary-mitigation` |
 | 2026-12-16 | [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](../ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `hybrid-architecture`, `kv-cache`, `speculative-decoding`, `host-offload`, `batch-invariance` |
 | 2026-12-16 | [Finance Last Exam：金融 Agent 的交付红线与评测效度](../ai-learning/reports/knowledge_reports/Finance_Last_Exam_%E4%BA%A4%E4%BB%98%E7%BA%A2%E7%BA%BF%E4%B8%8E%E8%AF%84%E6%B5%8B%E6%95%88%E5%BA%A6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `agent-evaluation`, `finance`, `rubric`, `verification`, `long-horizon` |
 | 2026-12-16 | [EVA-Multilingual：语言迁移怎样改变语音 Agent 的交付与评测](../ai-learning/reports/knowledge_reports/EVA_Multilingual_%E8%AF%AD%E8%A8%80%E8%BF%81%E7%A7%BB%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md) | `voice-agent`, `multilingual-evaluation`, `benchmark-validity`, `entity-resolution`, `llm-as-judge` |

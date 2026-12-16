@@ -8,7 +8,7 @@
 
 **最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**101 篇已学习**，**11 篇有相关报告**，**596 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**102 篇已学习**，**11 篇有相关报告**，**595 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -43,7 +43,7 @@
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
 | [2026-12](#m202612) | 65 篇 | 14 篇 |
-| [2026-11](#m202611) | 285 篇 | 44 篇 |
+| [2026-11](#m202611) | 285 篇 | 45 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
@@ -427,7 +427,7 @@
 
 
 <details>
-<summary><strong>OpenAI 研究与技术更新 · 52 篇 · 4 篇已学习</strong></summary>
+<summary><strong>OpenAI 研究与技术更新 · 52 篇 · 5 篇已学习</strong></summary>
 
 - **11-24** [用 Astra 与 Codex 在公开数据中寻找系外行星](https://openai.com/index/searching-for-distant-planets-with-astra "Searching for distant planets with Astra") · 未做
 
@@ -437,7 +437,7 @@
 
   OpenAI 介绍用推理与代码生成蛋白质结构和序列的研究，分别说明设计阶段、专用工具筛选、结合实验与抗体重设计结果。
 
-- **11-23** [Shirudo：给运行中的 Linux 服务部署临时防护](https://openai.com/index/introducing-shirudo "OpenAI and Cisco introduce Shirudo") · 未做
+- **11-23** [Shirudo：给运行中的 Linux 服务部署临时防护](https://openai.com/index/introducing-shirudo "OpenAI and Cisco introduce Shirudo") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/Shirudo_AI临时防护与运行时信任_深度解析_20261216.md)
 
   OpenAI 与 Cisco 开源基于 eBPF 的防护运行时。运营者批准 shield 后可在补丁部署期间保护服务，原文给出受控攻击测试。
 
