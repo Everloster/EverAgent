@@ -1,0 +1,30 @@
+# 20261216：20 项 AI 学习任务进度
+
+按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
+
+更新于 2026-12-16。已推送：播客 0/10、技术博客 0/10；Review 1/20；总交付 0/20。
+
+| 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
+| --- | --- | --- | --- | --- | --- | --- |
+| P01 | [Latent Space · Harbor：Agent 评测平台与 Terminal-Bench](https://latent.space/p/harbor) | 转写中 | — | 未审 | 同源音频已校验；全期转写尚未完成 | — |
+| P02 | [The Cognitive Revolution · Rillet：Agentic ERP 与实时账簿](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing) | 待读取 | — | 未审 | — | — |
+| P03 | [42章经 · 沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a) | 待读取 | — | 未审 | — | — |
+| P04 | [硅谷101 · E264：AI 安全与人机共存](https://sv101.fireside.fm/278) | 待读取 | — | 未审 | — | — |
+| P05 | [三五环 · 少楠：AI 让我们更轻松了吗](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9) | 待读取 | — | 未审 | — | — |
+| P06 | [乱翻书 · 即梦 AI：短剧与内容定制](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa) | 待读取 | — | 未审 | — | — |
+| P07 | [开始连接 LinkStart · 张宏江、苏煜：持续学习](https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76) | 待读取 | — | 未审 | — | — |
+| P08 | [屠龙之术 · AI 模型“进化论”：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50) | 待读取 | — | 未审 | — | — |
+| P09 | [Interconnects · RSI 的人类因素](https://www.interconnects.ai/p/rsis-human-factors) | 待读取 | — | 未审 | — | — |
+| P10 | [卫诗婕｜漫谈 Light the Star · 李楠：AI、硬件与商业](https://www.xiaoyuzhoufm.com/episode/6b1941218b841ef58e5cc5b8) | 待读取 | — | 未审 | — | — |
+| B01 | [MiniMax · Finance Last Exam：金融 Agent 的交付评测](https://www.minimax.io/blog/finance-last-exam) | 待提交 | [阅读报告](../../ai-learning/reports/knowledge_reports/Finance_Last_Exam_交付红线与评测效度_深度解析_20261216.md) | 通过；核对论文及固定代码；修订GPR分母、有效判定、公开子集与奖励量纲 | — | — |
+| B02 | [vLLM · Qwen4-35B-A3B：百万上下文的服务成本](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) | 待读取 | — | 未审 | — | — |
+| B03 | [Hugging Face / ServiceNow AI · EVA-Multilingual：语音 Agent 跨语言评测](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) | 待读取 | — | 未审 | — | — |
+| B04 | [Amazon Science · Agent 后训练：提高样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training) | 待读取 | — | 未审 | — | — |
+| B05 | [OpenAI · Shirudo：AI 生成防护与运行时验证](https://openai.com/index/introducing-shirudo) | 待读取 | — | 未审 | — | — |
+| B06 | [Apple Machine Learning · CoRe：理解与生成的共同表征](https://machinelearning.apple.com/research/core-contextual-representations) | 待读取 | — | 未审 | — | — |
+| B07 | [PyTorch · TorchTLX：编译器中的 GPU 特化](https://pytorch.org/blog/torchtlx) | 待读取 | — | 未审 | — | — |
+| B08 | [AMD ROCm · Octave KV：三位 KV 缓存](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html) | 待读取 | — | 未审 | — | — |
+| B09 | [Anthropic · FlashProve：可验证的模型推理](https://www.anthropic.com/research/provable-inference) | 待读取 | — | 未审 | — | — |
+| B10 | [NVIDIA Developer · Tensor Flop Utilization：从遥测衡量计算效率](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization) | 待读取 | — | 未审 | — | — |
+
+原文、完整转写、润色稿及原操作恢复信息均保存在仓外；本表只记录公开来源、报告和实际验收交付结果。
