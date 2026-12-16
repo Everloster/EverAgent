@@ -2,7 +2,7 @@
 
 按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
 
-更新于 2026-12-16。已推送：播客 4/10、技术博客 4/10；Review 9/20；总交付 8/20。
+更新于 2026-12-16。已推送：播客 5/10、技术博客 4/10；Review 10/20；总交付 9/20。
 
 | 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,8 +10,8 @@
 | P02 | [The Cognitive Revolution · Rillet：Agentic ERP 与实时账簿](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) | 通过；修正11处转录；补现金匹配、审批与迁移边界、结果归因及岗位分歧 | RSS与当前媒体相差74.833秒原因未知；原生词级警告保留 | 422db59003648eeef5325e33abcc2a0bb33aecb6（远端已核实） |
 | P03 | [42章经 · 沈爱翔：SaaS 的变化与 AI 机会](https://www.xiaoyuzhoufm.com/episode/6b1aae398b841ef58e5ea55a) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-12_42zhangjing_shen-aixiang-saas-agents.md) | 通过；补净留存与幸存者分母、收入模型、转型成本和展望；核对10块与65处润色差异 | 公司效果未独立实测；原生词级警告保留 | 29e4df8bdf4f1b8cb1a77d97727fd39e6797576c（远端已核实） |
 | P04 | [硅谷101 · E264：AI 安全与人机共存](https://sv101.fireside.fm/278) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-08_siliconvalley101_ai-safety-coexistence.md) | 通过；修正密码与签名范围、模拟和真实事件、攻击动机及治理；核对41段与95处润色差异 | 原全期job失败，41段组合恢复全范围；保留对齐和衔接不确定性 | 3d696205a5efd0f014b51a70ec762562b87eafb4（远端已核实） |
-| P05 | [三五环 · 少楠：AI 让我们更轻松了吗](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | 通过；修正认知框架归因、样品案例及导航；核对52段与45处差异，保留恢复及METR边界 | 52段恢复全输入范围；原job失败、逐词与拼接误差保留 | — |
-| P06 | [乱翻书 · 即梦 AI：短剧与内容定制](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa) | 待读取 | — | 未审 | — | — |
+| P05 | [三五环 · 少楠：AI 让我们更轻松了吗](https://www.xiaoyuzhoufm.com/episode/6b1fda4a8b841ef58e6489b9) | 已推送 | [阅读报告](../../podcast-learning/reports/2026-12-14_sanwuhuan_ai-effort-and-verification.md) | 通过；修正认知框架归因、样品案例及导航；核对52段与45处差异，保留恢复及METR边界 | 52段恢复全输入范围；原job失败、逐词与拼接误差保留 | 1bb0d5fc5fdf806dd7080568f4125a1580b1f60a（远端已核实） |
+| P06 | [乱翻书 · 即梦 AI：短剧与内容定制](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa) | 待提交 | [阅读报告](../../podcast-learning/reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) | 通过；补白模反馈、场景需求、累计成本及分发；核对9块与92组差异，保留局部编辑冲突 | 产品局部编辑与访谈整段推理口径未实测；原生对齐警告保留 | — |
 | P07 | [开始连接 LinkStart · 张宏江、苏煜：持续学习](https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76) | 待读取 | — | 未审 | — | — |
 | P08 | [屠龙之术 · AI 模型“进化论”：能力、成本与安全](https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50) | 待读取 | — | 未审 | — | — |
 | P09 | [Interconnects · RSI 的人类因素](https://www.interconnects.ai/p/rsis-human-factors) | 待读取 | — | 未审 | — | — |

@@ -67,7 +67,7 @@
 | 2026-12-15 | 忽左忽右 | [524｜克什米尔三百年：锡克帝国、印巴冲突与末代大君](https://www.xiaoyuzhoufm.com/episode/6b20fd4dee39310e2efde8c1 "524 克什米尔三百年：锡克帝国、印巴冲突与末代大君的抉择") · [音频](https://media.xyzcdn.net/5e4ee557418a84a0466737b7/nta6NBU2TjzyiBci-qSoEKG1PqtY.m4a) | 1小时5分 | 未做 |
 | 2026-12-15 | 声动早咖啡 | [山姆烘焙供应商开店与谷子市场变化](https://www.xiaoyuzhoufm.com/episode/6b1fd89e1cf81347ed91cafc "山姆烘焙供应商开店，国内谷子市场持续降温") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nkIjEnzS3DGbtj7mY5JE-vRfCgui.m4a) | 11分钟 | 未做 |
 | 2026-12-15 | 听懂涨声 | [市场回撤：全球投资者怎样面对波动](https://www.xiaoyuzhoufm.com/episode/6b202b128b841ef58e650b33 "比特币暴跌、AI退潮、美股回撤：四处挨打的全球投资者如何自处？") · [音频](https://media.xyzcdn.net/6543750424e7ad2107e8b0b5/nsmp96OaDd2zqRe_HArWIYOyOeLx.m4a) | 41分钟 | 未做 |
-| 2026-12-15 | 乱翻书 | [292｜即梦 AI：短剧、内容定制与创作者的新机会](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/noKh8g1tvAb2rds-3CNm5HtWaeG5.m4a) | 40分钟 | 未做 |
+| 2026-12-15 | 乱翻书 | [292｜即梦 AI：短剧、内容定制与创作者的新机会](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/noKh8g1tvAb2rds-3CNm5HtWaeG5.m4a) | 40分钟 | [阅读报告](./reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) |
 | 2026-12-14 | 菠萝健康派 | [145｜何继业：膝盖疼、跑步与爬山](https://www.xiaoyuzhoufm.com/episode/6b1ea0441cf81347ed902141 "何继业教授：膝盖疼就不能跑步、爬山？你可能搞反了！vol.145") · [音频](https://media.xyzcdn.net/6693ae814ce7c8de0f47e220/nloLt0MqXEbMxL6HVunb3iw7asn1.m4a) | 1小时7分 | 未做 |
 | 2026-12-14 | 开始连接 LinkStart | [142｜刘靖康、Tim：AI 影像与日常记录](https://www.xiaoyuzhoufm.com/episode/6b1bcb848b841ef58e5ff307 "Vol.142｜刘靖康对话 Tim：AI 影像时代，我们如何留住正在消失的日常？") · [音频](https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nhZaZXq7JhsPiaJCwBTbuwRB72sB.m4a) | 51分钟 | 未做 |
 | 2026-12-14 | 声动早咖啡 | [壹番屋易主：咖喱连锁的经营挑战](https://www.xiaoyuzhoufm.com/episode/6b1e8f781cf81347ed8fffa7 "「全球最大咖喱连锁」壹番屋易主，咖喱饭生意为何越来越难做？") · [音频](https://media.xyzcdn.net/60de7c003dd577b40d5a40f3/nuGABQ0ZBN3voC5V8HPtOzE1fmzZ.m4a) | 17分钟 | 未做 |
@@ -770,7 +770,7 @@
 
 | 日期 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- |
-| 2026-12-15 | [292｜即梦 AI：短剧、内容定制与创作者的新机会](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/noKh8g1tvAb2rds-3CNm5HtWaeG5.m4a) | 40分钟 | 未做 |
+| 2026-12-15 | [292｜即梦 AI：短剧、内容定制与创作者的新机会](https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/noKh8g1tvAb2rds-3CNm5HtWaeG5.m4a) | 40分钟 | [阅读报告](./reports/2026-12-15_luanfanshu_jimeng-creation-workflows.md) |
 | 2026-12-12 | [291｜潘乱：互联网时代的个人经历与职业选择](https://www.xiaoyuzhoufm.com/episode/6b1d0ad71cf81347ed8e65c2 "291.赶上一个大时代，然后呢？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nkovHJ3Wx5WuebaqGBwmxcwrlVmU.m4a) | 1小时18分 | 未做 |
 | 2026-12-10 | [290｜字节组织调整：算力分配与 AI 业务取舍](https://www.xiaoyuzhoufm.com/episode/6b1a8afb8b841ef58e5e6d18 "290.如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nivz6KN9LcBySqtqvT_MnYEZ_wEL.m4a) | 2小时4分 | 未做 |
 | 2026-12-09 | [281｜汽车内容创作：商业合作与行业变化](https://www.xiaoyuzhoufm.com/episode/6b1821a48b841ef58e5b67cb "281.都2027年了，汽车博主还好做吗？") · [音频](https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nhegU4sd-NUARj8feiynsqtyOvhh.m4a) | 35分钟 | 未做 |

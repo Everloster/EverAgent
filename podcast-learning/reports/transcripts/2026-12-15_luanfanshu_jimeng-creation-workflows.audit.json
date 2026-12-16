@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa",
+  "source_ref": "sha256:fbda4d1e04ca0fe500244568ccb49191a3641b4803931514352df9d0dd878baa",
+  "polished_source_ref": "sha256:d0024ce9ddb71f3162bcad0f556357e97d1a15ae123e16cd929dfdd963ef44cb",
+  "audit": {
+    "audio_duration_seconds": 2405.824,
+    "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+    "chunks_verified": 9,
+    "full_audio_processed": true,
+    "last_segment_end_seconds": 2400,
+    "max_consecutive_identical": 3,
+    "max_gap_seconds": 9.13,
+    "max_overlap_seconds": 0.002,
+    "overlapping_segments": 1,
+    "scope": "structural-coverage-not-word-accuracy",
+    "segment_unit": "aligned-word-or-character",
+    "source_duration_evidence": "caller",
+    "status": "needs_review",
+    "tail_gap_seconds": 5.824,
+    "timestamp_errors": 0,
+    "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+    "vad_mode": "not-applicable",
+    "verbatim_completeness": "unverified",
+    "warnings": [
+      "overlapping-segments-review-required",
+      "zero-duration-segments-review-required"
+    ],
+    "zero_duration_segments": 623
+  },
+  "native_source_refs": {
+    "transcript": "sha256:661baa8748282503bd8bbe30aa6e5b2c994e7d213d20071db5ed9c59a70e3fd7",
+    "segments": "sha256:bb67f4bcb743cb75e8becd31332d9d276da58f62334ba462fca233d1ba9de6fc"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:d0024ce9ddb71f3162bcad0f556357e97d1a15ae123e16cd929dfdd963ef44cb",
+    "difference_review": "passed-for-report-fidelity-not-word-accuracy",
+    "word_accuracy": "unverified",
+    "initial_difference_groups": 91,
+    "final_difference_groups": 92,
+    "difference_count_method": "Sum of per-input-chunk character-level non-equal SequenceMatcher opcodes after removing whitespace; autojunk=false; excludes editorial preface and navigation headings.",
+    "difference_scope": "All body differences reviewed: names supported by official episode notes, recognizable ASR terms, marked context-based Seedance inferences, and uncertainty markers. Source estimates, negations and future-tense claims remain unchanged."
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "reviewer": "independent_subagent",
+    "scope": "Full combined transcript reading, all polished body differences, official source statements, report fidelity, cost assumptions, attribution and native alignment evidence preservation; no word-level audio or product reproduction.",
+    "reviewed_source_urls": [
+      "https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa",
+      "https://seed.bytedance.com/zh/blog/一镜成片-随心参考-seedance-2-5-正式发布",
+      "https://seed.bytedance.com/zh/blog/seedance-2-0-正式发布",
+      "https://jimeng.jianying.com/tools/seedance-2-5"
+    ],
+    "checks": {
+      "raw_to_normalized_all_9_bodies_equal_ignoring_whitespace": true,
+      "all_9_polished_navigation_headers_match_normalized": true,
+      "input_ranges_cover_0_to_2405_824_seconds_without_gap": true,
+      "all_polished_body_difference_groups_reviewed": 92,
+      "immutable_native_hashes_unchanged": true,
+      "original_native_quality_object_preserved_exactly": true,
+      "aligned_segments": 13017,
+      "zero_duration_segments": 623,
+      "overlapping_segments": 1
+    },
+    "changes": [
+      "Marked the two Stable Diffusion to Seedance corrections as context inferences and corrected the clear Jimeng name error; retained anomalous years and uncertain names.",
+      "Expanded the white-model example into the guest-reported discovery, training-data and Blender/Maya/plugin workflow without claiming those stages were reproduced.",
+      "Used the episode short-drama and marketing requirements, and professional-canvas versus novice-Agent usage, with explicit observation and learning-effect boundaries.",
+      "Preserved the conflict between the guest whole-video regeneration claim and the current product local-edit claim; distinguished interaction, output preservation and internal computation without resolving it.",
+      "Defined screening and rework as accumulated costs to one accepted artifact, preventing duplicate counting of generation calls; retained unverified budget and cycle estimates.",
+      "Grounded distribution discussion in pilots, platform plans and continuing character/creator audiences; kept the 500-day and one-year claims as forecasts.",
+      "Added an author-distilled thesis and completed status, with actual source-reading and reproduction limits."
+    ],
+    "remaining_limits": [
+      "Native needs_review status for the nine verified chunks and all original quality warnings remain unchanged; structural coverage does not establish verbatim accuracy.",
+      "There are 623 zero-duration aligned segments, one overlap of about 0.002 seconds, a maximum aligned gap of 9.13 seconds and a tail gap of 5.824 seconds; no full word-by-word audio replay was performed.",
+      "Proper names, work titles and anomalous years remain uncertain. Two Seedance corrections from native Stable Diffusion text are explicitly marked as contextual inferences.",
+      "The local-edit versus whole-video-regeneration discrepancy is unresolved; version, interaction, preserved output and internal computation may use different scopes, but no implementation evidence or measurement establishes their relationship.",
+      "No generation, editing, timing, credit-charge, plugin or video-demo reproduction was performed. Official 30-second generation, multi-round extension and 30-image/10-video/10-audio limits are product statements, not measured acceptance rates.",
+      "Training-data changes, creator usage, costs, team sizes, production periods, pilot projects, platform availability and revenues are interview estimates or team reports, not independently verified project outcomes.",
+      "The two JavaScript project pages were not fully read as source articles; the two official release posts and the current product page were read.",
+      "Cost equations are teaching models under fixed-acceptance and repeated-attempt assumptions, and forecasts are not shipped behavior or market predictions."
+    ]
+  }
+}
