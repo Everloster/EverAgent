@@ -18,11 +18,11 @@
 ## 最近更新
 
 <!-- AUTO-RECENT:START -->
+- 2026-12-16 · [Rillet 与 Agentic ERP：连续结账、权限控制和结果归因](./podcast-learning/reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md)
 - 2026-12-16 · [Qwen4 与 vLLM：长上下文内存、解码关键路径和测量条件](./ai-learning/reports/knowledge_reports/Qwen4_vLLM_%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E5%86%85%E5%AD%98%E4%B8%8E%E8%A7%A3%E7%A0%81%E5%85%B3%E9%94%AE%E8%B7%AF%E5%BE%84_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md)
 - 2026-12-16 · [Harbor 与 Agent 评测：把目标、执行环境和验证过程连起来](./podcast-learning/reports/2026-12-16_latent-space_harbor-eval-platform.md)
 - 2026-12-16 · [Finance Last Exam：金融 Agent 的交付红线与评测效度](./ai-learning/reports/knowledge_reports/Finance_Last_Exam_%E4%BA%A4%E4%BB%98%E7%BA%A2%E7%BA%BF%E4%B8%8E%E8%AF%84%E6%B5%8B%E6%95%88%E5%BA%A6_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md)
 - 2026-12-16 · [EVA-Multilingual：语言迁移怎样改变语音 Agent 的交付与评测](./ai-learning/reports/knowledge_reports/EVA_Multilingual_%E8%AF%AD%E8%A8%80%E8%BF%81%E7%A7%BB%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%AF%84%E6%B5%8B_%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90_20261216.md)
-- 2026-12-15 · [齐俊元谈 Personal Agent：从软件复杂度到人的理解与新网络](./podcast-learning/reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md)
 <!-- AUTO-RECENT:END -->
 
 按报告修改日期排列，修订过的旧报告也会出现在这里。[浏览全部报告 →](./docs/REPORT_INDEX.md)
@@ -66,7 +66,7 @@ Wiki 三列数字依次是概念、实体（人物、机构等）和综合分析
 | 🧠 [Psychology Learning](./psychology-learning/) | 17 篇 | 13/13/0 |
 | 🧬 [Biology Learning](./biology-learning/) | 18 篇 | 14/9/0 |
 | ⚗️ [AI Practice](./ai-practice/) | 10 篇 | 9/1/0 |
-| 🎙️ [Podcast Learning](./podcast-learning/) | 174 篇 | 60/61/0 |
+| 🎙️ [Podcast Learning](./podcast-learning/) | 175 篇 | 60/61/0 |
 | 🔭 [GitHub Research](./github-trending-analyzer/) | 126 篇 | 0/0/0 |
 | 🏄 [Web Surfing](./web-surfing/) | 83 篇 | 0/0/0 |
 <!-- AUTO-OVERVIEW:END -->

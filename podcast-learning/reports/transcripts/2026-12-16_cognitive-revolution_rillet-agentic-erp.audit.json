@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "kind": "podcast-transcript-audit",
+  "source_url": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing",
+  "source_ref": "sha256:b15f2cf27109de3aa194dbe3b09e2b461de2686c520f88f69dfc13c8fbe39c32",
+  "max_consecutive_limit": 3,
+  "audit": {
+    "ok": true,
+    "size": 82500,
+    "sha256": "b15f2cf27109de3aa194dbe3b09e2b461de2686c520f88f69dfc13c8fbe39c32",
+    "lines": 18,
+    "segments": 16,
+    "duration_seconds": 4596,
+    "max_consecutive_identical": 1,
+    "timestamp_errors": 0,
+    "malformed_lines": 1,
+    "tail_gap_seconds": 0,
+    "scope": "normalized-input-chunk-labels; not native alignment or word accuracy"
+  },
+  "native_alignment": {
+    "source_ref": "sha256:e6a6308989d5ff0b97f7523ddbb0e56cb9d9e0f1b574343cc4ab3fe4565b576b",
+    "segments_ref": "sha256:58d11f8941c840199cce08c306b1f24410e9c7790f569cdec8bfc73a2abdd836",
+    "segment_count": 14980,
+    "all_segments_have_text": true,
+    "quality": {
+      "audio_duration_seconds": 4596.167,
+      "backend_completion": "native-eos-and-input-chunks-verified; not proof of verbatim completeness",
+      "chunks_verified": 16,
+      "full_audio_processed": true,
+      "last_segment_end_seconds": 4596.05,
+      "max_consecutive_identical": 3,
+      "max_gap_seconds": 15,
+      "max_overlap_seconds": 0,
+      "overlapping_segments": 0,
+      "scope": "structural-coverage-not-word-accuracy",
+      "segment_unit": "aligned-word-or-character",
+      "source_duration_evidence": "caller",
+      "status": "needs_review",
+      "tail_gap_seconds": 0.117,
+      "timestamp_errors": 0,
+      "transcript_time_ranges": "input-chunks-not-speech-timestamps",
+      "vad_mode": "not-applicable",
+      "verbatim_completeness": "unverified",
+      "warnings": [
+        "zero-duration-segments-review-required"
+      ],
+      "zero_duration_segments": 638
+    }
+  },
+  "media_duration_comparison": {
+    "current_audio_seconds": 4596.167,
+    "original_rss_seconds": 4671,
+    "difference_seconds": 74.833,
+    "difference_cause": "unverified",
+    "website_transcript_timing": "different track; not precise current-audio speech timing",
+    "normalized_tail_gap_seconds": 0,
+    "normalized_tail_gap_scope": "rounded input-chunk labels only"
+  },
+  "polished_transcript": {
+    "visibility": "private",
+    "source_ref": "sha256:28bca3eb1ace36ee7e3196254951d75610a9ee64262641390c6af96eac8a587e",
+    "input_chunks": 16,
+    "normalized_source_words": 14980,
+    "polished_body_words": 14972,
+    "word_retention_ratio": 0.9994659546061415,
+    "word_count_scope": "whitespace tokens in transcript body excluding navigation headings",
+    "body_difference_groups": 55,
+    "difference_scope": "proper names, recognizable ASR terms and uncertainty markers; all final differences individually reviewed",
+    "ads_song_and_closing_credits_retained": true,
+    "uncertain_terms": [
+      "Grok/Groq vendor-invoice name",
+      "Turpentine network identity"
+    ],
+    "verbatim_accuracy": "unverified; official website transcript is also automatic"
+  },
+  "independent_review": {
+    "status": "passed",
+    "reviewed_on": "2026-12-16",
+    "scope": [
+      "full episode transcript body and all polishing differences",
+      "transaction matching and continuous-close mechanisms",
+      "deterministic rules versus AI proposals and approval controls",
+      "migration scope, customer metrics and outcome-pricing attribution",
+      "service, workforce and interface disagreements",
+      "normalized source identity and native warning preservation"
+    ],
+    "source_published_at_utc": "2026-12-15T16:00:10.000Z",
+    "episode_timezone": "Asia/Shanghai",
+    "episode_date": "2026-12-16",
+    "remaining_limits": [
+      "RSS/current-media duration cause unverified",
+      "native needs_review preserved; no claim of word-level accuracy",
+      "no original customer accounting data or independent performance recomputation",
+      "no deployed-product testing or private SOC report inspection"
+    ]
+  }
+}

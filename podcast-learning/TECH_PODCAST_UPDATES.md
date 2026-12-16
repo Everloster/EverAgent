@@ -4,7 +4,7 @@
 
 **最近检查：2026-12-16（北京时间）** · **本轮查询：2026-12-10—2026-12-16**
 
-固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前11期已完成全期学习，15期尚未完成。
+固定阅读入口与[精选播客历史速看表](./PODCAST_UPDATES.md)一起维护。累计收录 **26期相关更新**：**11期优先深挖**、**11期前沿信号**、**4期其它相关更新**；其中14期发表于最近一周（12月10—16日）。当前12期已完成全期学习，14期尚未完成。
 
 **本轮新增4期：** Harbor／Agent评测、Rillet／Agentic ERP，以及AI炼金术的企业Harness、AI使用与经营讨论。《开始连接》保留此前用户指定的单集入口。
 
@@ -40,7 +40,7 @@
 
 | 日期 | 节目 | 本期内容 | 时长 | 学习报告 |
 | --- | --- | --- | --- | --- |
-| 2026-12-16 | The Cognitive Revolution | [Rillet：Agentic ERP、实时账簿与按结果定价](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing "The Zero-Day Close: Rillet&#x27;s Stephen Hedlund on Agentic ERP, Real-Time Books &amp; Outcome Pricing") · [音频](https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5193847232.mp3) · 讨论 Agent 如何进入企业会计、交易处理与对账；零日结账和经营收益是嘉宾／公司主张，需要另查实现和对照。 | 1小时18分 | 未做 |
+| 2026-12-16 | The Cognitive Revolution | [Rillet：Agentic ERP、实时账簿与按结果定价](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing "The Zero-Day Close: Rillet&#x27;s Stephen Hedlund on Agentic ERP, Real-Time Books &amp; Outcome Pricing") · [音频](https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5193847232.mp3) · 讨论 Agent 如何进入企业会计、交易处理与对账；零日结账和经营收益是嘉宾／公司主张，需要另查实现和对照。 | 1小时18分 | [阅读报告](./reports/2026-12-16_cognitive-revolution_rillet-agentic-erp.md) |
 | 2026-12-16 | AI炼金术 | [胡宁谈 ZooWork：企业 Harness、FDE 与 Agent 反馈](https://www.ximalaya.com/sound/1041524564 "ZooWork胡宁：让企业的AI越跑越懂它") · [音频](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)（RSS原入口；HEAD403，待核验） · 官方RSS简介涉及账号、记忆、规则、权限与反馈循环，可继续研究企业Agent交付；单集网页返回验证码，日期目前以RSS为准。 | 1小时28分 | 未做 |
 | 2026-12-11 | The Cognitive Revolution | [AI:AM｜训练算力、Agent 偏离与开放式发现](https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold&#x27;s Black Hole &amp; the Rise of Open-Ended AI") · [音频](https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP6356069781.mp3) · 多议题讨论汇总，涉及模型预算、真实资本实验与开放式发现；适合先找原始研究入口。 | 2小时13分 | 未做 |
 | 2026-12-11 | 张小珺Jùn｜商业访谈录 | [齐俊元：Personal Agent、操作系统与新网络](https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05 "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络") · [音频](https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a) · 访谈含创业经历；Agent 与操作系统的结合从约 1:29:11 开始，适合聚焦后半部分。 | 4小时32分 | [阅读报告](./reports/2026-12-11_zhangxiaojun_qi-junyuan-personal-agent.md) |
