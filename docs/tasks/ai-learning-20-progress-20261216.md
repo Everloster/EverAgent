@@ -2,7 +2,7 @@
 
 按[任务说明](./ai-learning-20-goal-20261216.md)执行；同一个 Codex 原生 subagent Reviewer 逐篇审查修订，每项验收后立即提交推送。
 
-更新于 2026-12-16。已推送：播客 10/10、技术博客 4/10；Review 15/20；总交付 14/20。
+更新于 2026-12-16。已推送：播客 10/10、技术博客 5/10；Review 16/20；总交付 15/20。
 
 | 任务 | 材料 | 阶段 | 报告 | Review / 修订 | 未解决问题 | 交付提交 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,8 +20,8 @@
 | B02 | [vLLM · Qwen4-35B-A3B：百万上下文的服务成本](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Qwen4_vLLM_长上下文内存与解码关键路径_深度解析_20261216.md) | 通过；修订缓存预算、图重放及PR条件；分开八卡mismatch与单卡吞吐，保留计数器边界 | — | ad23bb92a04975a98d93ad8c9f8d6f85a9f6f173（远端已核实） |
 | B03 | [Hugging Face / ServiceNow AI · EVA-Multilingual：语音 Agent 跨语言评测](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/EVA_Multilingual_语言迁移与交付评测_深度解析_20261216.md) | 通过；区分三种pass^k、None与跳过项；补领域等权和母语校准边界 | 未重算互动结果，英语三次参与语言交集的细节未公开 | 26afaf1128339958a80715d169525d34495a4bc0（远端已核实） |
 | B04 | [Amazon Science · Agent 后训练：提高样本效率](https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Agent_后训练_信用分配与样本效率_深度解析_20261216.md) | 通过；修订更新对象、匹配范围、负权重和剪枝预算；补零优势及能力保留反例 | PINT论文入口403；仅采用作者机制说明，不声称其结果 | 9f979e08b68cdf0cf89c982a26ee2fef78cf526f（远端已核实） |
-| B05 | [OpenAI · Shirudo：AI 生成防护与运行时验证](https://openai.com/index/introducing-shirudo) | 待提交 | [阅读报告](../../ai-learning/reports/knowledge_reports/Shirudo_AI临时防护与运行时信任_深度解析_20261216.md) | 通过；核对输入切片、双加载入口与逐JVM覆盖，补签名/TPM/root/软件TPM及演示版本边界 | — | — |
-| B06 | [Apple Machine Learning · CoRe：理解与生成的共同表征](https://machinelearning.apple.com/research/core-contextual-representations) | 待读取 | — | 未审 | — | — |
+| B05 | [OpenAI · Shirudo：AI 生成防护与运行时验证](https://openai.com/index/introducing-shirudo) | 已推送 | [阅读报告](../../ai-learning/reports/knowledge_reports/Shirudo_AI临时防护与运行时信任_深度解析_20261216.md) | 通过；核对输入切片、双加载入口与逐JVM覆盖，补签名/TPM/root/软件TPM及演示版本边界 | — | 4d915a41cff3dedfa7e85f1b88fb1b7ba4d1a67a（远端已核实） |
+| B06 | [Apple Machine Learning · CoRe：理解与生成的共同表征](https://machinelearning.apple.com/research/core-contextual-representations) | 待提交 | [阅读报告](../../ai-learning/reports/knowledge_reports/CoRe_共同表征与读出条件_深度解析_20261216.md) | 通过；补共同塑造与共享结构区别、参数预算、读出与采样条件、微调FID代价，保留月级日期 | — | — |
 | B07 | [PyTorch · TorchTLX：编译器中的 GPU 特化](https://pytorch.org/blog/torchtlx) | 待读取 | — | 未审 | — | — |
 | B08 | [AMD ROCm · Octave KV：三位 KV 缓存](https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html) | 待读取 | — | 未审 | — | — |
 | B09 | [Anthropic · FlashProve：可验证的模型推理](https://www.anthropic.com/research/provable-inference) | 待读取 | — | 未审 | — | — |

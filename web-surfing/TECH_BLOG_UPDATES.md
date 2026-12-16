@@ -6,9 +6,9 @@
 
 想听播客，可以看 [小宇宙精选播客历史速看表](../podcast-learning/PODCAST_UPDATES.md)。
 
-**最近检查：2026-12-07（北京时间）** · **累计收录时段：2026-09-02—2026-12-05**
+**最近检查：2026-12-07（北京时间）** · **累计收录月份：2026-09—2026-12** · **最近学习更新：2026-12-16**
 
-检查了 **28 个官方渠道**，目前收录 **708 篇**日期已核实的文章：**102 篇已学习**，**11 篇有相关报告**，**595 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
+检查了 **28 个官方渠道**，目前收录 **708 篇**日期或月份已核实的文章：**103 篇已学习**，**11 篇有相关报告**，**594 篇未做学习任务**。部分渠道的历史仍有缺口，见[获取情况](#coverage)。
 
 **12 月 4 日学习记录**　[MiniMax M4 深度解析](../ai-learning/reports/knowledge_reports/MiniMax_M4_算力约束下的智能前沿_深度解析_20261204.md)已对照官方博客与技术报告，覆盖异构算力、长上下文与 Agent 强化学习。Forge V2.0 专文可从同一份报告的训练系统章节开始读。
 
@@ -34,7 +34,7 @@
 
 [浏览器 Agent 后训练：可验证奖励与留出评测](../ai-learning/reports/knowledge_reports/浏览器Agent后训练_可验证奖励与留出评测_深度解析_20261201.md)已完成，复算20题配对结果并区分validation、test与配置范围；伴随目录仍缺完整代码和数据，未声称复现训练。
 
-**本次补入 16 篇技术文章**，检查窗口为 2026-12-01—2026-12-07。其中 2 篇发表于 12 月 5 日，另补入 12 月 1—4 日上次尚未收录的 14 篇。新增包括 Finance Last Exam、CoRe、Ash、Chronos-3、AMD 长上下文推理与 Mistral 的语音、物理仿真和水印研究。
+**本次补入 16 篇技术文章**，检查窗口为 2026-12-01—2026-12-07。其中 1 篇发表于 12 月 5 日，14 篇发表于 12 月 1—4 日；CoRe 原文只列 12 月，先前记录的 12 月 5 日为订阅出现日。新增包括 Finance Last Exam、CoRe、Ash、Chronos-3、AMD 长上下文推理与 Mistral 的语音、物理仿真和水印研究。
 
 范围包括 AI 研究、模型与开发工具发布、Agent、评测、训练和推理工程。不同团队围绕同一技术写的独立文章分别保留，同一篇文章的镜像合并。
 
@@ -42,14 +42,14 @@
 
 | 发布时间 | 已收录 | 已学习 |
 | --- | ---: | ---: |
-| [2026-12](#m202612) | 65 篇 | 14 篇 |
+| [2026-12](#m202612) | 65 篇 | 15 篇 |
 | [2026-11](#m202611) | 285 篇 | 45 篇 |
 | [2026-10](#m202610) | 221 篇 | 39 篇 |
 | [2026-09](#m202609) | 137 篇 | 4 篇 |
 
 「已学习」表示有直接研究该文或该系列的已完成报告；「相关报告」只提供背景，仍可继续深读本篇。「未做」表示未找到对应专题报告，日报提及或参考文献引用不算完成学习。
 
-各月按厂商分组，点击展开。文章多的渠道可通过页面搜索查模型、工具或关键词。
+各月包含官网只列月份的条目；月级日期保留原精度，收录总数不变。各月按厂商分组，点击展开。文章多的渠道可通过页面搜索查模型、工具或关键词。
 
 <a id="m202612"></a>
 
@@ -213,9 +213,9 @@
 </details>
 
 <details>
-<summary><strong>Apple 机器学习研究 · 5 篇 · 1 篇已学习</strong></summary>
+<summary><strong>Apple 机器学习研究 · 5 篇 · 2 篇已学习</strong></summary>
 
-- **12-05** [Apple CoRe：让理解与生成共同塑造图像和文本表征](https://machinelearning.apple.com/research/core-contextual-representations "CoRe: Jointly Learning Contextual Representations for Understanding and Generation") · 未做
+- **12 月（官方仅列月）** [Apple CoRe：让理解与生成共同塑造图像和文本表征](https://machinelearning.apple.com/research/core-contextual-representations "CoRe: Jointly Learning Contextual Representations for Understanding and Generation") · **已学习** · [阅读报告](../ai-learning/reports/knowledge_reports/CoRe_共同表征与读出条件_深度解析_20261216.md)
 
   研究团队从头训练共享的上下文表征，比较只做理解与同时学习生成时，各类读出任务获得了哪些信息。文中结果对应相同训练数据与架构下的对照。
 
@@ -3167,7 +3167,7 @@
 
 本轮补查 Mistral 官方目录后取得四篇近期文章。Voxtral 3 的产品发布页标为 10 月 22 日，其技术解读为 12 月 1 日，分别看待。Crash Dynamics 原文的发布元数据为占位文字，采用官方目录的 12 月 3 日。Google Research 与 Developers 的 RSS/目录回源不稳定，补查返回的目录覆盖情况逐项列在表内。
 
-Apple CoRe 上线日取官方 RSS，为 12 月 5 日。NVIDIA CodonFM 的订阅为 3 日、正文为 2 日，采用正文日期；几篇已收录原文的 RSS 更新不再计新文章。此前 MiniMax M4 模型/PDF 与英文博客的发布日期区分、Ai2 官网与 Hugging Face 同文合并继续保留。
+Apple CoRe 原文仅明确 2026 年 12 月；先前官方 RSS 的 12 月 5 日保留为订阅出现日，不作为日级发表日期。NVIDIA CodonFM 的订阅为 3 日、正文为 2 日，采用正文日期；几篇已收录原文的 RSS 更新不再计新文章。此前 MiniMax M4 模型/PDF 与英文博客的发布日期区分、Ai2 官网与 Hugging Face 同文合并继续保留。
 
 | 渠道 | 累计已收录 | 获取情况与待补项 |
 | --- | ---: | --- |
@@ -3178,7 +3178,7 @@ Apple CoRe 上线日取官方 RSS，为 12 月 5 日。NVIDIA CodonFM 的订阅�
 | [Google DeepMind](https://deepmind.google/discover/blog/) | 33 | 官方 RSS 在本窗口返回的两篇已收录，保持原文日期与导读。 |
 | [Google Developers](https://developers.googleblog.com/) | 26 | 回源超时后 reader 取得英文官网的精选摘要，最新发布区未完整返回，本窗口的新文章日期尚未进一步核实。 |
 | [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | 13 | 官方 RSS 本窗口返回的模型遗忘压力测试已收录。 |
-| [Apple 机器学习研究](https://machinelearning.apple.com/) | 23 | 官方 RSS 补入 12 月 5 日的 CoRe，上线日取订阅，原文保留研究对照与参数条件。 |
+| [Apple 机器学习研究](https://machinelearning.apple.com/) | 23 | 官方 RSS 补入 CoRe；订阅出现日为 12 月 5 日，原文只列 12 月，按月保留，研究对照与参数条件见原文。 |
 | [Meta AI / FAIR](https://ai.meta.com/blog/) | 0 | 官方目录已可读取，但未取得窗口内日期已核实的新增原文，近期与历史覆盖仍有缺口。 |
 | [Ai2](https://allenai.org/blog) | 12 | 补查官方订阅，窗口内 MolmoWeb 2 与 DR Tulu 2 已收录，保留原有历史补档和同文合并记录。 |
 | [ByteDance Seed](https://seed.bytedance.com/en/) | 1 | 核对官方目录，最近可见 Seed Audio 1.5 已在清单中，未取得窗口内需补入的新技术原文。 |
